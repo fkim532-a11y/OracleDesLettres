@@ -1,0 +1,249 @@
+{
+  "source": "Sefer Yetsirah, version du Gaon de Vilna (Gra), chapitres 4 et 5",
+  "note": "Il existe plusieurs versions du Sefer Yetsirah ; les correspondances peuvent varier selon les éditions. Cette application suit la version du Gaon de Vilna.",
+  "months": [
+    {
+      "order": 1,
+      "icu": [
+        7
+      ],
+      "hebrew": "ניסן",
+      "name": "Nissan",
+      "period": "mars-avril",
+      "letter": 5,
+      "sign": "Bélier",
+      "gift": "La parole",
+      "giftText": "Vous êtes né(e) sous la lettre Hé, et le Sefer Yetsirah lui confie le don de la parole. Nissan est le mois de la sortie d'Égypte, le mois où un peuple a retrouvé sa voix et sa liberté. Votre parole a le pouvoir de libérer, d'encourager, de nommer ce qui était caché. Apprenez à la donner avec justesse : une parole vraie peut ouvrir une porte que l'on croyait fermée. Et n'oubliez pas que le silence fait aussi partie de la parole."
+    },
+    {
+      "order": 2,
+      "icu": [
+        8
+      ],
+      "hebrew": "אייר",
+      "name": "Iyar",
+      "period": "avril-mai",
+      "letter": 6,
+      "sign": "Taureau",
+      "gift": "La pensée",
+      "giftText": "Vous êtes né(e) sous la lettre Vav, et le Sefer Yetsirah lui confie le don de la pensée. Vav est le lien, le « et » qui relie les idées entre elles : votre esprit sait faire des ponts, comprendre, réfléchir en profondeur. Iyar est un mois de cheminement patient, où l'on avance pas à pas. Votre pensée est une force tranquille, capable de mûrir lentement de belles intuitions. Veillez seulement à ne pas tourner en rond : une pensée devient féconde quand elle se relie à la vie."
+    },
+    {
+      "order": 3,
+      "icu": [
+        9
+      ],
+      "hebrew": "סיון",
+      "name": "Sivan",
+      "period": "mai-juin",
+      "letter": 7,
+      "sign": "Gémeaux",
+      "gift": "La marche",
+      "giftText": "Vous êtes né(e) sous la lettre Zayin, et le Sefer Yetsirah lui confie le don de la marche, du mouvement. Sivan est le mois du don de la Torah, après une longue marche dans le désert jusqu'au Sinaï. Vous avez besoin d'avancer, de vous mettre en route, de ne pas rester immobile. Votre force est dans le chemin lui-même, plus que dans l'arrivée. Quand vous perdez le chemin, remettez-vous simplement en marche : le pas suivant éclaire souvent la route."
+    },
+    {
+      "order": 4,
+      "icu": [
+        10
+      ],
+      "hebrew": "תמוז",
+      "name": "Tamouz",
+      "period": "juin-juillet",
+      "letter": 8,
+      "sign": "Cancer",
+      "gift": "La vue",
+      "giftText": "Vous êtes né(e) sous la lettre Heth, et le Sefer Yetsirah lui confie le don de la vue. Tamouz est le mois où le soleil est au plus haut, où la lumière est la plus longue. Vous avez la capacité de voir ce que d'autres ne remarquent pas, de percevoir les situations avec clarté. Mais la vue demande aussi de la bienveillance : regarder, ce n'est pas juger. Que votre regard devienne une lumière qui protège et qui fait grandir, comme l'enclos de Heth."
+    },
+    {
+      "order": 5,
+      "icu": [
+        11
+      ],
+      "hebrew": "אב",
+      "name": "Av",
+      "period": "juillet-août",
+      "letter": 9,
+      "sign": "Lion",
+      "gift": "L'ouïe",
+      "giftText": "Vous êtes né(e) sous la lettre Teth, et le Sefer Yetsirah lui confie le don de l'ouïe. Teth est la bonté cachée, et vous savez entendre ce qui ne se dit pas, la souffrance ou la joie derrière les mots. Av est un mois de deuil dans la tradition, mais aussi de consolation : après la tristesse vient le temps où l'on console. Votre écoute est un vrai cadeau pour ceux qui vous entourent. Écoutez aussi votre propre voix intérieure : elle a des choses à vous dire."
+    },
+    {
+      "order": 6,
+      "icu": [
+        12
+      ],
+      "hebrew": "אלול",
+      "name": "Eloul",
+      "period": "août-septembre",
+      "letter": 10,
+      "sign": "Vierge",
+      "gift": "L'action",
+      "giftText": "Vous êtes né(e) sous la lettre Yod, la main, et le Sefer Yetsirah lui confie le don de l'action. Eloul est le mois de la préparation, où l'on fait le point avant la nouvelle année. Vous êtes quelqu'un qui agit, qui met la main à l'œuvre, qui transforme les idées en réalité. Comme Yod, la plus petite des lettres, vos gestes simples ont plus de portée que vous ne le pensez. Agissez avec cœur, et vos mains deviendront bénédiction."
+    },
+    {
+      "order": 7,
+      "icu": [
+        0
+      ],
+      "hebrew": "תשרי",
+      "name": "Tishri",
+      "period": "septembre-octobre",
+      "letter": 12,
+      "sign": "Balance",
+      "gift": "L'union",
+      "giftText": "Vous êtes né(e) sous la lettre Lamed, et le Sefer Yetsirah lui confie le don de l'union, la capacité de s'unir profondément à l'autre. Tishri est le mois des grandes fêtes : la nouvelle année, le Grand Pardon, la fête des Cabanes où l'on se réjouit ensemble. La relation est votre élément : vous aimez créer des liens vrais et féconds. Lamed, la lettre du cœur et de l'apprentissage, vous rappelle que l'on apprend à aimer toute sa vie. Votre force est dans la rencontre."
+    },
+    {
+      "order": 8,
+      "icu": [
+        1
+      ],
+      "hebrew": "חשון",
+      "name": "Heshvan",
+      "period": "octobre-novembre",
+      "letter": 14,
+      "sign": "Scorpion",
+      "gift": "L'odorat",
+      "giftText": "Vous êtes né(e) sous la lettre Noun, et le Sefer Yetsirah lui confie le don de l'odorat. La tradition voit dans l'odorat le plus spirituel des sens, celui qui perçoit l'invisible : vous avez de l'intuition, vous « sentez » les situations et les personnes. Heshvan est un mois sans fête, un temps ordinaire où la fidélité se vit au quotidien. Comme Noun, le poisson qui avance sous la surface, votre force est discrète et constante. Faites confiance à votre flair intérieur."
+    },
+    {
+      "order": 9,
+      "icu": [
+        2
+      ],
+      "hebrew": "כסלו",
+      "name": "Kislev",
+      "period": "novembre-décembre",
+      "letter": 15,
+      "sign": "Sagittaire",
+      "gift": "Le sommeil",
+      "giftText": "Vous êtes né(e) sous la lettre Samekh, et le Sefer Yetsirah lui confie le don du sommeil. Le sommeil est le temps où l'on s'abandonne, où l'on se laisse porter, et Samekh est justement la lettre du soutien. Kislev est le mois de Hanoukka, la fête des lumières allumées au cœur des nuits les plus longues. Vous savez trouver la paix et la confiance, même dans l'obscurité. Vos rêves et vos temps de repos sont une source d'inspiration : prenez-en soin."
+    },
+    {
+      "order": 10,
+      "icu": [
+        3
+      ],
+      "hebrew": "טבת",
+      "name": "Tevet",
+      "period": "décembre-janvier",
+      "letter": 16,
+      "sign": "Capricorne",
+      "gift": "La colère",
+      "giftText": "Vous êtes né(e) sous la lettre Ayin, et le Sefer Yetsirah lui confie la colère. Cela peut surprendre, mais la colère juste est une force : celle qui refuse l'injustice et qui protège les plus faibles. Votre défi est de transformer ce feu en énergie positive, sans qu'il vous consume ni blesse les autres. Ayin, l'œil, vous invite à bien regarder avant de réagir. Tevet est un mois froid : votre ardeur peut y apporter de la chaleur, si vous la maîtrisez. Une colère transformée devient courage."
+    },
+    {
+      "order": 11,
+      "icu": [
+        4
+      ],
+      "hebrew": "שבט",
+      "name": "Shevat",
+      "period": "janvier-février",
+      "letter": 18,
+      "sign": "Verseau",
+      "gift": "Le goût",
+      "giftText": "Vous êtes né(e) sous la lettre Tsadé, et le Sefer Yetsirah lui confie le don du goût. Shevat est le mois du Nouvel An des arbres, où l'on goûte les fruits de la terre en remerciant. Vous savez savourer la vie, apprécier ce qui est bon, faire la différence entre ce qui nourrit et ce qui ne nourrit pas. Le goût est aussi le discernement : ce que les sages appellent « le goût du bon sens ». Comme le juste de Tsadé, choisissez ce qui est bon pour vous et pour les autres."
+    },
+    {
+      "order": 12,
+      "icu": [
+        5,
+        6
+      ],
+      "hebrew": "אדר",
+      "name": "Adar",
+      "period": "février-mars",
+      "letter": 19,
+      "sign": "Poissons",
+      "gift": "Le rire",
+      "giftText": "Vous êtes né(e) sous la lettre Qoph, et le Sefer Yetsirah lui confie le don du rire. Adar est le mois de Pourim, la fête la plus joyeuse de l'année, et la tradition dit : « Quand Adar arrive, on multiplie la joie. » Vous avez la capacité de faire naître la joie, de prendre de la distance avec humour, d'alléger ce qui pèse. Le rire n'est pas superficiel : il peut guérir et relever. Qoph rappelle aussi que la sainteté touche les choses simples, et votre joie en fait partie."
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "calendarDay": "SUNDAY",
+      "name": "Dimanche",
+      "hebrewDay": "יום ראשון",
+      "letter": 2,
+      "path": [
+        "la sagesse",
+        "la folie"
+      ],
+      "pathText": "Vous êtes né(e) le premier jour, sous la lettre Beth, la maison. Le Sefer Yetsirah lui confie le chemin entre la sagesse et la folie. Votre vie vous invite à bâtir avec sagesse, comme on construit une maison solide. Mais un grain de folie, au bon sens du mot, peut aussi vous ouvrir des chemins que la prudence n'aurait pas osés. Votre défi est de trouver l'équilibre entre ces deux forces."
+    },
+    {
+      "day": 2,
+      "calendarDay": "MONDAY",
+      "name": "Lundi",
+      "hebrewDay": "יום שני",
+      "letter": 3,
+      "path": [
+        "la richesse",
+        "la pauvreté"
+      ],
+      "pathText": "Vous êtes né(e) le deuxième jour, sous la lettre Guimel, celle qui donne. Le Sefer Yetsirah lui confie le chemin entre la richesse et la pauvreté. Il ne s'agit pas seulement d'argent : il y a la richesse du cœur, des liens, du temps donné. Guimel vous enseigne que la vraie richesse grandit quand on la partage. Votre chemin est d'apprendre à donner et à recevoir avec justesse."
+    },
+    {
+      "day": 3,
+      "calendarDay": "TUESDAY",
+      "name": "Mardi",
+      "hebrewDay": "יום שלישי",
+      "letter": 4,
+      "path": [
+        "la fécondité",
+        "la désolation"
+      ],
+      "pathText": "Vous êtes né(e) le troisième jour, sous la lettre Daleth, la porte. Le Sefer Yetsirah lui confie le chemin entre la fécondité et la désolation. Selon la Genèse, c'est le troisième jour que la terre a fait germer les plantes et les arbres. Votre vie est appelée à porter du fruit : des projets, des liens, une transmission. Même les périodes arides peuvent préparer une nouvelle floraison."
+    },
+    {
+      "day": 4,
+      "calendarDay": "WEDNESDAY",
+      "name": "Mercredi",
+      "hebrewDay": "יום רביעי",
+      "letter": 11,
+      "path": [
+        "la vie",
+        "la mort"
+      ],
+      "pathText": "Vous êtes né(e) le quatrième jour, sous la lettre Kaph, la paume ouverte. Le Sefer Yetsirah lui confie le chemin entre la vie et la mort, c'est-à-dire entre ce qui fait vivre et ce qui éteint. La Torah dit : « Choisis la vie. » Votre chemin est de choisir, jour après jour, ce qui vous rend vivant et ce qui fait vivre les autres. C'est le quatrième jour que furent créés le soleil et les luminaires : la lumière vous appelle."
+    },
+    {
+      "day": 5,
+      "calendarDay": "THURSDAY",
+      "name": "Jeudi",
+      "hebrewDay": "יום חמישי",
+      "letter": 17,
+      "path": [
+        "la maîtrise",
+        "la dépendance"
+      ],
+      "pathText": "Vous êtes né(e) le cinquième jour, sous la lettre Pé, la bouche. Le Sefer Yetsirah lui confie le chemin entre la maîtrise et la dépendance. Votre vie vous invite à devenir maître de vous-même, de vos paroles et de vos choix, sans dominer les autres. Mais elle vous apprend aussi qu'accepter de dépendre des autres, avec confiance, n'est pas une faiblesse. Votre chemin est de trouver la vraie liberté."
+    },
+    {
+      "day": 6,
+      "calendarDay": "FRIDAY",
+      "name": "Vendredi",
+      "hebrewDay": "יום שישי",
+      "letter": 20,
+      "path": [
+        "la paix",
+        "la guerre"
+      ],
+      "pathText": "Vous êtes né(e) le sixième jour, sous la lettre Resh, la tête. Le Sefer Yetsirah lui confie le chemin entre la paix et la guerre. C'est le sixième jour que l'être humain fut créé, et c'est la veille du Shabbat, le jour de la paix. Votre vie vous appelle à être un artisan de paix, en vous et autour de vous. Les combats que vous menez ont du sens s'ils mènent à la paix."
+    },
+    {
+      "day": 7,
+      "calendarDay": "SATURDAY",
+      "name": "Samedi",
+      "hebrewDay": "שבת",
+      "letter": 22,
+      "path": [
+        "la grâce",
+        "la laideur"
+      ],
+      "pathText": "Vous êtes né(e) le septième jour, le Shabbat, sous la lettre Tav, le sceau. Le Sefer Yetsirah lui confie le chemin entre la grâce et la laideur. Votre vie vous invite à reconnaître et à faire naître la beauté, dans les choses comme dans les êtres. La grâce n'est pas seulement l'apparence : c'est la lumière qui émane d'une personne en paix. Né le jour du repos, vous portez en vous une part de cette harmonie."
+    }
+  ]
+}

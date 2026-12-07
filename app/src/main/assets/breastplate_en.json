@@ -1,0 +1,196 @@
+{
+  "intro": "The high priest's breastplate bore twelve precious stones, set in four rows of three and engraved with the names of the twelve tribes of Israel (Exodus 28). According to the Talmud, all the letters of the alphabet appeared on it, and some lit up to give the answer: this was the Urim and Thummim. This reading is freely inspired by it.",
+  "note": "The exact identification of the biblical stones is uncertain: the names used here follow a traditional translation.",
+  "stones": [
+    {
+      "id": 1,
+      "row": 1,
+      "col": 1,
+      "hebrewName": "אודם",
+      "translit": "odem",
+      "name": "Sardius",
+      "color": "#A33B2E",
+      "tribeHebrew": "ראובן",
+      "tribe": "Reuben",
+      "tribeMeaning": "“See, a son”",
+      "letters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "row": 1,
+      "col": 2,
+      "hebrewName": "פטדה",
+      "translit": "pitda",
+      "name": "Topaz",
+      "color": "#D9A93A",
+      "tribeHebrew": "שמעון",
+      "tribe": "Simeon",
+      "tribeMeaning": "“God has heard”",
+      "letters": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": 3,
+      "row": 1,
+      "col": 3,
+      "hebrewName": "ברקת",
+      "translit": "bareket",
+      "name": "Emerald",
+      "color": "#2E8B57",
+      "tribeHebrew": "לוי",
+      "tribe": "Levi",
+      "tribeMeaning": "“To be joined”",
+      "letters": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 4,
+      "row": 2,
+      "col": 1,
+      "hebrewName": "נפך",
+      "translit": "nofekh",
+      "name": "Carbuncle",
+      "color": "#C0283C",
+      "tribeHebrew": "יהודה",
+      "tribe": "Judah",
+      "tribeMeaning": "“To praise”",
+      "letters": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 5,
+      "row": 2,
+      "col": 2,
+      "hebrewName": "ספיר",
+      "translit": "sapir",
+      "name": "Sapphire",
+      "color": "#2A55A8",
+      "tribeHebrew": "דן",
+      "tribe": "Dan",
+      "tribeMeaning": "“To judge”",
+      "letters": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": 6,
+      "row": 2,
+      "col": 3,
+      "hebrewName": "יהלם",
+      "translit": "yahalom",
+      "name": "Diamond",
+      "color": "#E6ECF2",
+      "tribeHebrew": "נפתלי",
+      "tribe": "Naphtali",
+      "tribeMeaning": "“To wrestle”",
+      "letters": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": 7,
+      "row": 3,
+      "col": 1,
+      "hebrewName": "לשם",
+      "translit": "leshem",
+      "name": "Opal",
+      "color": "#CDBBD8",
+      "tribeHebrew": "גד",
+      "tribe": "Gad",
+      "tribeMeaning": "“Good fortune”",
+      "letters": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": 8,
+      "row": 3,
+      "col": 2,
+      "hebrewName": "שבו",
+      "translit": "shvo",
+      "name": "Agate",
+      "color": "#B8692A",
+      "tribeHebrew": "אשר",
+      "tribe": "Asher",
+      "tribeMeaning": "“Happiness”",
+      "letters": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": 9,
+      "row": 3,
+      "col": 3,
+      "hebrewName": "אחלמה",
+      "translit": "ahlama",
+      "name": "Amethyst",
+      "color": "#7B4FA0",
+      "tribeHebrew": "יששכר",
+      "tribe": "Issachar",
+      "tribeMeaning": "“There is a reward”",
+      "letters": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": 10,
+      "row": 4,
+      "col": 1,
+      "hebrewName": "תרשיש",
+      "translit": "tarshish",
+      "name": "Chrysolite",
+      "color": "#A3B43E",
+      "tribeHebrew": "זבולן",
+      "tribe": "Zebulun",
+      "tribeMeaning": "“Dwelling”",
+      "letters": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": 11,
+      "row": 4,
+      "col": 2,
+      "hebrewName": "שהם",
+      "translit": "shoham",
+      "name": "Onyx",
+      "color": "#4A4A52",
+      "tribeHebrew": "יוסף",
+      "tribe": "Joseph",
+      "tribeMeaning": "“May he add”",
+      "letters": [
+        21
+      ]
+    },
+    {
+      "id": 12,
+      "row": 4,
+      "col": 3,
+      "hebrewName": "ישפה",
+      "translit": "yashfe",
+      "name": "Jasper",
+      "color": "#B57A4C",
+      "tribeHebrew": "בנימין",
+      "tribe": "Benjamin",
+      "tribeMeaning": "“Son of the right hand”",
+      "letters": [
+        22
+      ]
+    }
+  ]
+}

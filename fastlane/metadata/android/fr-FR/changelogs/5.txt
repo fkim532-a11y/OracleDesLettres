@@ -1,0 +1,9 @@
+Nouveautés :
+• Bienvenue : quatre écrans pour découvrir l'application
+• Chaque symbole s'anime pendant la révélation de sa lettre
+• Le pectoral : un message de l'oracle pour chacune des 325 racines
+• Une musique accompagne les tirages (réglable dans les Réglages)
+• Méditation : la lettre respire plus amplement
+• Réglages : heure plus simple, musique de fond
+• Prières : petites corrections
+• Corrections : retour ← et choix de la langue

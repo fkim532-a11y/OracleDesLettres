@@ -1,0 +1,249 @@
+{
+  "source": "Sefer Yetzirah, Vilna Gaon (Gra) version, chapters 4 and 5",
+  "note": "There are several versions of the Sefer Yetzirah; the correspondences may vary from one edition to another. This app follows the Vilna Gaon version.",
+  "months": [
+    {
+      "order": 1,
+      "icu": [
+        7
+      ],
+      "hebrew": "ניסן",
+      "name": "Nisan",
+      "period": "March–April",
+      "letter": 5,
+      "sign": "Aries",
+      "gift": "Speech",
+      "giftText": "You were born under the letter He, and the Sefer Yetzirah entrusts it with the gift of speech. Nisan is the month of the Exodus from Egypt, the month when a people found its voice and its freedom again. Your words have the power to set free, to encourage, to name what was hidden. Learn to offer them with care: a true word can open a door that was thought to be closed. And do not forget that silence is also part of speech."
+    },
+    {
+      "order": 2,
+      "icu": [
+        8
+      ],
+      "hebrew": "אייר",
+      "name": "Iyar",
+      "period": "April–May",
+      "letter": 6,
+      "sign": "Taurus",
+      "gift": "Thought",
+      "giftText": "You were born under the letter Vav, and the Sefer Yetzirah entrusts it with the gift of thought. Vav is the link, the “and” that connects ideas to one another: your mind knows how to build bridges, to understand, to reflect deeply. Iyar is a month of patient progress, where one moves forward step by step. Your thought is a quiet strength, able to ripen beautiful intuitions slowly. Just take care not to go round in circles: a thought becomes fruitful when it connects with life."
+    },
+    {
+      "order": 3,
+      "icu": [
+        9
+      ],
+      "hebrew": "סיון",
+      "name": "Sivan",
+      "period": "May–June",
+      "letter": 7,
+      "sign": "Gemini",
+      "gift": "Walking",
+      "giftText": "You were born under the letter Zayin, and the Sefer Yetzirah entrusts it with the gift of walking, of movement. Sivan is the month of the giving of the Torah, after a long walk through the desert to Sinai. You need to move forward, to set out, not to stand still. Your strength lies in the path itself, more than in the arrival. When you lose your way, simply start walking again: the next step often lights up the road."
+    },
+    {
+      "order": 4,
+      "icu": [
+        10
+      ],
+      "hebrew": "תמוז",
+      "name": "Tammuz",
+      "period": "June–July",
+      "letter": 8,
+      "sign": "Cancer",
+      "gift": "Sight",
+      "giftText": "You were born under the letter Heth, and the Sefer Yetzirah entrusts it with the gift of sight. Tammuz is the month when the sun is at its highest, when the light lasts longest. You have the ability to see what others do not notice, to perceive situations with clarity. But sight also calls for kindness: to look is not to judge. May your gaze become a light that protects and helps others grow, like the enclosure of Heth."
+    },
+    {
+      "order": 5,
+      "icu": [
+        11
+      ],
+      "hebrew": "אב",
+      "name": "Av",
+      "period": "July–August",
+      "letter": 9,
+      "sign": "Leo",
+      "gift": "Hearing",
+      "giftText": "You were born under the letter Teth, and the Sefer Yetzirah entrusts it with the gift of hearing. Teth is hidden goodness, and you know how to hear what is left unsaid, the pain or the joy behind the words. Av is a month of mourning in the tradition, but also of consolation: after sorrow comes the time of comfort. Your listening is a true gift for those around you. Listen also to your own inner voice: it has things to tell you."
+    },
+    {
+      "order": 6,
+      "icu": [
+        12
+      ],
+      "hebrew": "אלול",
+      "name": "Elul",
+      "period": "August–September",
+      "letter": 10,
+      "sign": "Virgo",
+      "gift": "Action",
+      "giftText": "You were born under the letter Yod, the hand, and the Sefer Yetzirah entrusts it with the gift of action. Elul is the month of preparation, when one takes stock before the new year. You are someone who acts, who sets their hand to the work, who turns ideas into reality. Like Yod, the smallest of the letters, your simple gestures reach further than you think. Act with heart, and your hands will become a blessing."
+    },
+    {
+      "order": 7,
+      "icu": [
+        0
+      ],
+      "hebrew": "תשרי",
+      "name": "Tishrei",
+      "period": "September–October",
+      "letter": 12,
+      "sign": "Libra",
+      "gift": "Union",
+      "giftText": "You were born under the letter Lamed, and the Sefer Yetzirah entrusts it with the gift of union, the ability to unite deeply with another. Tishrei is the month of the great festivals: the New Year, the Day of Atonement, the Feast of Tabernacles when people rejoice together. Relationship is your element: you love to create true and fruitful bonds. Lamed, the letter of the heart and of learning, reminds you that we learn to love all our life. Your strength lies in encounter."
+    },
+    {
+      "order": 8,
+      "icu": [
+        1
+      ],
+      "hebrew": "חשון",
+      "name": "Cheshvan",
+      "period": "October–November",
+      "letter": 14,
+      "sign": "Scorpio",
+      "gift": "Smell",
+      "giftText": "You were born under the letter Nun, and the Sefer Yetzirah entrusts it with the gift of smell. Tradition sees smell as the most spiritual of the senses, the one that perceives the invisible: you have intuition, you “sense” situations and people. Cheshvan is a month without festivals, an ordinary time when faithfulness is lived day by day. Like Nun, the fish that moves beneath the surface, your strength is quiet and steady. Trust your inner instinct."
+    },
+    {
+      "order": 9,
+      "icu": [
+        2
+      ],
+      "hebrew": "כסלו",
+      "name": "Kislev",
+      "period": "November–December",
+      "letter": 15,
+      "sign": "Sagittarius",
+      "gift": "Sleep",
+      "giftText": "You were born under the letter Samekh, and the Sefer Yetzirah entrusts it with the gift of sleep. Sleep is the time when we let go, when we allow ourselves to be carried, and Samekh is precisely the letter of support. Kislev is the month of Hanukkah, the festival of lights kindled in the heart of the longest nights. You know how to find peace and trust, even in the darkness. Your dreams and your times of rest are a source of inspiration: take care of them."
+    },
+    {
+      "order": 10,
+      "icu": [
+        3
+      ],
+      "hebrew": "טבת",
+      "name": "Tevet",
+      "period": "December–January",
+      "letter": 16,
+      "sign": "Capricorn",
+      "gift": "Anger",
+      "giftText": "You were born under the letter Ayin, and the Sefer Yetzirah entrusts it with anger. This may come as a surprise, but righteous anger is a strength: the one that refuses injustice and protects the weakest. Your challenge is to turn this fire into positive energy, without letting it consume you or hurt others. Ayin, the eye, invites you to look carefully before reacting. Tevet is a cold month: your ardor can bring warmth to it, if you master it. Anger transformed becomes courage."
+    },
+    {
+      "order": 11,
+      "icu": [
+        4
+      ],
+      "hebrew": "שבט",
+      "name": "Shevat",
+      "period": "January–February",
+      "letter": 18,
+      "sign": "Aquarius",
+      "gift": "Taste",
+      "giftText": "You were born under the letter Tsadi, and the Sefer Yetzirah entrusts it with the gift of taste. Shevat is the month of the New Year of the Trees, when we taste the fruits of the earth and give thanks. You know how to savor life, to appreciate what is good, to tell what nourishes from what does not. Taste is also discernment: what the sages call “the taste of good sense”. Like the righteous one of Tsadi, choose what is good for you and for others."
+    },
+    {
+      "order": 12,
+      "icu": [
+        5,
+        6
+      ],
+      "hebrew": "אדר",
+      "name": "Adar",
+      "period": "February–March",
+      "letter": 19,
+      "sign": "Pisces",
+      "gift": "Laughter",
+      "giftText": "You were born under the letter Qoph, and the Sefer Yetzirah entrusts it with the gift of laughter. Adar is the month of Purim, the most joyful festival of the year, and tradition says: “When Adar comes, joy increases.” You have the ability to bring joy to life, to step back with humor, to lighten what weighs heavy. Laughter is not superficial: it can heal and lift up. Qoph also reminds us that holiness touches simple things, and your joy is part of it."
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "calendarDay": "SUNDAY",
+      "name": "Sunday",
+      "hebrewDay": "יום ראשון",
+      "letter": 2,
+      "path": [
+        "wisdom",
+        "folly"
+      ],
+      "pathText": "You were born on the first day, under the letter Beth, the house. The Sefer Yetzirah entrusts it with the path between wisdom and folly. Your life invites you to build with wisdom, as one builds a solid house. But a touch of folly, in the good sense of the word, can also open paths that caution would not have dared. Your challenge is to find the balance between these two forces."
+    },
+    {
+      "day": 2,
+      "calendarDay": "MONDAY",
+      "name": "Monday",
+      "hebrewDay": "יום שני",
+      "letter": 3,
+      "path": [
+        "wealth",
+        "poverty"
+      ],
+      "pathText": "You were born on the second day, under the letter Gimel, the one who gives. The Sefer Yetzirah entrusts it with the path between wealth and poverty. It is not only about money: there is the wealth of the heart, of bonds, of time given. Gimel teaches you that true wealth grows when it is shared. Your path is to learn to give and to receive in the right measure."
+    },
+    {
+      "day": 3,
+      "calendarDay": "TUESDAY",
+      "name": "Tuesday",
+      "hebrewDay": "יום שלישי",
+      "letter": 4,
+      "path": [
+        "fruitfulness",
+        "desolation"
+      ],
+      "pathText": "You were born on the third day, under the letter Daleth, the door. The Sefer Yetzirah entrusts it with the path between fruitfulness and desolation. According to Genesis, it was on the third day that the earth brought forth plants and trees. Your life is called to bear fruit: projects, bonds, something to pass on. Even dry seasons can prepare a new blossoming."
+    },
+    {
+      "day": 4,
+      "calendarDay": "WEDNESDAY",
+      "name": "Wednesday",
+      "hebrewDay": "יום רביעי",
+      "letter": 11,
+      "path": [
+        "life",
+        "death"
+      ],
+      "pathText": "You were born on the fourth day, under the letter Kaph, the open palm. The Sefer Yetzirah entrusts it with the path between life and death, that is, between what gives life and what puts it out. The Torah says: “Choose life.” Your path is to choose, day after day, what makes you alive and what gives life to others. It was on the fourth day that the sun and the lights of heaven were created: the light is calling you."
+    },
+    {
+      "day": 5,
+      "calendarDay": "THURSDAY",
+      "name": "Thursday",
+      "hebrewDay": "יום חמישי",
+      "letter": 17,
+      "path": [
+        "mastery",
+        "dependence"
+      ],
+      "pathText": "You were born on the fifth day, under the letter Pe, the mouth. The Sefer Yetzirah entrusts it with the path between mastery and dependence. Your life invites you to become master of yourself, of your words and of your choices, without dominating others. But it also teaches you that agreeing to depend on others, with trust, is not a weakness. Your path is to find true freedom."
+    },
+    {
+      "day": 6,
+      "calendarDay": "FRIDAY",
+      "name": "Friday",
+      "hebrewDay": "יום שישי",
+      "letter": 20,
+      "path": [
+        "peace",
+        "war"
+      ],
+      "pathText": "You were born on the sixth day, under the letter Resh, the head. The Sefer Yetzirah entrusts it with the path between peace and war. It was on the sixth day that the human being was created, and it is the eve of Shabbat, the day of peace. Your life calls you to be a peacemaker, within yourself and around you. The battles you fight have meaning if they lead to peace."
+    },
+    {
+      "day": 7,
+      "calendarDay": "SATURDAY",
+      "name": "Saturday",
+      "hebrewDay": "שבת",
+      "letter": 22,
+      "path": [
+        "grace",
+        "ugliness"
+      ],
+      "pathText": "You were born on the seventh day, Shabbat, under the letter Tav, the seal. The Sefer Yetzirah entrusts it with the path between grace and ugliness. Your life invites you to recognize and to bring forth beauty, in things as in people. Grace is not only appearance: it is the light that shines from a person at peace. Born on the day of rest, you carry within you a share of this harmony."
+    }
+  ]
+}

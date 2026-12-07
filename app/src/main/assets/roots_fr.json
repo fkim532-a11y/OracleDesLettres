@@ -1,0 +1,4229 @@
+{
+  "roots": [
+    {
+      "root": "אהב",
+      "letters": [
+        1,
+        5,
+        2
+      ],
+      "meaning": "aimer",
+      "example": "אהבה",
+      "exampleTranslit": "ahava",
+      "exampleMeaning": "amour",
+      "message": "De cette racine vient ahava, l'amour ; certains maîtres y entendent hav, « donne ». On aime ce à quoi l'on donne de soi. À quoi, ou à qui, donnez-vous aujourd'hui ?"
+    },
+    {
+      "root": "אכל",
+      "letters": [
+        1,
+        11,
+        12
+      ],
+      "meaning": "manger",
+      "example": "אוכל",
+      "exampleTranslit": "okhel",
+      "exampleMeaning": "nourriture",
+      "message": "De la même racine viennent okhel, la nourriture, et maakhal, l'aliment. Ce qui nous nourrit devient une part de nous. De quoi votre âme se nourrit-elle en ce moment ?"
+    },
+    {
+      "root": "אמנ",
+      "letters": [
+        1,
+        13,
+        14
+      ],
+      "meaning": "croire, être fidèle",
+      "example": "אמונה",
+      "exampleTranslit": "emouna",
+      "exampleMeaning": "foi, confiance",
+      "message": "De cette racine naissent emouna, la foi, et amen, « c'est sûr ». En hébreu, croire, c'est d'abord s'appuyer sur ce qui tient. Sur quoi pouvez-vous vous appuyer en confiance ?"
+    },
+    {
+      "root": "אמר",
+      "letters": [
+        1,
+        13,
+        20
+      ],
+      "meaning": "dire",
+      "example": "מאמר",
+      "exampleTranslit": "maamar",
+      "exampleMeaning": "parole, article",
+      "message": "De cette racine viennent maamar, la parole, et imra, le mot choisi. Le psaume dit de la Création : « Il dit, et cela fut. » Quelle parole attend d'être dite par vous ?"
+    },
+    {
+      "root": "אספ",
+      "letters": [
+        1,
+        15,
+        17
+      ],
+      "meaning": "rassembler",
+      "example": "אסיפה",
+      "exampleTranslit": "asefa",
+      "exampleMeaning": "assemblée",
+      "message": "De cette racine viennent asefa, l'assemblée, et osef, la collection. Rassembler, c'est rendre à chaque chose sa place parmi les autres. Qu'avez-vous besoin de réunir ?"
+    },
+    {
+      "root": "ארכ",
+      "letters": [
+        1,
+        20,
+        11
+      ],
+      "meaning": "être long, durer",
+      "example": "אורך",
+      "exampleTranslit": "orekh",
+      "exampleMeaning": "longueur",
+      "message": "La Bible dit de Dieu qu'il est erekh apayim, « long à la colère » : sa patience prend du temps. Ce qui dure demande de la lenteur. Que pourriez-vous laisser mûrir sans le presser ?"
+    },
+    {
+      "root": "אור",
+      "letters": [
+        1,
+        6,
+        20
+      ],
+      "meaning": "briller, éclairer",
+      "example": "אור",
+      "exampleTranslit": "or",
+      "exampleMeaning": "lumière",
+      "message": "Or, la lumière, est la première parole de la Création : « Que la lumière soit. » Avant toute chose, il fallait voir. Qu'est-ce qui demande à être éclairé dans votre vie ?"
+    },
+    {
+      "root": "אמצ",
+      "letters": [
+        1,
+        13,
+        18
+      ],
+      "meaning": "être courageux",
+      "example": "אומץ",
+      "exampleTranslit": "omets",
+      "exampleMeaning": "courage",
+      "message": "De cette racine vient omets, le courage ; Dieu dit à Josué : « Sois fort et courageux. » En hébreu, le courage est une force qu'on rassemble en soi. Où avez-vous besoin de ce souffle aujourd'hui ?"
+    },
+    {
+      "root": "אבד",
+      "letters": [
+        1,
+        2,
+        4
+      ],
+      "meaning": "se perdre",
+      "example": "אבדה",
+      "exampleTranslit": "aveda",
+      "exampleMeaning": "objet perdu",
+      "message": "Rendre un objet perdu, hashavat aveda, est un commandement de la Torah. Ce qui s'égare peut toujours retrouver son chemin. Qu'avez-vous perdu de vue que vous aimeriez retrouver ?"
+    },
+    {
+      "root": "אסר",
+      "letters": [
+        1,
+        15,
+        20
+      ],
+      "meaning": "lier, attacher",
+      "example": "אסור",
+      "exampleTranslit": "asour",
+      "exampleMeaning": "interdit",
+      "message": "De cette racine viennent assir, le prisonnier, et issour, l'interdit. Un lien peut tenir ou enfermer, selon qu'on le choisit ou qu'on le subit. Quel lien, en vous, demande à être regardé ?"
+    },
+    {
+      "root": "בוא",
+      "letters": [
+        2,
+        6,
+        1
+      ],
+      "meaning": "venir, entrer",
+      "example": "מבוא",
+      "exampleTranslit": "mavo",
+      "exampleMeaning": "entrée, introduction",
+      "message": "De cette racine vient mavo, l'entrée ; bo veut dire « viens ». Toute arrivée commence par un seuil qu'on ose franchir. Quelle porte vous invite à entrer ?"
+    },
+    {
+      "root": "בחר",
+      "letters": [
+        2,
+        8,
+        20
+      ],
+      "meaning": "choisir",
+      "example": "בחירה",
+      "exampleTranslit": "behira",
+      "exampleMeaning": "choix",
+      "message": "De cette racine vient behira, le choix ; behira hofshit est le libre arbitre. La tradition enseigne que l'homme est libre de choisir son chemin. Quel choix attend votre décision ?"
+    },
+    {
+      "root": "בטח",
+      "letters": [
+        2,
+        9,
+        8
+      ],
+      "meaning": "avoir confiance",
+      "example": "ביטחון",
+      "exampleTranslit": "bitahon",
+      "exampleMeaning": "confiance, sécurité",
+      "message": "De cette racine viennent bitahon, la confiance, et lavetah, « en sécurité ». En hébreu, avoir confiance, c'est pouvoir se reposer. Où pourriez-vous déposer votre inquiétude ?"
+    },
+    {
+      "root": "בינ",
+      "letters": [
+        2,
+        10,
+        14
+      ],
+      "meaning": "comprendre, discerner",
+      "example": "בינה",
+      "exampleTranslit": "bina",
+      "exampleMeaning": "intelligence",
+      "message": "De cette racine viennent bina, l'intelligence, et bein, « entre ». Comprendre, c'est savoir distinguer une chose d'une autre. Entre quoi et quoi devez-vous discerner aujourd'hui ?"
+    },
+    {
+      "root": "בכה",
+      "letters": [
+        2,
+        11,
+        5
+      ],
+      "meaning": "pleurer",
+      "example": "בכי",
+      "exampleTranslit": "bekhi",
+      "exampleMeaning": "pleurs",
+      "message": "De cette racine vient bekhi, les pleurs. La tradition dit que les portes des larmes ne sont jamais fermées. Quelles larmes demandent à être accueillies plutôt que retenues ?"
+    },
+    {
+      "root": "בנה",
+      "letters": [
+        2,
+        14,
+        5
+      ],
+      "meaning": "construire",
+      "example": "בניין",
+      "exampleTranslit": "binyan",
+      "exampleMeaning": "bâtiment",
+      "message": "De cette racine vient binyan, le bâtiment ; les Sages rapprochent banim, les enfants, de bonim, les bâtisseurs. Ce qu'on élève nous élève à son tour. Que construisez-vous, pierre après pierre ?"
+    },
+    {
+      "root": "בקש",
+      "letters": [
+        2,
+        19,
+        21
+      ],
+      "meaning": "chercher, demander",
+      "example": "בקשה",
+      "exampleTranslit": "bakasha",
+      "exampleMeaning": "demande, prière",
+      "message": "De cette racine vient bakasha, la demande, qui est aussi la prière. Chercher, c'est déjà se tourner vers quelque chose. Que cherchez-vous vraiment, sous votre question ?"
+    },
+    {
+      "root": "ברא",
+      "letters": [
+        2,
+        20,
+        1
+      ],
+      "meaning": "créer",
+      "example": "בריאה",
+      "exampleTranslit": "beria",
+      "exampleMeaning": "création",
+      "message": "Dans la Bible, bara, « créer », ne se dit que de Dieu : « Au commencement, Dieu créa. » C'est faire naître ce qui n'existait pas. Qu'est-ce qui, en vous, demande à naître ?"
+    },
+    {
+      "root": "ברכ",
+      "letters": [
+        2,
+        20,
+        11
+      ],
+      "meaning": "bénir",
+      "example": "ברכה",
+      "exampleTranslit": "berakha",
+      "exampleMeaning": "bénédiction",
+      "message": "De cette racine viennent berakha, la bénédiction, et berekh, le genou. Bénir, c'est peut-être s'incliner devant ce qui nous est donné. Quelle bénédiction pourriez-vous reconnaître aujourd'hui ?"
+    },
+    {
+      "root": "בדל",
+      "letters": [
+        2,
+        4,
+        12
+      ],
+      "meaning": "séparer, distinguer",
+      "example": "הבדלה",
+      "exampleTranslit": "havdala",
+      "exampleMeaning": "séparation",
+      "message": "La havdala marque la fin du shabbat : elle sépare le temps sacré du temps ordinaire. Distinguer, c'est rendre à chaque chose sa juste place. Qu'avez-vous besoin de séparer pour y voir clair ?"
+    },
+    {
+      "root": "בטל",
+      "letters": [
+        2,
+        9,
+        12
+      ],
+      "meaning": "cesser, annuler",
+      "example": "ביטול",
+      "exampleTranslit": "bitoul",
+      "exampleMeaning": "annulation",
+      "message": "De cette racine vient bitoul, l'annulation ; les maîtres hassidiques parlent du bitoul, l'effacement de soi devant plus grand que soi. Laisser tomber peut libérer. Que pourriez-vous déposer ?"
+    },
+    {
+      "root": "ברח",
+      "letters": [
+        2,
+        20,
+        8
+      ],
+      "meaning": "fuir",
+      "example": "בריחה",
+      "exampleTranslit": "brikha",
+      "exampleMeaning": "fuite",
+      "message": "« Jonas se leva pour fuir » : sa fuite le ramena pourtant à ce qu'il devait accomplir. Ce qu'on fuit nous attend souvent plus loin. De quoi vous détournez-vous en ce moment ?"
+    },
+    {
+      "root": "בשר",
+      "letters": [
+        2,
+        21,
+        20
+      ],
+      "meaning": "annoncer",
+      "example": "בשורה",
+      "exampleTranslit": "bessora",
+      "exampleMeaning": "annonce, nouvelle",
+      "message": "De cette racine vient bessora, la nouvelle ; ses lettres sont aussi celles de bassar, la chair. Une bonne nouvelle se vit dans le corps autant que dans l'esprit. Quelle nouvelle attendez-vous, ou portez-vous ?"
+    },
+    {
+      "root": "גדל",
+      "letters": [
+        3,
+        4,
+        12
+      ],
+      "meaning": "grandir",
+      "example": "גדול",
+      "exampleTranslit": "gadol",
+      "exampleMeaning": "grand",
+      "message": "De cette racine viennent gadol, grand, et migdal, la tour. Grandir, c'est s'élever sans perdre ses racines. Dans quel domaine sentez-vous que vous grandissez ?"
+    },
+    {
+      "root": "גור",
+      "letters": [
+        3,
+        6,
+        20
+      ],
+      "meaning": "séjourner, habiter",
+      "example": "מגורים",
+      "exampleTranslit": "megourim",
+      "exampleMeaning": "habitation",
+      "message": "De cette racine viennent megourim, l'habitation, et guer, l'étranger qui réside. La Torah rappelle : « Vous avez été étrangers en Égypte. » Où vous sentez-vous de passage, et où chez vous ?"
+    },
+    {
+      "root": "גלה",
+      "letters": [
+        3,
+        12,
+        5
+      ],
+      "meaning": "révéler, dévoiler",
+      "example": "גילוי",
+      "exampleTranslit": "guiloui",
+      "exampleMeaning": "révélation",
+      "message": "De cette racine viennent guiloui, la révélation, et galout, l'exil. Partir loin découvre parfois ce qui était caché. Qu'est-ce qui cherche à se révéler à vous ?"
+    },
+    {
+      "root": "גמל",
+      "letters": [
+        3,
+        13,
+        12
+      ],
+      "meaning": "faire du bien, rétribuer",
+      "example": "גמול",
+      "exampleTranslit": "gmoul",
+      "exampleMeaning": "rétribution",
+      "message": "De cette racine vient guemilout hassadim, les actes de bonté, que les Sages placent parmi les piliers du monde. Faire le bien, c'est donner sans compter. Quel geste de bonté vous est proposé aujourd'hui ?"
+    },
+    {
+      "root": "גבר",
+      "letters": [
+        3,
+        2,
+        20
+      ],
+      "meaning": "être fort, l'emporter",
+      "example": "גבורה",
+      "exampleTranslit": "guevoura",
+      "exampleMeaning": "force, vaillance",
+      "message": "De cette racine vient guevoura, la force. Les Pirkei Avot demandent : « Qui est fort ? Celui qui maîtrise son penchant. » Sur quoi votre force est-elle appelée à s'exercer ?"
+    },
+    {
+      "root": "גאל",
+      "letters": [
+        3,
+        1,
+        12
+      ],
+      "meaning": "racheter, délivrer",
+      "example": "גאולה",
+      "exampleTranslit": "gueoula",
+      "exampleMeaning": "délivrance, rédemption",
+      "message": "De cette racine viennent gueoula, la délivrance, et goël, le proche qui rachète, comme Boaz pour Ruth. La délivrance passe souvent par un lien. Qui pourrait vous aider, ou qui pourriez-vous aider ?"
+    },
+    {
+      "root": "גשמ",
+      "letters": [
+        3,
+        21,
+        13
+      ],
+      "meaning": "pleuvoir",
+      "example": "גשם",
+      "exampleTranslit": "geshem",
+      "exampleMeaning": "pluie",
+      "message": "De cette racine viennent guéchem, la pluie, et gashmiout, la matière. La pluie descend du ciel pour faire germer la terre. Qu'est-ce qui, dans votre vie, attend d'être arrosé ?"
+    },
+    {
+      "root": "גלל",
+      "letters": [
+        3,
+        12,
+        12
+      ],
+      "meaning": "rouler",
+      "example": "גלגל",
+      "exampleTranslit": "galgal",
+      "exampleMeaning": "roue",
+      "message": "De cette racine viennent galgal, la roue, et meguila, le rouleau qu'on déroule. Ce qui roule revient, mais jamais tout à fait au même endroit. Quel cycle de votre vie recommence en ce moment ?"
+    },
+    {
+      "root": "דבר",
+      "letters": [
+        4,
+        2,
+        20
+      ],
+      "meaning": "parler",
+      "example": "דבר",
+      "exampleTranslit": "davar",
+      "exampleMeaning": "parole, chose",
+      "message": "Davar veut dire à la fois « parole » et « chose » : en hébreu, ce qui est dit prend corps. Ses lettres sont aussi celles de midbar, le désert, où la Torah fut donnée. Quelle parole voulez-vous voir devenir réelle ?"
+    },
+    {
+      "root": "דרש",
+      "letters": [
+        4,
+        20,
+        21
+      ],
+      "meaning": "chercher, interpréter",
+      "example": "מדרש",
+      "exampleTranslit": "midrash",
+      "exampleMeaning": "interprétation, enseignement",
+      "message": "De cette racine vient midrash, l'interprétation qui cherche sous les mots. Isaïe dit : « Cherchez l'Éternel pendant qu'il se laisse trouver. » Quelle question mérite que vous creusiez plus profond ?"
+    },
+    {
+      "root": "דרכ",
+      "letters": [
+        4,
+        20,
+        11
+      ],
+      "meaning": "marcher, fouler",
+      "example": "דרך",
+      "exampleTranslit": "derekh",
+      "exampleMeaning": "chemin",
+      "message": "De cette racine vient derekh, le chemin ; derekh erets, « le chemin de la terre », désigne la droiture de chaque jour. Un chemin se fait en marchant. Sur quelle route vos pas vous portent-ils ?"
+    },
+    {
+      "root": "דמה",
+      "letters": [
+        4,
+        13,
+        5
+      ],
+      "meaning": "ressembler",
+      "example": "דמיון",
+      "exampleTranslit": "dimyon",
+      "exampleMeaning": "imagination",
+      "message": "L'homme fut créé « à notre image, selon notre ressemblance » : kidmoutenou vient de cette racine, comme dimyon, l'imagination. Imaginer, c'est voir ce qui pourrait être. Quelle image de vous-même voulez-vous faire grandir ?"
+    },
+    {
+      "root": "דינ",
+      "letters": [
+        4,
+        10,
+        14
+      ],
+      "meaning": "juger",
+      "example": "דין",
+      "exampleTranslit": "din",
+      "exampleMeaning": "jugement",
+      "message": "De cette racine viennent din, le jugement, et beit din, le tribunal ; dans l'Arbre de Vie, le Din est la rigueur qui pose des limites. La justice commence par un regard juste. Sur quoi devez-vous poser un jugement clair ?"
+    },
+    {
+      "root": "דלק",
+      "letters": [
+        4,
+        12,
+        19
+      ],
+      "meaning": "allumer, brûler",
+      "example": "הדלקה",
+      "exampleTranslit": "hadlaka",
+      "exampleMeaning": "allumage",
+      "message": "De cette racine vient hadlaka, l'allumage, comme celui des bougies du shabbat. Une flamme en allume une autre sans rien perdre. Quelle lumière pourriez-vous transmettre ?"
+    },
+    {
+      "root": "דשא",
+      "letters": [
+        4,
+        21,
+        1
+      ],
+      "meaning": "verdir",
+      "example": "דשא",
+      "exampleTranslit": "deshe",
+      "exampleMeaning": "herbe verte",
+      "message": "Au troisième jour, Dieu dit : « Que la terre fasse pousser la verdure », deshe. Le psaume dit : « Il me fait reposer dans de verts pâturages. » Où trouvez-vous votre lieu de repos et de renouveau ?"
+    },
+    {
+      "root": "הלכ",
+      "letters": [
+        5,
+        12,
+        11
+      ],
+      "meaning": "aller, marcher",
+      "example": "הליכה",
+      "exampleTranslit": "halikha",
+      "exampleMeaning": "marche",
+      "message": "De cette racine vient halikha, la marche, et aussi halakha, la loi : en hébreu, la règle est une manière de marcher. Avancer pas à pas suffit. Quel est votre prochain pas ?"
+    },
+    {
+      "root": "הלל",
+      "letters": [
+        5,
+        12,
+        12
+      ],
+      "meaning": "louer, célébrer",
+      "example": "הלל",
+      "exampleTranslit": "hallel",
+      "exampleMeaning": "louange",
+      "message": "De cette racine vient hallel, la louange, comme dans halelouya, « louez Yah ». Louer, c'est voir ce qui est bon et le dire. Que pourriez-vous célébrer aujourd'hui ?"
+    },
+    {
+      "root": "הפכ",
+      "letters": [
+        5,
+        17,
+        11
+      ],
+      "meaning": "retourner, changer",
+      "example": "הפך",
+      "exampleTranslit": "hefekh",
+      "exampleMeaning": "contraire",
+      "message": "Le livre d'Esther dit : « Et tout fut renversé » : le malheur annoncé devint délivrance. Les Sages disent de la Torah : « Tourne-la et retourne-la, car tout est en elle. » Qu'est-ce qui, vu autrement, changerait de sens ?"
+    },
+    {
+      "root": "הגה",
+      "letters": [
+        5,
+        3,
+        5
+      ],
+      "meaning": "méditer, murmurer",
+      "example": "הגות",
+      "exampleTranslit": "haguout",
+      "exampleMeaning": "réflexion, méditation",
+      "message": "Le premier psaume dit du juste : « Il médite sa loi jour et nuit », yehgué, murmure. En hébreu, méditer, c'est faire résonner un mot en soi. Quel mot voulez-vous murmurer aujourd'hui ?"
+    },
+    {
+      "root": "זכר",
+      "letters": [
+        7,
+        11,
+        20
+      ],
+      "meaning": "se souvenir",
+      "example": "זיכרון",
+      "exampleTranslit": "zikaron",
+      "exampleMeaning": "mémoire, souvenir",
+      "message": "De cette racine viennent zikaron, la mémoire, et zakhor, « souviens-toi », le commandement du shabbat. Se souvenir garde vivant ce qui compte. Quel souvenir vous éclaire en ce moment ?"
+    },
+    {
+      "root": "זרע",
+      "letters": [
+        7,
+        20,
+        16
+      ],
+      "meaning": "semer",
+      "example": "זרע",
+      "exampleTranslit": "zera",
+      "exampleMeaning": "semence",
+      "message": "De cette racine vient zera, la semence. Le psaume dit : « Ceux qui sèment dans les larmes moissonneront dans la joie. » Que semez-vous aujourd'hui pour demain ?"
+    },
+    {
+      "root": "זהר",
+      "letters": [
+        7,
+        5,
+        20
+      ],
+      "meaning": "briller, avertir",
+      "example": "זוהר",
+      "exampleTranslit": "zohar",
+      "exampleMeaning": "éclat, splendeur",
+      "message": "De cette racine vient zohar, l'éclat, qui a donné son nom au grand livre de la Kabbale. Daniel dit : « Les sages brilleront comme l'éclat du firmament. » Quelle lumière cherche à briller à travers vous ?"
+    },
+    {
+      "root": "חבר",
+      "letters": [
+        8,
+        2,
+        20
+      ],
+      "meaning": "unir, associer",
+      "example": "חבר",
+      "exampleTranslit": "haver",
+      "exampleMeaning": "ami, compagnon",
+      "message": "De cette racine viennent haver, l'ami, et hevra, la société. Les Pirkei Avot conseillent : « Fais-toi un maître, et acquiers-toi un ami. » Avec qui êtes-vous appelé(e) à vous unir ?"
+    },
+    {
+      "root": "חדש",
+      "letters": [
+        8,
+        4,
+        21
+      ],
+      "meaning": "être nouveau",
+      "example": "חודש",
+      "exampleTranslit": "hodesh",
+      "exampleMeaning": "mois (nouvelle lune)",
+      "message": "De cette racine viennent hadash, nouveau, et hodesh, le mois qui commence à la nouvelle lune. La lune se renouvelle sans cesse, et c'est pourtant la même. Qu'est-ce qui demande à être renouvelé en vous ?"
+    },
+    {
+      "root": "חזק",
+      "letters": [
+        8,
+        7,
+        19
+      ],
+      "meaning": "être fort",
+      "example": "חזק",
+      "exampleTranslit": "hazak",
+      "exampleMeaning": "fort",
+      "message": "« Hazak, hazak, venit'hazek ! » : « Sois fort, sois fort, et fortifions-nous », dit-on à la fin de chaque livre de la Torah. La force se reçoit aussi des autres. Qui pourrait vous fortifier, ou qui pourriez-vous fortifier ?"
+    },
+    {
+      "root": "חיה",
+      "letters": [
+        8,
+        10,
+        5
+      ],
+      "meaning": "vivre",
+      "example": "חיים",
+      "exampleTranslit": "hayim",
+      "exampleMeaning": "vie",
+      "message": "De cette racine vient hayim, la vie, toujours au pluriel en hébreu ; on trinque en disant « Le'haïm ! », à la vie. La Torah dit : « Choisis la vie. » Qu'est-ce qui vous fait vous sentir vivant(e) ?"
+    },
+    {
+      "root": "חכמ",
+      "letters": [
+        8,
+        11,
+        13
+      ],
+      "meaning": "être sage",
+      "example": "חכמה",
+      "exampleTranslit": "hokhma",
+      "exampleMeaning": "sagesse",
+      "message": "De cette racine vient hokhma, la sagesse, la deuxième sphère de l'Arbre de Vie. Les Pirkei Avot demandent : « Qui est sage ? Celui qui apprend de tout homme. » De qui pourriez-vous apprendre aujourd'hui ?"
+    },
+    {
+      "root": "חלמ",
+      "letters": [
+        8,
+        12,
+        13
+      ],
+      "meaning": "rêver",
+      "example": "חלום",
+      "exampleTranslit": "halom",
+      "exampleMeaning": "rêve",
+      "message": "De cette racine vient halom, le rêve, celui de Joseph et de Jacob. Le Talmud dit : « Un rêve qui n'est pas interprété est comme une lettre qui n'est pas lue. » Quel rêve attend que vous l'écoutiez ?"
+    },
+    {
+      "root": "חננ",
+      "letters": [
+        8,
+        14,
+        14
+      ],
+      "meaning": "faire grâce",
+      "example": "חן",
+      "exampleTranslit": "hen",
+      "exampleMeaning": "grâce",
+      "message": "De cette racine viennent hen, la grâce, et les prénoms Hanna et Yohanan. La bénédiction des prêtres dit : « Que l'Éternel fasse briller sa face vers toi et t'accorde sa grâce. » Quelle grâce avez-vous reçue sans la demander ?"
+    },
+    {
+      "root": "חסד",
+      "letters": [
+        8,
+        15,
+        4
+      ],
+      "meaning": "être bienveillant",
+      "example": "חסד",
+      "exampleTranslit": "hessed",
+      "exampleMeaning": "bonté, bienveillance",
+      "message": "De cette racine vient hessed, la bonté, la sphère d'Abraham dans l'Arbre de Vie. Le psaume dit : « Le monde est bâti par la bonté. » Quel acte de bonté pourrait bâtir votre journée ?"
+    },
+    {
+      "root": "חשב",
+      "letters": [
+        8,
+        21,
+        2
+      ],
+      "meaning": "penser",
+      "example": "מחשבה",
+      "exampleTranslit": "mahshava",
+      "exampleMeaning": "pensée",
+      "message": "De cette racine viennent mahshava, la pensée, et heshbon hanefesh, l'examen de soi. Penser, c'est aussi faire ses comptes avec soi-même. Que vous dit votre bilan intérieur ?"
+    },
+    {
+      "root": "חטא",
+      "letters": [
+        8,
+        9,
+        1
+      ],
+      "meaning": "manquer le but",
+      "example": "חטא",
+      "exampleTranslit": "het",
+      "exampleMeaning": "faute",
+      "message": "Het, la faute, veut d'abord dire « manquer la cible », comme un archer. On peut viser à nouveau. Vers quoi voulez-vous réajuster votre visée ?"
+    },
+    {
+      "root": "חלק",
+      "letters": [
+        8,
+        12,
+        19
+      ],
+      "meaning": "partager",
+      "example": "חלק",
+      "exampleTranslit": "helek",
+      "exampleMeaning": "part",
+      "message": "De cette racine vient helek, la part. Les Pirkei Avot demandent : « Qui est riche ? Celui qui se réjouit de sa part. » Quelle est la part de votre vie dont vous pourriez vous réjouir ?"
+    },
+    {
+      "root": "חפש",
+      "letters": [
+        8,
+        17,
+        21
+      ],
+      "meaning": "chercher, libérer",
+      "example": "חופש",
+      "exampleTranslit": "hofesh",
+      "exampleMeaning": "liberté",
+      "message": "Deux mots partagent ces lettres : hipous, la recherche, et hofesh, la liberté. Chercher libère, et la liberté ouvre la recherche. Que cherchez-vous pour être plus libre ?"
+    },
+    {
+      "root": "חנכ",
+      "letters": [
+        8,
+        14,
+        11
+      ],
+      "meaning": "inaugurer, éduquer",
+      "example": "חינוך",
+      "exampleTranslit": "hinoukh",
+      "exampleMeaning": "éducation",
+      "message": "De cette racine viennent hinoukh, l'éducation, et Hanoukka, l'inauguration du Temple. Les Proverbes disent : « Éduque l'enfant selon sa voie. » Qu'est-ce qui, en vous, demande à être inauguré ?"
+    },
+    {
+      "root": "חשכ",
+      "letters": [
+        8,
+        21,
+        11
+      ],
+      "meaning": "s'obscurcir",
+      "example": "חושך",
+      "exampleTranslit": "hoshekh",
+      "exampleMeaning": "obscurité",
+      "message": "Au commencement, « les ténèbres couvraient l'abîme », hoshekh, avant que la lumière soit dite. Un dicton hassidique dit qu'un peu de lumière chasse beaucoup d'obscurité. Quelle petite lumière pourriez-vous allumer ?"
+    },
+    {
+      "root": "טהר",
+      "letters": [
+        9,
+        5,
+        20
+      ],
+      "meaning": "être pur",
+      "example": "טהרה",
+      "exampleTranslit": "tahara",
+      "exampleMeaning": "pureté",
+      "message": "De cette racine vient tahara, la pureté. Le psaume prie : « Crée en moi un cœur pur, ô Dieu. » Qu'est-ce qui, en vous, aspire à être lavé et renouvelé ?"
+    },
+    {
+      "root": "טעמ",
+      "letters": [
+        9,
+        16,
+        13
+      ],
+      "meaning": "goûter",
+      "example": "טעם",
+      "exampleTranslit": "taam",
+      "exampleMeaning": "goût, sens",
+      "message": "Taam veut dire à la fois le goût et le sens : ce qui a du goût a du sens. Le psaume dit : « Goûtez et voyez que l'Éternel est bon. » Qu'est-ce qui donne de la saveur à votre vie ?"
+    },
+    {
+      "root": "טוב",
+      "letters": [
+        9,
+        6,
+        2
+      ],
+      "meaning": "être bon",
+      "example": "טוב",
+      "exampleTranslit": "tov",
+      "exampleMeaning": "bon, bien",
+      "message": "À chaque jour de la Création, « Dieu vit que cela était bon », ki tov. Voir le bien est le premier regard sur le monde. Quel bien pouvez-vous voir aujourd'hui ?"
+    },
+    {
+      "root": "ידע",
+      "letters": [
+        10,
+        4,
+        16
+      ],
+      "meaning": "savoir, connaître",
+      "example": "דעת",
+      "exampleTranslit": "daat",
+      "exampleMeaning": "connaissance",
+      "message": "De cette racine vient daat, la connaissance ; « Adam connut Ève » : en hébreu, connaître, c'est s'unir. Le vrai savoir passe par la rencontre. Qu'avez-vous besoin de connaître de l'intérieur ?"
+    },
+    {
+      "root": "ילד",
+      "letters": [
+        10,
+        12,
+        4
+      ],
+      "meaning": "enfanter",
+      "example": "ילד",
+      "exampleTranslit": "yeled",
+      "exampleMeaning": "enfant",
+      "message": "De cette racine viennent yeled, l'enfant, et toledot, les générations, qui sont aussi les histoires. Chaque naissance ouvre un récit. Quelle part de vous est en train de naître ?"
+    },
+    {
+      "root": "יצא",
+      "letters": [
+        10,
+        18,
+        1
+      ],
+      "meaning": "sortir",
+      "example": "יציאה",
+      "exampleTranslit": "yetsia",
+      "exampleMeaning": "sortie",
+      "message": "De cette racine vient yetsia, la sortie, comme la sortie d'Égypte. Les maîtres hassidiques lisent Mitsrayim, l'Égypte, comme metsarim, les lieux étroits. De quelle étroitesse êtes-vous appelé(e) à sortir ?"
+    },
+    {
+      "root": "ירא",
+      "letters": [
+        10,
+        20,
+        1
+      ],
+      "meaning": "craindre, révérer",
+      "example": "יראה",
+      "exampleTranslit": "yira",
+      "exampleMeaning": "crainte, révérence",
+      "message": "De cette racine vient yira, la crainte et la révérence. Les Proverbes disent : « Le commencement de la sagesse est la crainte de l'Éternel. » Devant quoi ressentez-vous un respect qui vous grandit ?"
+    },
+    {
+      "root": "ירד",
+      "letters": [
+        10,
+        20,
+        4
+      ],
+      "meaning": "descendre",
+      "example": "ירידה",
+      "exampleTranslit": "yerida",
+      "exampleMeaning": "descente",
+      "message": "De cette racine viennent yerida, la descente, et Yarden, le Jourdain, « celui qui descend ». Les maîtres hassidiques enseignent que toute descente prépare une remontée. Quelle descente pourrait annoncer votre élan ?"
+    },
+    {
+      "root": "ישב",
+      "letters": [
+        10,
+        21,
+        2
+      ],
+      "meaning": "s'asseoir, habiter",
+      "example": "ישיבה",
+      "exampleTranslit": "yeshiva",
+      "exampleMeaning": "lieu d'étude, assise",
+      "message": "De cette racine viennent yeshiva, le lieu d'étude, et shevet, l'assise. Le psaume chante : « Qu'il est bon, qu'il est doux pour des frères d'être assis ensemble ! » Où, et avec qui, pourriez-vous vous poser ?"
+    },
+    {
+      "root": "ישע",
+      "letters": [
+        10,
+        21,
+        16
+      ],
+      "meaning": "sauver",
+      "example": "ישועה",
+      "exampleTranslit": "yeshoua",
+      "exampleMeaning": "salut, délivrance",
+      "message": "De cette racine viennent yeshoua, le salut, et les noms de Josué, Yehoshoua, et d'Isaïe, Yeshayahou. Le salut ouvre de l'espace là où l'on étouffait. Où avez-vous besoin d'air et de délivrance ?"
+    },
+    {
+      "root": "יכל",
+      "letters": [
+        10,
+        11,
+        12
+      ],
+      "meaning": "pouvoir",
+      "example": "יכולת",
+      "exampleTranslit": "yekholet",
+      "exampleMeaning": "capacité",
+      "message": "De cette racine vient yekholet, la capacité. Après sa lutte avec l'ange, Jacob entend : « Tu as lutté avec Dieu et avec les hommes, et tu l'as emporté. » Qu'êtes-vous capable de faire plus que vous ne le croyez ?"
+    },
+    {
+      "root": "יסד",
+      "letters": [
+        10,
+        15,
+        4
+      ],
+      "meaning": "fonder",
+      "example": "יסוד",
+      "exampleTranslit": "yessod",
+      "exampleMeaning": "fondement",
+      "message": "De cette racine vient yessod, le fondement, la sphère qui porte tout l'Arbre de Vie. Les Proverbes disent : « Le juste est le fondement du monde. » Sur quel fondement voulez-vous bâtir ?"
+    },
+    {
+      "root": "יעצ",
+      "letters": [
+        10,
+        16,
+        18
+      ],
+      "meaning": "conseiller",
+      "example": "עצה",
+      "exampleTranslit": "etsa",
+      "exampleMeaning": "conseil",
+      "message": "De cette racine vient etsa, le conseil. Les Proverbes disent : « Le salut est dans le grand nombre des conseillers. » À qui pourriez-vous demander conseil ?"
+    },
+    {
+      "root": "כבד",
+      "letters": [
+        11,
+        2,
+        4
+      ],
+      "meaning": "être lourd, honorer",
+      "example": "כבוד",
+      "exampleTranslit": "kavod",
+      "exampleMeaning": "honneur, gloire",
+      "message": "Kaved veut dire « lourd », et kavod, l'honneur : honorer, c'est donner du poids. « Honore ton père et ta mère », dit la Torah. À qui, ou à quoi, voulez-vous donner son juste poids ?"
+    },
+    {
+      "root": "כתב",
+      "letters": [
+        11,
+        22,
+        2
+      ],
+      "meaning": "écrire",
+      "example": "מכתב",
+      "exampleTranslit": "mikhtav",
+      "exampleMeaning": "lettre (courrier)",
+      "message": "De cette racine viennent mikhtav, la lettre, et ketouvim, les Écrits de la Bible. La Torah dit : « Tu les écriras sur les poteaux de ta maison. » Qu'aimeriez-vous écrire pour ne pas l'oublier ?"
+    },
+    {
+      "root": "כונ",
+      "letters": [
+        11,
+        6,
+        14
+      ],
+      "meaning": "établir, diriger",
+      "example": "כוונה",
+      "exampleTranslit": "kavana",
+      "exampleMeaning": "intention",
+      "message": "De cette racine viennent kavana, l'intention, et nakhon, juste. Le Talmud dit : « Le Saint, béni soit-Il, veut le cœur. » Avec quelle intention voulez-vous vivre cette journée ?"
+    },
+    {
+      "root": "כפר",
+      "letters": [
+        11,
+        17,
+        20
+      ],
+      "meaning": "couvrir, expier",
+      "example": "כיפור",
+      "exampleTranslit": "kipour",
+      "exampleMeaning": "expiation",
+      "message": "De cette racine viennent Kippour, l'expiation, et kapporet, le couvercle de l'arche. Expier, c'est recouvrir pour permettre un nouveau départ. Qu'est-ce qui attend d'être pardonné, à vous ou par vous ?"
+    },
+    {
+      "root": "כתר",
+      "letters": [
+        11,
+        22,
+        20
+      ],
+      "meaning": "couronner",
+      "example": "כתר",
+      "exampleTranslit": "keter",
+      "exampleMeaning": "couronne",
+      "message": "De cette racine vient keter, la couronne, la plus haute sphère de l'Arbre de Vie. Les Pirkei Avot disent : « Il y a trois couronnes, mais celle du bon nom les dépasse toutes. » Quel nom voulez-vous laisser ?"
+    },
+    {
+      "root": "כלל",
+      "letters": [
+        11,
+        12,
+        12
+      ],
+      "meaning": "englober",
+      "example": "כלל",
+      "exampleTranslit": "klal",
+      "exampleMeaning": "règle générale",
+      "message": "De cette racine vient klal, la règle générale. Rabbi Akiva disait de « Aime ton prochain comme toi-même » : « C'est un grand principe de la Torah. » Quel principe tient ensemble toute votre vie ?"
+    },
+    {
+      "root": "כסה",
+      "letters": [
+        11,
+        15,
+        5
+      ],
+      "meaning": "couvrir",
+      "example": "כיסוי",
+      "exampleTranslit": "kissouy",
+      "exampleMeaning": "couverture",
+      "message": "De cette racine vient kissouy, la couverture. Les Proverbes disent : « L'amour couvre toutes les fautes. » Que pourriez-vous couvrir avec bienveillance plutôt que dévoiler ?"
+    },
+    {
+      "root": "לבש",
+      "letters": [
+        12,
+        2,
+        21
+      ],
+      "meaning": "se vêtir",
+      "example": "לבוש",
+      "exampleTranslit": "levoush",
+      "exampleMeaning": "vêtement",
+      "message": "De cette racine vient levoush, le vêtement : au jardin d'Éden, Dieu vêtit lui-même Adam et Ève. Le psaume dit que l'Éternel « se revêt de majesté ». De quelle qualité voulez-vous vous revêtir aujourd'hui ?"
+    },
+    {
+      "root": "למד",
+      "letters": [
+        12,
+        13,
+        4
+      ],
+      "meaning": "apprendre",
+      "example": "תלמיד",
+      "exampleTranslit": "talmid",
+      "exampleMeaning": "élève",
+      "message": "De cette racine viennent talmid, l'élève, et Talmud, l'étude ; la lettre Lamed elle-même en tire son nom. Apprendre fait grandir celui qui apprend comme celui qui enseigne. Qu'avez-vous envie d'apprendre ?"
+    },
+    {
+      "root": "לקח",
+      "letters": [
+        12,
+        19,
+        8
+      ],
+      "meaning": "prendre",
+      "example": "לקח",
+      "exampleTranslit": "lekah",
+      "exampleMeaning": "leçon",
+      "message": "De cette racine vient lekah, la leçon : ce qu'on prend avec soi. Les Proverbes disent : « Je vous donne un bon enseignement. » Quelle leçon pouvez-vous emporter de ce que vous vivez ?"
+    },
+    {
+      "root": "לחמ",
+      "letters": [
+        12,
+        8,
+        13
+      ],
+      "meaning": "combattre, nourrir",
+      "example": "לחם",
+      "exampleTranslit": "lehem",
+      "exampleMeaning": "pain",
+      "message": "Ces lettres donnent lehem, le pain, et milhama, la guerre ; Bethléem est « la maison du pain ». On se bat souvent pour ce qui nourrit. Quel combat mérite vraiment votre énergie ?"
+    },
+    {
+      "root": "מלא",
+      "letters": [
+        13,
+        12,
+        1
+      ],
+      "meaning": "être plein",
+      "example": "מלא",
+      "exampleTranslit": "malé",
+      "exampleMeaning": "plein",
+      "message": "De cette racine vient malé, plein. Isaïe entend les anges chanter : « Toute la terre est pleine de sa gloire. » Qu'est-ce qui remplit votre vie en ce moment ?"
+    },
+    {
+      "root": "מלכ",
+      "letters": [
+        13,
+        12,
+        11
+      ],
+      "meaning": "régner",
+      "example": "מלך",
+      "exampleTranslit": "melekh",
+      "exampleMeaning": "roi",
+      "message": "De cette racine viennent melekh, le roi, et Malkhout, la royauté, la sphère qui touche la terre dans l'Arbre de Vie. Régner, c'est d'abord se gouverner. Sur quoi êtes-vous appelé(e) à régner ?"
+    },
+    {
+      "root": "מצא",
+      "letters": [
+        13,
+        18,
+        1
+      ],
+      "meaning": "trouver",
+      "example": "מציאה",
+      "exampleTranslit": "metsia",
+      "exampleMeaning": "trouvaille",
+      "message": "De cette racine vient metsia, la trouvaille. Les Proverbes disent : « Heureux l'homme qui a trouvé la sagesse. » Qu'avez-vous trouvé récemment sans l'avoir cherché ?"
+    },
+    {
+      "root": "משל",
+      "letters": [
+        13,
+        21,
+        12
+      ],
+      "meaning": "gouverner, comparer",
+      "example": "משל",
+      "exampleTranslit": "mashal",
+      "exampleMeaning": "parabole",
+      "message": "De cette racine viennent mashal, la parabole, et Mishlé, le livre des Proverbes ; le même verbe veut dire « gouverner ». Une image juste guide mieux qu'un ordre. Quelle image pourrait éclairer votre situation ?"
+    },
+    {
+      "root": "מדד",
+      "letters": [
+        13,
+        4,
+        4
+      ],
+      "meaning": "mesurer",
+      "example": "מידה",
+      "exampleTranslit": "mida",
+      "exampleMeaning": "mesure, qualité",
+      "message": "De cette racine vient mida, la mesure, qui veut aussi dire « qualité » du caractère. Les Sages parlent de « mesure pour mesure ». Quelle qualité voulez-vous cultiver avec mesure ?"
+    },
+    {
+      "root": "מחל",
+      "letters": [
+        13,
+        8,
+        12
+      ],
+      "meaning": "pardonner",
+      "example": "מחילה",
+      "exampleTranslit": "mehila",
+      "exampleMeaning": "pardon",
+      "message": "De cette racine vient mehila, le pardon. Le Talmud enseigne que Kippour n'efface pas les fautes envers autrui tant qu'on ne les a pas réparées. À qui pourriez-vous demander pardon, ou l'accorder ?"
+    },
+    {
+      "root": "מטר",
+      "letters": [
+        13,
+        9,
+        20
+      ],
+      "meaning": "pleuvoir",
+      "example": "מטר",
+      "exampleTranslit": "matar",
+      "exampleMeaning": "pluie",
+      "message": "De cette racine vient matar, la pluie. Moïse chante : « Que mon enseignement ruisselle comme la pluie. » Qu'est-ce qui pourrait abreuver ce qui a soif en vous ?"
+    },
+    {
+      "root": "נבא",
+      "letters": [
+        14,
+        2,
+        1
+      ],
+      "meaning": "prophétiser",
+      "example": "נביא",
+      "exampleTranslit": "navi",
+      "exampleMeaning": "prophète",
+      "message": "De cette racine vient navi, le prophète. Moïse s'écrie : « Si seulement tout le peuple de l'Éternel était prophète ! » Quelle intuition parle en vous et demande à être écoutée ?"
+    },
+    {
+      "root": "נגנ",
+      "letters": [
+        14,
+        3,
+        14
+      ],
+      "meaning": "jouer de la musique",
+      "example": "מנגינה",
+      "exampleTranslit": "manguina",
+      "exampleMeaning": "mélodie",
+      "message": "De cette racine viennent manguina, la mélodie, et nigoun, le chant sans paroles des hassidim. Pour Élisée, « quand le musicien joua, la main de l'Éternel fut sur lui ». Quelle musique apaise ou éveille votre âme ?"
+    },
+    {
+      "root": "נתנ",
+      "letters": [
+        14,
+        22,
+        14
+      ],
+      "meaning": "donner",
+      "example": "מתנה",
+      "exampleTranslit": "matana",
+      "exampleMeaning": "cadeau",
+      "message": "De cette racine viennent matana, le cadeau, et matan Torah, le don de la Torah ; נתן se lit pareil dans les deux sens. Donner revient vers celui qui donne. Que pourriez-vous offrir aujourd'hui ?"
+    },
+    {
+      "root": "נשא",
+      "letters": [
+        14,
+        21,
+        1
+      ],
+      "meaning": "porter, élever",
+      "example": "נשיא",
+      "exampleTranslit": "nassi",
+      "exampleMeaning": "prince, chef",
+      "message": "De cette racine viennent nassi, le prince, et le geste de porter, d'élever. La bénédiction dit : « Que l'Éternel lève sa face vers toi et te donne la paix. » Qu'est-ce que vous portez, et qu'est-ce qui vous élève ?"
+    },
+    {
+      "root": "נצל",
+      "letters": [
+        14,
+        18,
+        12
+      ],
+      "meaning": "délivrer",
+      "example": "הצלה",
+      "exampleTranslit": "hatsala",
+      "exampleMeaning": "sauvetage",
+      "message": "De cette racine vient hatsala, le sauvetage. Dieu dit à Moïse : « Je suis descendu pour le délivrer. » De quoi avez-vous besoin d'être délivré(e), ou qui pourriez-vous délivrer ?"
+    },
+    {
+      "root": "נוח",
+      "letters": [
+        14,
+        6,
+        8
+      ],
+      "meaning": "se reposer",
+      "example": "מנוחה",
+      "exampleTranslit": "menouha",
+      "exampleMeaning": "repos",
+      "message": "De cette racine viennent menouha, le repos du shabbat, et le nom de Noé. Le psaume dit : « Il me conduit près des eaux paisibles. » Où pourriez-vous trouver le repos ?"
+    },
+    {
+      "root": "נטע",
+      "letters": [
+        14,
+        9,
+        16
+      ],
+      "meaning": "planter",
+      "example": "נטיעה",
+      "exampleTranslit": "netia",
+      "exampleMeaning": "plantation",
+      "message": "De cette racine vient netia, la plantation. Honi vit un vieillard planter un caroubier : « Mes pères ont planté pour moi, je plante pour mes enfants. » Que plantez-vous pour ceux qui viendront ?"
+    },
+    {
+      "root": "נסע",
+      "letters": [
+        14,
+        15,
+        16
+      ],
+      "meaning": "voyager",
+      "example": "נסיעה",
+      "exampleTranslit": "nessia",
+      "exampleMeaning": "voyage",
+      "message": "De cette racine vient nessia, le voyage. « Et Abram partit, marchant toujours », dit la Genèse après l'appel « Va pour toi ». Vers où votre cœur voudrait-il partir ?"
+    },
+    {
+      "root": "נפל",
+      "letters": [
+        14,
+        17,
+        12
+      ],
+      "meaning": "tomber",
+      "example": "נפילה",
+      "exampleTranslit": "nefila",
+      "exampleMeaning": "chute",
+      "message": "De cette racine vient nefila, la chute. Les Proverbes disent : « Le juste tombe sept fois, et se relève. » De quelle chute pouvez-vous vous relever ?"
+    },
+    {
+      "root": "נהר",
+      "letters": [
+        14,
+        5,
+        20
+      ],
+      "meaning": "couler, rayonner",
+      "example": "נהר",
+      "exampleTranslit": "nahar",
+      "exampleMeaning": "fleuve",
+      "message": "De cette racine vient nahar, le fleuve : « Un fleuve sortait d'Éden pour arroser le jardin. » En araméen, nehora veut dire la lumière. Qu'est-ce qui coule et rayonne à travers vous ?"
+    },
+    {
+      "root": "סגר",
+      "letters": [
+        15,
+        3,
+        20
+      ],
+      "meaning": "fermer",
+      "example": "מסגרת",
+      "exampleTranslit": "misgueret",
+      "exampleMeaning": "cadre",
+      "message": "De cette racine vient misgueret, le cadre. Quand vint le Déluge, « l'Éternel ferma la porte sur Noé » pour le protéger. Quelle porte gagneriez-vous à fermer pour être à l'abri ?"
+    },
+    {
+      "root": "ספר",
+      "letters": [
+        15,
+        17,
+        20
+      ],
+      "meaning": "compter, raconter",
+      "example": "ספר",
+      "exampleTranslit": "sefer",
+      "exampleMeaning": "livre",
+      "message": "De cette racine viennent sefer, le livre, sippour, le récit, et mispar, le nombre. Le Sefer Yetsirah dit que le monde fut créé par le livre, le nombre et le récit. Quelle histoire racontez-vous de votre vie ?"
+    },
+    {
+      "root": "סלח",
+      "letters": [
+        15,
+        12,
+        8
+      ],
+      "meaning": "pardonner",
+      "example": "סליחה",
+      "exampleTranslit": "sli'ha",
+      "exampleMeaning": "pardon",
+      "message": "De cette racine vient sli'ha, le pardon, et les selihot, les prières de pardon. Dieu répond à Moïse : « J'ai pardonné selon ta parole. » Quel pardon pourrait alléger votre cœur ?"
+    },
+    {
+      "root": "סבב",
+      "letters": [
+        15,
+        2,
+        2
+      ],
+      "meaning": "tourner, entourer",
+      "example": "סביבה",
+      "exampleTranslit": "sviva",
+      "exampleMeaning": "entourage, environnement",
+      "message": "De cette racine vient sviva, ce qui nous entoure. L'Ecclésiaste dit : « Le vent tourne, tourne, et revient sur ses tours. » Qu'est-ce qui tourne autour de vous en ce moment ?"
+    },
+    {
+      "root": "סתר",
+      "letters": [
+        15,
+        22,
+        20
+      ],
+      "meaning": "cacher",
+      "example": "סתר",
+      "exampleTranslit": "seter",
+      "exampleMeaning": "abri secret",
+      "message": "De cette racine vient seter, l'abri secret. Le psaume dit : « Celui qui demeure à l'abri du Très-Haut repose à l'ombre du Tout-Puissant. » Où est votre refuge intérieur ?"
+    },
+    {
+      "root": "סמכ",
+      "letters": [
+        15,
+        13,
+        11
+      ],
+      "meaning": "soutenir, s'appuyer",
+      "example": "סמיכה",
+      "exampleTranslit": "smikha",
+      "exampleMeaning": "appui, ordination",
+      "message": "De cette racine viennent smikha, l'appui, et le nom de la lettre Samekh. Moïse posa les mains sur Josué pour lui transmettre sa charge. Sur qui pouvez-vous vous appuyer, et qui s'appuie sur vous ?"
+    },
+    {
+      "root": "עבד",
+      "letters": [
+        16,
+        2,
+        4
+      ],
+      "meaning": "travailler, servir",
+      "example": "עבודה",
+      "exampleTranslit": "avoda",
+      "exampleMeaning": "travail, service",
+      "message": "De cette racine vient avoda, qui veut dire à la fois travail et service de Dieu. Adam fut placé dans le jardin « pour le cultiver et le garder ». Que servez-vous à travers votre travail ?"
+    },
+    {
+      "root": "עבר",
+      "letters": [
+        16,
+        2,
+        20
+      ],
+      "meaning": "passer, traverser",
+      "example": "עבר",
+      "exampleTranslit": "avar",
+      "exampleMeaning": "passé",
+      "message": "De cette racine viennent avar, le passé, et ivri, l'Hébreu, « celui qui a passé de l'autre côté », comme Abraham. Passer, c'est oser traverser. Quelle rive vous attend de l'autre côté ?"
+    },
+    {
+      "root": "עזר",
+      "letters": [
+        16,
+        7,
+        20
+      ],
+      "meaning": "aider",
+      "example": "עזרה",
+      "exampleTranslit": "ezra",
+      "exampleMeaning": "aide",
+      "message": "De cette racine vient ezra, l'aide. Le psaume dit : « Mon aide vient de l'Éternel, qui a fait les cieux et la terre. » D'où vient votre aide, et à qui pouvez-vous en apporter ?"
+    },
+    {
+      "root": "עלה",
+      "letters": [
+        16,
+        12,
+        5
+      ],
+      "meaning": "monter",
+      "example": "עלייה",
+      "exampleTranslit": "aliya",
+      "exampleMeaning": "montée",
+      "message": "De cette racine vient aliya, la montée. Dans le rêve de Jacob, les anges « montaient et descendaient » l'échelle. Vers quoi votre âme veut-elle monter ?"
+    },
+    {
+      "root": "עמד",
+      "letters": [
+        16,
+        13,
+        4
+      ],
+      "meaning": "se tenir debout",
+      "example": "עמוד",
+      "exampleTranslit": "amoud",
+      "exampleMeaning": "colonne",
+      "message": "De cette racine viennent amoud, la colonne, et la Amida, la prière qu'on dit debout. Les Pirkei Avot disent : « Le monde se tient sur trois choses : l'étude, le service et la bonté. » Sur quoi vous tenez-vous ?"
+    },
+    {
+      "root": "ענה",
+      "letters": [
+        16,
+        14,
+        5
+      ],
+      "meaning": "répondre",
+      "example": "מענה",
+      "exampleTranslit": "maané",
+      "exampleMeaning": "réponse",
+      "message": "De cette racine vient maané, la réponse. Les Proverbes disent : « Une réponse douce apaise la colère. » Quelle réponse pourriez-vous donner avec douceur ?"
+    },
+    {
+      "root": "עשה",
+      "letters": [
+        16,
+        21,
+        5
+      ],
+      "meaning": "faire",
+      "example": "מעשה",
+      "exampleTranslit": "maassé",
+      "exampleMeaning": "action, acte",
+      "message": "De cette racine vient maassé, l'acte. Au Sinaï, le peuple dit : « Nous ferons, et nous comprendrons. » Quel geste pourriez-vous faire avant même de tout comprendre ?"
+    },
+    {
+      "root": "עופ",
+      "letters": [
+        16,
+        6,
+        17
+      ],
+      "meaning": "voler (oiseau)",
+      "example": "עוף",
+      "exampleTranslit": "of",
+      "exampleMeaning": "oiseau",
+      "message": "De cette racine vient of, l'oiseau. Le psaume soupire : « Si j'avais des ailes comme la colombe, je m'envolerais et je trouverais le repos. » Vers quoi votre âme voudrait-elle s'envoler ?"
+    },
+    {
+      "root": "עור",
+      "letters": [
+        16,
+        6,
+        20
+      ],
+      "meaning": "s'éveiller",
+      "example": "התעוררות",
+      "exampleTranslit": "hitorerout",
+      "exampleMeaning": "éveil",
+      "message": "De cette racine vient hitorerout, l'éveil. David chante : « Éveille-toi, mon âme ! J'éveillerai l'aurore. » Qu'est-ce qui, en vous, demande à s'éveiller ?"
+    },
+    {
+      "root": "עינ",
+      "letters": [
+        16,
+        10,
+        14
+      ],
+      "meaning": "observer, examiner",
+      "example": "עיון",
+      "exampleTranslit": "iyoun",
+      "exampleMeaning": "étude attentive",
+      "message": "De cette racine viennent iyoun, l'étude attentive, et ayin, l'œil et la source, nom de la lettre Ayin. Observer, c'est laisser couler ce qu'on voit jusqu'à soi. Que voyez-vous en regardant mieux ?"
+    },
+    {
+      "root": "ערב",
+      "letters": [
+        16,
+        20,
+        2
+      ],
+      "meaning": "se mêler, être doux",
+      "example": "ערב",
+      "exampleTranslit": "erev",
+      "exampleMeaning": "soir",
+      "message": "De cette racine vient erev, le soir : « Il y eut un soir, il y eut un matin. » Le Talmud dit aussi : « Tous sont garants (arevim) les uns des autres. » De qui êtes-vous le garant, et qui l'est de vous ?"
+    },
+    {
+      "root": "עלמ",
+      "letters": [
+        16,
+        12,
+        13
+      ],
+      "meaning": "être caché",
+      "example": "עולם",
+      "exampleTranslit": "olam",
+      "exampleMeaning": "monde, éternité",
+      "message": "De cette racine vient olam, le monde et l'éternité ; les maîtres hassidiques y lisent heelem, le voilement : le monde cache autant qu'il révèle. Qu'est-ce qui se cache derrière ce que vous vivez ?"
+    },
+    {
+      "root": "עמל",
+      "letters": [
+        16,
+        13,
+        12
+      ],
+      "meaning": "peiner",
+      "example": "עמל",
+      "exampleTranslit": "amal",
+      "exampleMeaning": "labeur",
+      "message": "De cette racine vient amal, le labeur. L'Ecclésiaste demande : « Quel profit l'homme retire-t-il de toute sa peine sous le soleil ? » Pour quoi vaut-il la peine de vous donner du mal ?"
+    },
+    {
+      "root": "עצמ",
+      "letters": [
+        16,
+        18,
+        13
+      ],
+      "meaning": "être puissant",
+      "example": "עוצמה",
+      "exampleTranslit": "otsma",
+      "exampleMeaning": "puissance",
+      "message": "De cette racine viennent otsma, la puissance, et etsem, l'os, l'essence, et atsmi, « moi-même ». La force vient de ce qui est au fond de soi. Quelle est votre force essentielle ?"
+    },
+    {
+      "root": "פתח",
+      "letters": [
+        17,
+        22,
+        8
+      ],
+      "meaning": "ouvrir",
+      "example": "פתח",
+      "exampleTranslit": "petah",
+      "exampleMeaning": "ouverture",
+      "message": "De cette racine vient petah, l'ouverture. Le Midrash fait dire à Dieu : « Ouvrez-moi une porte grande comme le chas d'une aiguille, et je vous ouvrirai une porte de palais. » Quelle petite ouverture pourriez-vous faire ?"
+    },
+    {
+      "root": "פגש",
+      "letters": [
+        17,
+        3,
+        21
+      ],
+      "meaning": "rencontrer",
+      "example": "פגישה",
+      "exampleTranslit": "pguisha",
+      "exampleMeaning": "rencontre",
+      "message": "De cette racine vient pguisha, la rencontre. Le psaume dit : « La bonté et la vérité se rencontrent. » Quelle rencontre attend de se faire dans votre vie ?"
+    },
+    {
+      "root": "פדה",
+      "letters": [
+        17,
+        4,
+        5
+      ],
+      "meaning": "racheter",
+      "example": "פדיון",
+      "exampleTranslit": "pidyon",
+      "exampleMeaning": "rachat",
+      "message": "De cette racine vient pidyon, le rachat. Le psaume dit : « Entre tes mains je remets mon esprit ; tu m'as racheté. » Qu'est-ce qui demande à être libéré, au prix d'un effort ?"
+    },
+    {
+      "root": "פלא",
+      "letters": [
+        17,
+        12,
+        1
+      ],
+      "meaning": "être merveilleux",
+      "example": "פלא",
+      "exampleTranslit": "pelé",
+      "exampleMeaning": "merveille",
+      "message": "De cette racine vient pelé, la merveille. Le psaume dit : « Je te loue de m'avoir fait si merveilleusement. » Quelle merveille avez-vous cessé de voir ?"
+    },
+    {
+      "root": "פנה",
+      "letters": [
+        17,
+        14,
+        5
+      ],
+      "meaning": "se tourner",
+      "example": "פנים",
+      "exampleTranslit": "panim",
+      "exampleMeaning": "visage",
+      "message": "De cette racine viennent panim, le visage, et pnim, l'intérieur : le visage montre ce qui est dedans. Se tourner vers quelqu'un, c'est lui offrir son visage. Vers qui voulez-vous vous tourner ?"
+    },
+    {
+      "root": "פרח",
+      "letters": [
+        17,
+        20,
+        8
+      ],
+      "meaning": "fleurir",
+      "example": "פרח",
+      "exampleTranslit": "perah",
+      "exampleMeaning": "fleur",
+      "message": "De cette racine vient perah, la fleur ; le bâton d'Aaron fleurit en une nuit. Le psaume dit : « Le juste fleurit comme le palmier. » Qu'est-ce qui, en vous, est prêt à fleurir ?"
+    },
+    {
+      "root": "פרה",
+      "letters": [
+        17,
+        20,
+        5
+      ],
+      "meaning": "porter du fruit",
+      "example": "פרי",
+      "exampleTranslit": "pri",
+      "exampleMeaning": "fruit",
+      "message": "De cette racine vient pri, le fruit ; la première bénédiction de la Bible est : « Soyez féconds et multipliez. » Toute vie est faite pour porter du fruit. Quel fruit votre vie porte-t-elle ?"
+    },
+    {
+      "root": "פלל",
+      "letters": [
+        17,
+        12,
+        12
+      ],
+      "meaning": "prier, intercéder",
+      "example": "תפילה",
+      "exampleTranslit": "tefila",
+      "exampleMeaning": "prière",
+      "message": "De cette racine vient tefila, la prière ; lehitpalel, « prier », a une forme réfléchie qui peut se lire « se juger soi-même ». Prier, c'est aussi se regarder en vérité. Que voyez-vous quand vous vous tournez vers l'intérieur ?"
+    },
+    {
+      "root": "פשט",
+      "letters": [
+        17,
+        21,
+        9
+      ],
+      "meaning": "étendre, simplifier",
+      "example": "פשט",
+      "exampleTranslit": "pshat",
+      "exampleMeaning": "sens simple",
+      "message": "De cette racine vient pshat, le sens simple d'un texte. Le Talmud dit : « Un verset ne sort jamais de son sens simple. » Et si la réponse à votre question était simple ?"
+    },
+    {
+      "root": "פקד",
+      "letters": [
+        17,
+        19,
+        4
+      ],
+      "meaning": "visiter, confier",
+      "example": "תפקיד",
+      "exampleTranslit": "tafkid",
+      "exampleMeaning": "rôle, mission",
+      "message": "De cette racine vient tafkid, la mission. « Et l'Éternel visita Sarah », dit la Genèse, pour lui donner un fils. Quelle mission vous est confiée en ce moment ?"
+    },
+    {
+      "root": "צדק",
+      "letters": [
+        18,
+        4,
+        19
+      ],
+      "meaning": "être juste",
+      "example": "צדקה",
+      "exampleTranslit": "tsedaka",
+      "exampleMeaning": "justice, charité",
+      "message": "De cette racine viennent tsedaka, la justice qui est aussi la charité, et tsadik, le juste. La Torah dit : « La justice, la justice, tu la poursuivras. » Quelle justice demande votre attention ?"
+    },
+    {
+      "root": "צחק",
+      "letters": [
+        18,
+        8,
+        19
+      ],
+      "meaning": "rire",
+      "example": "צחוק",
+      "exampleTranslit": "tsehok",
+      "exampleMeaning": "rire",
+      "message": "De cette racine vient tsehok, le rire, et le nom d'Isaac, Yitshak, « il rira », car Sarah rit en apprenant sa naissance. Le rire peut accueillir l'impossible. Qu'est-ce qui pourrait vous faire rire de joie ?"
+    },
+    {
+      "root": "צמח",
+      "letters": [
+        18,
+        13,
+        8
+      ],
+      "meaning": "germer",
+      "example": "צמח",
+      "exampleTranslit": "tsemah",
+      "exampleMeaning": "plante",
+      "message": "De cette racine vient tsemah, la plante. Rachi enseigne qu'aucune herbe n'avait germé avant qu'Adam ne prie pour la pluie. Qu'est-ce qui attend votre prière pour germer ?"
+    },
+    {
+      "root": "צוה",
+      "letters": [
+        18,
+        6,
+        5
+      ],
+      "meaning": "ordonner",
+      "example": "מצווה",
+      "exampleTranslit": "mitsva",
+      "exampleMeaning": "commandement",
+      "message": "De cette racine vient mitsva, le commandement ; les maîtres hassidiques le rapprochent de tsavta, « être ensemble ». Obéir, c'est aussi se lier. À quoi vous sentez-vous appelé(e) à vous relier ?"
+    },
+    {
+      "root": "צלמ",
+      "letters": [
+        18,
+        12,
+        13
+      ],
+      "meaning": "représenter",
+      "example": "צלם",
+      "exampleTranslit": "tselem",
+      "exampleMeaning": "image",
+      "message": "De cette racine vient tselem, l'image : « Dieu créa l'homme à son image. » Chaque visage porte un reflet de l'infini. Quelle image de vous-même voulez-vous honorer ?"
+    },
+    {
+      "root": "צפה",
+      "letters": [
+        18,
+        17,
+        5
+      ],
+      "meaning": "guetter, espérer",
+      "example": "ציפייה",
+      "exampleTranslit": "tsipiya",
+      "exampleMeaning": "attente",
+      "message": "De cette racine viennent tsipiya, l'attente, et tsofé, le guetteur. Le Talmud dit qu'on demandera à chacun : « As-tu espéré la délivrance ? » Qu'attendez-vous avec espérance ?"
+    },
+    {
+      "root": "קדש",
+      "letters": [
+        19,
+        4,
+        21
+      ],
+      "meaning": "être saint",
+      "example": "קדושה",
+      "exampleTranslit": "kedousha",
+      "exampleMeaning": "sainteté",
+      "message": "De cette racine viennent kedousha, la sainteté, et kiddoush, la bénédiction du vin. La Torah dit : « Soyez saints, car je suis saint. » Être saint, c'est être mis à part. Quel moment de votre journée pourriez-vous mettre à part ?"
+    },
+    {
+      "root": "קומ",
+      "letters": [
+        19,
+        6,
+        13
+      ],
+      "meaning": "se lever",
+      "example": "תקומה",
+      "exampleTranslit": "tkouma",
+      "exampleMeaning": "relèvement",
+      "message": "De cette racine vient tkouma, le relèvement. Isaïe dit : « Lève-toi, brille, car ta lumière arrive ! » Qu'est-ce qui vous invite à vous relever ?"
+    },
+    {
+      "root": "קרא",
+      "letters": [
+        19,
+        20,
+        1
+      ],
+      "meaning": "appeler, lire",
+      "example": "מקרא",
+      "exampleTranslit": "mikra",
+      "exampleMeaning": "lecture, Écriture",
+      "message": "Le même verbe veut dire « appeler » et « lire » : lire, c'est répondre à un appel. Le livre du Lévitique commence par : « Il appela Moïse. » Quel appel entendez-vous ?"
+    },
+    {
+      "root": "קרב",
+      "letters": [
+        19,
+        20,
+        2
+      ],
+      "meaning": "s'approcher",
+      "example": "קרוב",
+      "exampleTranslit": "karov",
+      "exampleMeaning": "proche",
+      "message": "De cette racine viennent karov, proche, et korban, l'offrande, ce qui rapproche. Le psaume dit : « L'Éternel est proche de tous ceux qui l'invoquent. » De qui ou de quoi voulez-vous vous rapprocher ?"
+    },
+    {
+      "root": "קבל",
+      "letters": [
+        19,
+        2,
+        12
+      ],
+      "meaning": "recevoir",
+      "example": "קבלה",
+      "exampleTranslit": "kabbala",
+      "exampleMeaning": "tradition reçue",
+      "message": "De cette racine vient kabbala, la tradition reçue : « Moïse reçut la Torah au Sinaï. » Shammaï enseignait : « Reçois chaque homme avec un visage avenant. » Qu'êtes-vous prêt(e) à recevoir ?"
+    },
+    {
+      "root": "קוה",
+      "letters": [
+        19,
+        6,
+        5
+      ],
+      "meaning": "espérer",
+      "example": "תקווה",
+      "exampleTranslit": "tikva",
+      "exampleMeaning": "espoir",
+      "message": "De cette racine viennent tikva, l'espoir, et kav, la corde : l'espoir est un fil tendu vers demain. Le psaume dit : « Espère en l'Éternel ; fortifie-toi. » À quel fil d'espoir vous tenez-vous ?"
+    },
+    {
+      "root": "קנה",
+      "letters": [
+        19,
+        14,
+        5
+      ],
+      "meaning": "acquérir",
+      "example": "קנייה",
+      "exampleTranslit": "kniya",
+      "exampleMeaning": "achat",
+      "message": "De cette racine vient kniya, l'acquisition. Les Proverbes disent : « Acquiers la sagesse ; avec tout ce que tu possèdes, acquiers l'intelligence. » Quelle richesse intérieure voulez-vous acquérir ?"
+    },
+    {
+      "root": "קשר",
+      "letters": [
+        19,
+        21,
+        20
+      ],
+      "meaning": "nouer, relier",
+      "example": "קשר",
+      "exampleTranslit": "kesher",
+      "exampleMeaning": "lien",
+      "message": "De cette racine vient kesher, le lien. De Jacob et de Benjamin, la Genèse dit : « Son âme est liée à son âme. » Quel lien compte le plus pour vous en ce moment ?"
+    },
+    {
+      "root": "ראה",
+      "letters": [
+        20,
+        1,
+        5
+      ],
+      "meaning": "voir",
+      "example": "מראה",
+      "exampleTranslit": "maré",
+      "exampleMeaning": "vision, apparence",
+      "message": "De cette racine vient maré, la vision. Sur le mont Moriya, Abraham nomma le lieu « L'Éternel verra », car il y trouva ce qu'il fallait. Que verriez-vous si vous regardiez avec confiance ?"
+    },
+    {
+      "root": "רפא",
+      "letters": [
+        20,
+        17,
+        1
+      ],
+      "meaning": "guérir",
+      "example": "רפואה",
+      "exampleTranslit": "refoua",
+      "exampleMeaning": "guérison",
+      "message": "De cette racine viennent refoua, la guérison, et le nom de l'ange Raphaël. La Torah dit : « Je suis l'Éternel qui te guérit. » Qu'est-ce qui, en vous, demande de la douceur pour guérir ?"
+    },
+    {
+      "root": "רחמ",
+      "letters": [
+        20,
+        8,
+        13
+      ],
+      "meaning": "avoir compassion",
+      "example": "רחמים",
+      "exampleTranslit": "rahamim",
+      "exampleMeaning": "miséricorde",
+      "message": "De cette racine viennent rahamim, la miséricorde, et rehem, le sein maternel. La compassion est un amour qui porte comme une mère. Envers qui, ou envers vous-même, pourriez-vous montrer plus de douceur ?"
+    },
+    {
+      "root": "רוח",
+      "letters": [
+        20,
+        6,
+        8
+      ],
+      "meaning": "souffler, respirer",
+      "example": "רוח",
+      "exampleTranslit": "rouah",
+      "exampleMeaning": "souffle, esprit",
+      "message": "Rouah veut dire le vent, le souffle et l'esprit. « Le souffle de Dieu planait sur les eaux » avant toute création. Que vous dit votre souffle quand vous l'écoutez ?"
+    },
+    {
+      "root": "רצה",
+      "letters": [
+        20,
+        18,
+        5
+      ],
+      "meaning": "vouloir, agréer",
+      "example": "רצון",
+      "exampleTranslit": "ratson",
+      "exampleMeaning": "volonté",
+      "message": "De cette racine vient ratson, la volonté. Les Pirkei Avot disent : « Fais de sa volonté ta volonté. » Que voulez-vous vraiment, au plus profond ?"
+    },
+    {
+      "root": "רעה",
+      "letters": [
+        20,
+        16,
+        5
+      ],
+      "meaning": "faire paître",
+      "example": "רועה",
+      "exampleTranslit": "roé",
+      "exampleMeaning": "berger",
+      "message": "De cette racine vient roé, le berger : Moïse et David gardaient des troupeaux. Le psaume dit : « L'Éternel est mon berger. » Qui guide vos pas, et de qui prenez-vous soin ?"
+    },
+    {
+      "root": "רקד",
+      "letters": [
+        20,
+        19,
+        4
+      ],
+      "meaning": "danser",
+      "example": "ריקוד",
+      "exampleTranslit": "rikoud",
+      "exampleMeaning": "danse",
+      "message": "De cette racine vient rikoud, la danse ; David dansait de joie devant l'arche. L'Ecclésiaste dit : « Il y a un temps pour pleurer et un temps pour danser. » Qu'est-ce qui pourrait remettre de la danse dans vos pas ?"
+    },
+    {
+      "root": "רגע",
+      "letters": [
+        20,
+        3,
+        16
+      ],
+      "meaning": "se calmer",
+      "example": "רוגע",
+      "exampleTranslit": "roga",
+      "exampleMeaning": "calme",
+      "message": "Les mêmes lettres donnent roga, le calme, et rega, l'instant. Le calme se trouve un instant après l'autre. Quel instant de calme pourriez-vous vous offrir maintenant ?"
+    },
+    {
+      "root": "רומ",
+      "letters": [
+        20,
+        6,
+        13
+      ],
+      "meaning": "s'élever",
+      "example": "מרום",
+      "exampleTranslit": "marom",
+      "exampleMeaning": "hauteur",
+      "message": "De cette racine viennent marom, la hauteur, et terouma, l'offrande qu'on élève. S'élever, c'est aussi élever ce qu'on donne. Qu'est-ce qui vous élève ?"
+    },
+    {
+      "root": "שאל",
+      "letters": [
+        21,
+        1,
+        12
+      ],
+      "meaning": "demander",
+      "example": "שאלה",
+      "exampleTranslit": "sheela",
+      "exampleMeaning": "question",
+      "message": "De cette racine vient sheela, la question ; le nom de Saül, Shaoul, veut dire « demandé ». La nuit de Pessah commence par des questions. Quelle question mérite d'être posée à voix haute ?"
+    },
+    {
+      "root": "שבת",
+      "letters": [
+        21,
+        2,
+        22
+      ],
+      "meaning": "cesser, se reposer",
+      "example": "שבת",
+      "exampleTranslit": "shabbat",
+      "exampleMeaning": "Shabbat, repos",
+      "message": "Au septième jour, Dieu « cessa toute son œuvre » : vayishbot, d'où vient shabbat. On dit que plus qu'Israël n'a gardé le shabbat, c'est le shabbat qui l'a gardé. De quoi avez-vous besoin de vous arrêter ?"
+    },
+    {
+      "root": "שוב",
+      "letters": [
+        21,
+        6,
+        2
+      ],
+      "meaning": "revenir",
+      "example": "תשובה",
+      "exampleTranslit": "teshouva",
+      "exampleMeaning": "retour, repentir",
+      "message": "De cette racine vient teshouva, le retour : se repentir, c'est revenir. Le Talmud dit que la teshouva fut créée avant le monde. Vers quoi voulez-vous revenir ?"
+    },
+    {
+      "root": "שיר",
+      "letters": [
+        21,
+        10,
+        20
+      ],
+      "meaning": "chanter",
+      "example": "שיר",
+      "exampleTranslit": "shir",
+      "exampleMeaning": "chant",
+      "message": "De cette racine vient shir, le chant, celui du Cantique des cantiques. Après la mer Rouge, « Moïse chanta ce chant ». Quel chant monte en vous ?"
+    },
+    {
+      "root": "שכב",
+      "letters": [
+        21,
+        11,
+        2
+      ],
+      "meaning": "se coucher",
+      "example": "משכב",
+      "exampleTranslit": "mishkav",
+      "exampleMeaning": "couche",
+      "message": "Le Shema dit de ces paroles : « Tu les diras quand tu te couches et quand tu te lèves. » Jacob se coucha sur une pierre et vit l'échelle en rêve. Quelle pensée voulez-vous emporter dans votre sommeil ?"
+    },
+    {
+      "root": "שכנ",
+      "letters": [
+        21,
+        11,
+        14
+      ],
+      "meaning": "demeurer",
+      "example": "שכינה",
+      "exampleTranslit": "shekhina",
+      "exampleMeaning": "présence divine",
+      "message": "De cette racine viennent shekhina, la Présence divine, mishkan, le sanctuaire, et shakhen, le voisin. « Ils me feront un sanctuaire et je demeurerai au milieu d'eux. » Où sentez-vous une présence près de vous ?"
+    },
+    {
+      "root": "שלמ",
+      "letters": [
+        21,
+        12,
+        13
+      ],
+      "meaning": "être complet",
+      "example": "שלום",
+      "exampleTranslit": "shalom",
+      "exampleMeaning": "paix",
+      "message": "Le pectoral vous répond par la racine de la paix : de שלם naissent shalom, la paix, et shalem, entier. En hébreu, la paix n'est pas seulement l'absence de conflit : c'est l'état de ce qui est entier, où rien ne manque. Qu'est-ce qui, en vous, attend d'être rassemblé ?"
+    },
+    {
+      "root": "שמע",
+      "letters": [
+        21,
+        13,
+        16
+      ],
+      "meaning": "entendre, écouter",
+      "example": "שמועה",
+      "exampleTranslit": "shmoua",
+      "exampleMeaning": "nouvelle",
+      "message": "De cette racine vient Shema, « Écoute, Israël ». Salomon demanda à Dieu un « cœur qui écoute ». Qu'entendriez-vous si vous écoutiez vraiment ?"
+    },
+    {
+      "root": "שמר",
+      "letters": [
+        21,
+        13,
+        20
+      ],
+      "meaning": "garder",
+      "example": "שומר",
+      "exampleTranslit": "shomer",
+      "exampleMeaning": "gardien",
+      "message": "De cette racine vient shomer, le gardien. Le psaume dit : « Il ne dort ni ne sommeille, le gardien d'Israël. » Que voulez-vous garder précieusement ?"
+    },
+    {
+      "root": "שמח",
+      "letters": [
+        21,
+        13,
+        8
+      ],
+      "meaning": "se réjouir",
+      "example": "שמחה",
+      "exampleTranslit": "simha",
+      "exampleMeaning": "joie",
+      "message": "De cette racine vient simha, la joie. Le psaume dit : « Servez l'Éternel dans la joie », et Rabbi Nahman : « C'est une grande mitsva d'être toujours joyeux. » Où se trouve votre joie aujourd'hui ?"
+    },
+    {
+      "root": "שפט",
+      "letters": [
+        21,
+        17,
+        9
+      ],
+      "meaning": "juger",
+      "example": "משפט",
+      "exampleTranslit": "mishpat",
+      "exampleMeaning": "justice, jugement",
+      "message": "De cette racine viennent mishpat, la justice, et shoftim, les juges. Michée dit : « Pratiquer la justice, aimer la bonté, marcher humblement avec ton Dieu. » Quel jugement juste devez-vous porter ?"
+    },
+    {
+      "root": "שבע",
+      "letters": [
+        21,
+        2,
+        16
+      ],
+      "meaning": "se rassasier",
+      "example": "שובע",
+      "exampleTranslit": "sova",
+      "exampleMeaning": "satiété",
+      "message": "De cette racine vient sova, la satiété ; ses lettres sont aussi celles de sheva, sept. La Torah dit : « Tu mangeras, tu seras rassasié, et tu béniras. » Qu'est-ce qui vous comble vraiment ?"
+    },
+    {
+      "root": "שבר",
+      "letters": [
+        21,
+        2,
+        20
+      ],
+      "meaning": "briser",
+      "example": "שבר",
+      "exampleTranslit": "shever",
+      "exampleMeaning": "brisure",
+      "message": "De cette racine vient shever, la brisure. Le psaume dit : « L'Éternel est proche de ceux qui ont le cœur brisé », et un maître hassidique : « Rien n'est plus entier qu'un cœur brisé. » Que peut faire naître ce qui s'est brisé en vous ?"
+    },
+    {
+      "root": "שלח",
+      "letters": [
+        21,
+        12,
+        8
+      ],
+      "meaning": "envoyer",
+      "example": "שליח",
+      "exampleTranslit": "shaliah",
+      "exampleMeaning": "envoyé, messager",
+      "message": "De cette racine vient shaliah, l'envoyé. Isaïe entendit : « Qui enverrai-je ? », et répondit : « Me voici, envoie-moi. » Vers quoi vous sentez-vous envoyé(e) ?"
+    },
+    {
+      "root": "שכח",
+      "letters": [
+        21,
+        11,
+        8
+      ],
+      "meaning": "oublier",
+      "example": "שכחה",
+      "exampleTranslit": "shikha",
+      "exampleMeaning": "oubli",
+      "message": "De cette racine vient shikha, l'oubli ; la Torah ordonne de laisser la gerbe oubliée aux pauvres. Même l'oubli peut devenir don. Qu'avez-vous besoin d'oublier, ou de ne pas oublier ?"
+    },
+    {
+      "root": "שפע",
+      "letters": [
+        21,
+        17,
+        16
+      ],
+      "meaning": "abonder",
+      "example": "שפע",
+      "exampleTranslit": "shefa",
+      "exampleMeaning": "abondance",
+      "message": "De cette racine vient shefa, l'abondance ; dans la Kabbale, le shefa est le flux de bénédiction qui descend dans l'Arbre de Vie. L'abondance coule vers qui la laisse passer. Où pourriez-vous laisser couler l'abondance ?"
+    },
+    {
+      "root": "שרש",
+      "letters": [
+        21,
+        20,
+        21
+      ],
+      "meaning": "s'enraciner",
+      "example": "שורש",
+      "exampleTranslit": "shoresh",
+      "exampleMeaning": "racine",
+      "message": "De cette racine vient shoresh, la racine, ce que forment vos trois lettres. Jérémie parle de l'homme confiant « comme un arbre planté près des eaux, qui étend ses racines vers le courant ». Où plongent vos racines ?"
+    },
+    {
+      "root": "שאר",
+      "letters": [
+        21,
+        1,
+        20
+      ],
+      "meaning": "rester",
+      "example": "שארית",
+      "exampleTranslit": "sheerit",
+      "exampleMeaning": "reste",
+      "message": "De cette racine vient sheerit, le reste. Isaïe nomma son fils Shear-Yashouv, « un reste reviendra ». Ce qui demeure après l'épreuve est précieux. Qu'est-ce qui vous reste, et qui vous tient ?"
+    },
+    {
+      "root": "שקט",
+      "letters": [
+        21,
+        19,
+        9
+      ],
+      "meaning": "être tranquille",
+      "example": "שקט",
+      "exampleTranslit": "sheket",
+      "exampleMeaning": "calme, silence",
+      "message": "De cette racine vient sheket, le calme. Isaïe dit : « Dans le calme et la confiance sera votre force. » Où pourriez-vous trouver le silence aujourd'hui ?"
+    },
+    {
+      "root": "שמש",
+      "letters": [
+        21,
+        13,
+        21
+      ],
+      "meaning": "servir",
+      "example": "שמש",
+      "exampleTranslit": "shemesh",
+      "exampleMeaning": "soleil",
+      "message": "De cette racine viennent shemesh, le soleil, et shamash, la bougie qui sert à allumer les autres à Hanoukka. Servir, c'est éclairer sans se mettre au centre. Qui pourriez-vous éclairer ?"
+    },
+    {
+      "root": "תקנ",
+      "letters": [
+        22,
+        19,
+        14
+      ],
+      "meaning": "réparer",
+      "example": "תיקון",
+      "exampleTranslit": "tikoun",
+      "exampleMeaning": "réparation",
+      "message": "De cette racine vient tikoun, la réparation ; tikoun olam, « réparer le monde », est une mission de chacun. Chaque geste juste répare un peu. Que pourriez-vous réparer aujourd'hui ?"
+    },
+    {
+      "root": "תממ",
+      "letters": [
+        22,
+        13,
+        13
+      ],
+      "meaning": "être intègre, achever",
+      "example": "תמים",
+      "exampleTranslit": "tamim",
+      "exampleMeaning": "intègre, entier",
+      "message": "De cette racine vient tamim, intègre et entier. Dieu dit à Abraham : « Marche devant moi et sois intègre. » Où pourriez-vous vivre plus entièrement ?"
+    },
+    {
+      "root": "אבל",
+      "letters": [
+        1,
+        2,
+        12
+      ],
+      "meaning": "être en deuil",
+      "example": "אבל",
+      "exampleTranslit": "evel",
+      "exampleMeaning": "deuil",
+      "message": "De cette racine vient evel, le deuil. L'Ecclésiaste dit : « Mieux vaut aller dans une maison de deuil que dans une maison de festin. » Le deuil fait mesurer ce qui compte. Que vous apprend ce que vous avez perdu ?"
+    },
+    {
+      "root": "אגד",
+      "letters": [
+        1,
+        3,
+        4
+      ],
+      "meaning": "lier, rassembler",
+      "example": "אגדה",
+      "exampleTranslit": "aggada",
+      "exampleMeaning": "récit, légende",
+      "message": "De cette racine viennent aggada, le récit, et aguda, l'union. La prière demande que tous forment « une seule gerbe ». Quels récits, ou quelles personnes, voulez-vous lier ensemble ?"
+    },
+    {
+      "root": "אדמ",
+      "letters": [
+        1,
+        4,
+        13
+      ],
+      "meaning": "être rouge",
+      "example": "אדמה",
+      "exampleTranslit": "adama",
+      "exampleMeaning": "terre",
+      "message": "De cette racine viennent adama, la terre, et Adam, l'homme tiré de la terre ; adom, rouge, et dam, le sang, en sont proches. L'homme est fait de terre et de souffle. Comment prenez-vous soin de votre part de terre ?"
+    },
+    {
+      "root": "אזנ",
+      "letters": [
+        1,
+        7,
+        14
+      ],
+      "meaning": "écouter",
+      "example": "אוזן",
+      "exampleTranslit": "ozen",
+      "exampleMeaning": "oreille",
+      "message": "De cette racine viennent ozen, l'oreille, et mozenayim, la balance : l'oreille garde l'équilibre. Moïse commence son chant par : « Prêtez l'oreille, ô cieux. » À quoi devriez-vous prêter l'oreille ?"
+    },
+    {
+      "root": "אחז",
+      "letters": [
+        1,
+        8,
+        7
+      ],
+      "meaning": "saisir, tenir",
+      "example": "אחוזה",
+      "exampleTranslit": "ahouza",
+      "exampleMeaning": "domaine",
+      "message": "De cette racine vient ahouza, le domaine. L'Ecclésiaste dit : « Il est bon que tu saisisses ceci, sans lâcher cela. » Que voulez-vous tenir fermement, et que pouvez-vous lâcher ?"
+    },
+    {
+      "root": "אחר",
+      "letters": [
+        1,
+        8,
+        20
+      ],
+      "meaning": "être après, tarder",
+      "example": "אחרית",
+      "exampleTranslit": "aharit",
+      "exampleMeaning": "fin, avenir",
+      "message": "De cette racine vient aharit, la fin et l'avenir. L'Ecclésiaste dit : « Mieux vaut la fin d'une chose que son commencement. » Quelle fin voulez-vous donner à ce que vous vivez ?"
+    },
+    {
+      "root": "ארג",
+      "letters": [
+        1,
+        20,
+        3
+      ],
+      "meaning": "tisser",
+      "example": "אריג",
+      "exampleTranslit": "arig",
+      "exampleMeaning": "tissu",
+      "message": "De cette racine vient arig, le tissu. Job dit : « Mes jours sont plus rapides que la navette du tisserand. » Quel fil tissez-vous dans la trame de vos jours ?"
+    },
+    {
+      "root": "ארח",
+      "letters": [
+        1,
+        20,
+        8
+      ],
+      "meaning": "accueillir, cheminer",
+      "example": "אורח",
+      "exampleTranslit": "oréah",
+      "exampleMeaning": "invité",
+      "message": "De cette racine vient oréah, l'invité ; Abraham courait accueillir les voyageurs. Le Talmud dit que l'hospitalité est plus grande que l'accueil de la Présence divine. Qui pourriez-vous accueillir ?"
+    },
+    {
+      "root": "אשר",
+      "letters": [
+        1,
+        21,
+        20
+      ],
+      "meaning": "être heureux",
+      "example": "אושר",
+      "exampleTranslit": "osher",
+      "exampleMeaning": "bonheur",
+      "message": "De cette racine viennent osher, le bonheur, et ashré, le premier mot des psaumes : « Heureux l'homme… » Léa nomma son fils Asher : « Pour mon bonheur ! » Qu'est-ce qui fait votre bonheur ?"
+    },
+    {
+      "root": "בהל",
+      "letters": [
+        2,
+        5,
+        12
+      ],
+      "meaning": "s'effrayer",
+      "example": "בהלה",
+      "exampleTranslit": "behala",
+      "exampleMeaning": "panique",
+      "message": "De cette racine vient behala, la panique. L'Ecclésiaste conseille : « Ne te presse pas de parler. » La hâte trouble le regard. Que pourriez-vous faire plus lentement ?"
+    },
+    {
+      "root": "בחנ",
+      "letters": [
+        2,
+        8,
+        14
+      ],
+      "meaning": "éprouver, examiner",
+      "example": "מבחן",
+      "exampleTranslit": "mivhan",
+      "exampleMeaning": "épreuve, examen",
+      "message": "De cette racine vient mivhan, l'épreuve. Le psaume prie : « Sonde-moi, ô Dieu, connais mon cœur ; éprouve-moi. » Que vous apprend l'épreuve que vous traversez ?"
+    },
+    {
+      "root": "בצע",
+      "letters": [
+        2,
+        18,
+        16
+      ],
+      "meaning": "accomplir",
+      "example": "ביצוע",
+      "exampleTranslit": "bitsoua",
+      "exampleMeaning": "réalisation",
+      "message": "De cette racine vient bitsoua, la réalisation. Zacharie dit de Zorobabel : « Ses mains ont fondé cette maison, et ses mains l'achèveront. » Qu'avez-vous commencé qui attend d'être accompli ?"
+    },
+    {
+      "root": "בקע",
+      "letters": [
+        2,
+        19,
+        16
+      ],
+      "meaning": "fendre, ouvrir",
+      "example": "בקעה",
+      "exampleTranslit": "bik'a",
+      "exampleMeaning": "vallée",
+      "message": "De cette racine vient bik'a, la vallée ; à la mer Rouge, « les eaux se fendirent ». Isaïe dit : « Alors ta lumière poindra comme l'aurore. » Quel passage pourrait s'ouvrir devant vous ?"
+    },
+    {
+      "root": "ברק",
+      "letters": [
+        2,
+        20,
+        19
+      ],
+      "meaning": "briller",
+      "example": "ברק",
+      "exampleTranslit": "barak",
+      "exampleMeaning": "éclair",
+      "message": "De cette racine vient barak, l'éclair. Dans la vision d'Ézéchiel, « du feu sortaient des éclairs ». Une intuition éclaire en un instant. Quelle intuition a traversé votre esprit récemment ?"
+    },
+    {
+      "root": "בשל",
+      "letters": [
+        2,
+        21,
+        12
+      ],
+      "meaning": "cuire, mûrir",
+      "example": "בישול",
+      "exampleTranslit": "bishoul",
+      "exampleMeaning": "cuisine",
+      "message": "De cette racine vient bishoul, la cuisson, qui est aussi le mûrissement : dans le rêve de l'échanson, « les grappes mûrirent ». Ce qui mûrit a besoin de temps et de chaleur. Qu'est-ce qui mûrit en vous ?"
+    },
+    {
+      "root": "גבל",
+      "letters": [
+        3,
+        2,
+        12
+      ],
+      "meaning": "limiter",
+      "example": "גבול",
+      "exampleTranslit": "gvoul",
+      "exampleMeaning": "frontière",
+      "message": "De cette racine vient gvoul, la frontière. Le psaume dit de la mer : « Tu as posé une limite que les eaux ne franchissent pas. » Quelle limite juste pourriez-vous poser ?"
+    },
+    {
+      "root": "גדר",
+      "letters": [
+        3,
+        4,
+        20
+      ],
+      "meaning": "clôturer",
+      "example": "גדר",
+      "exampleTranslit": "gader",
+      "exampleMeaning": "clôture",
+      "message": "De cette racine vient gader, la clôture. Isaïe promet : « On t'appellera réparateur des brèches. » Une clôture protège ce qui pousse. Que voulez-vous protéger ?"
+    },
+    {
+      "root": "גזר",
+      "letters": [
+        3,
+        7,
+        20
+      ],
+      "meaning": "couper, décréter",
+      "example": "גזרה",
+      "exampleTranslit": "gzéra",
+      "exampleMeaning": "décret",
+      "message": "De cette racine vient gzéra, le décret. La prière des jours redoutables dit que le retour, la prière et la générosité adoucissent la rigueur du décret. Qu'est-ce qui pourrait adoucir ce qui vous semble fixé ?"
+    },
+    {
+      "root": "גיל",
+      "letters": [
+        3,
+        10,
+        12
+      ],
+      "meaning": "se réjouir",
+      "example": "גילה",
+      "exampleTranslit": "gila",
+      "exampleMeaning": "joie",
+      "message": "De cette racine vient gila, la joie. Le psaume dit : « Voici le jour que l'Éternel a fait : soyons dans l'allégresse. » Quelle joie pouvez-vous accueillir aujourd'hui ?"
+    },
+    {
+      "root": "גננ",
+      "letters": [
+        3,
+        14,
+        14
+      ],
+      "meaning": "protéger",
+      "example": "גן",
+      "exampleTranslit": "gan",
+      "exampleMeaning": "jardin",
+      "message": "De cette racine viennent gan, le jardin, comme le Gan Éden, et maguen, le bouclier. Un jardin est un lieu protégé où la vie peut pousser. Quel jardin voulez-vous protéger ?"
+    },
+    {
+      "root": "גער",
+      "letters": [
+        3,
+        16,
+        20
+      ],
+      "meaning": "réprimander",
+      "example": "גערה",
+      "exampleTranslit": "ge'ara",
+      "exampleMeaning": "reproche",
+      "message": "De cette racine vient ge'ara, le reproche. Les Proverbes disent : « Un reproche touche plus l'homme intelligent que cent coups l'insensé. » Quel reproche pourriez-vous entendre comme un cadeau ?"
+    },
+    {
+      "root": "גשר",
+      "letters": [
+        3,
+        21,
+        20
+      ],
+      "meaning": "relier",
+      "example": "גשר",
+      "exampleTranslit": "guésher",
+      "exampleMeaning": "pont",
+      "message": "De cette racine vient guesher, le pont. Rabbi Nahman disait : « Le monde entier est un pont très étroit, et l'essentiel est de ne pas avoir peur. » Quel pont êtes-vous en train de traverser ?"
+    },
+    {
+      "root": "דאג",
+      "letters": [
+        4,
+        1,
+        3
+      ],
+      "meaning": "s'inquiéter",
+      "example": "דאגה",
+      "exampleTranslit": "de'aga",
+      "exampleMeaning": "souci",
+      "message": "De cette racine vient de'aga, le souci. Les Proverbes disent : « Le souci abat le cœur de l'homme, mais une bonne parole le réjouit. » Quelle bonne parole pourriez-vous vous dire, ou dire à quelqu'un ?"
+    },
+    {
+      "root": "דבק",
+      "letters": [
+        4,
+        2,
+        19
+      ],
+      "meaning": "s'attacher",
+      "example": "דבקות",
+      "exampleTranslit": "dvékout",
+      "exampleMeaning": "attachement, ferveur",
+      "message": "De cette racine vient dvékout, l'attachement à Dieu. Ruth « s'attacha » à Noémi et refusa de la quitter. À quoi, ou à qui, êtes-vous attaché(e) de tout votre cœur ?"
+    },
+    {
+      "root": "דגל",
+      "letters": [
+        4,
+        3,
+        12
+      ],
+      "meaning": "porter l'étendard",
+      "example": "דגל",
+      "exampleTranslit": "dégel",
+      "exampleMeaning": "drapeau",
+      "message": "De cette racine vient dégel, l'étendard : au désert, chaque tribu campait sous son drapeau. Le Cantique dit : « Son étendard sur moi, c'est l'amour. » Sous quel étendard voulez-vous avancer ?"
+    },
+    {
+      "root": "דור",
+      "letters": [
+        4,
+        6,
+        20
+      ],
+      "meaning": "demeurer",
+      "example": "דור",
+      "exampleTranslit": "dor",
+      "exampleMeaning": "génération",
+      "message": "De cette racine vient dor, la génération. L'Ecclésiaste dit : « Une génération s'en va, une génération vient, et la terre demeure. » Que recevez-vous de ceux d'avant, et que transmettrez-vous ?"
+    },
+    {
+      "root": "דמע",
+      "letters": [
+        4,
+        13,
+        16
+      ],
+      "meaning": "pleurer",
+      "example": "דמעה",
+      "exampleTranslit": "dim'a",
+      "exampleMeaning": "larme",
+      "message": "De cette racine vient dim'a, la larme. Isaïe promet : « Le Seigneur essuiera les larmes de tous les visages. » Quelle larme mérite d'être consolée ?"
+    },
+    {
+      "root": "דפק",
+      "letters": [
+        4,
+        17,
+        19
+      ],
+      "meaning": "frapper",
+      "example": "דופק",
+      "exampleTranslit": "dofek",
+      "exampleMeaning": "pouls",
+      "message": "De cette racine vient dofek, le pouls. Le Cantique dit : « La voix de mon bien-aimé frappe : ouvre-moi ! » Qu'est-ce qui frappe à la porte de votre cœur ?"
+    },
+    {
+      "root": "הדר",
+      "letters": [
+        5,
+        4,
+        20
+      ],
+      "meaning": "honorer, embellir",
+      "example": "הדר",
+      "exampleTranslit": "hadar",
+      "exampleMeaning": "splendeur",
+      "message": "De cette racine vient hadar, la splendeur ; l'étrog de Soukkot est appelé « le fruit de l'arbre splendide ». Le psaume dit : « Tu es revêtu de majesté et de splendeur. » Quelle beauté pourriez-vous honorer ?"
+    },
+    {
+      "root": "הוה",
+      "letters": [
+        5,
+        6,
+        5
+      ],
+      "meaning": "être, exister",
+      "example": "הווה",
+      "exampleTranslit": "hové",
+      "exampleMeaning": "présent",
+      "message": "De cette racine vient hové, le présent. La tradition rapproche le Nom divin de ce verbe : il était, il est, il sera. Que vous offre l'instant présent ?"
+    },
+    {
+      "root": "הרה",
+      "letters": [
+        5,
+        20,
+        5
+      ],
+      "meaning": "concevoir",
+      "example": "הריון",
+      "exampleTranslit": "érayon",
+      "exampleMeaning": "grossesse",
+      "message": "De cette racine vient hérayon, la grossesse ; après sa prière, « Anne conçut et enfanta un fils ». En hébreu comme en français, on conçoit aussi une idée. Que portez-vous en vous qui attend de naître ?"
+    },
+    {
+      "root": "זבח",
+      "letters": [
+        7,
+        2,
+        8
+      ],
+      "meaning": "offrir un sacrifice",
+      "example": "מזבח",
+      "exampleTranslit": "mizbéah",
+      "exampleMeaning": "autel",
+      "message": "De cette racine vient mizbéah, l'autel. Le psaume dit : « Le sacrifice qui plaît à Dieu, c'est un esprit brisé. » Qu'êtes-vous prêt(e) à offrir de vous-même ?"
+    },
+    {
+      "root": "זוג",
+      "letters": [
+        7,
+        6,
+        3
+      ],
+      "meaning": "apparier",
+      "example": "זוג",
+      "exampleTranslit": "zoug",
+      "exampleMeaning": "couple",
+      "message": "De cette racine vient zoug, le couple. Le Talmud dit qu'assortir les couples est aussi difficile que fendre la mer Rouge. Quelle union, quelle alliance, compte pour vous ?"
+    },
+    {
+      "root": "זמנ",
+      "letters": [
+        7,
+        13,
+        14
+      ],
+      "meaning": "fixer un moment",
+      "example": "זמן",
+      "exampleTranslit": "zman",
+      "exampleMeaning": "temps",
+      "message": "De cette racine vient zman, le temps. L'Ecclésiaste dit : « Il y a un temps pour tout, et un moment pour chaque chose sous le ciel. » De quoi est-ce le moment pour vous ?"
+    },
+    {
+      "root": "זמר",
+      "letters": [
+        7,
+        13,
+        20
+      ],
+      "meaning": "chanter",
+      "example": "זמר",
+      "exampleTranslit": "zémer",
+      "exampleMeaning": "chant, mélodie",
+      "message": "De cette racine viennent zémer, le chant, et zmirot, les chants du shabbat ; le même verbe veut dire tailler la vigne. On chante en coupant ce qui empêche de porter du fruit. Qu'avez-vous à tailler pour mieux chanter ?"
+    },
+    {
+      "root": "זעק",
+      "letters": [
+        7,
+        16,
+        19
+      ],
+      "meaning": "crier",
+      "example": "זעקה",
+      "exampleTranslit": "ze'aka",
+      "exampleMeaning": "cri",
+      "message": "De cette racine vient ze'aka, le cri. En Égypte, « les enfants d'Israël crièrent, et leur cri monta vers Dieu ». Un cri sincère est déjà une prière. Quel cri porte votre cœur ?"
+    },
+    {
+      "root": "זקנ",
+      "letters": [
+        7,
+        19,
+        14
+      ],
+      "meaning": "vieillir",
+      "example": "זקן",
+      "exampleTranslit": "zaken",
+      "exampleMeaning": "ancien, vieillard",
+      "message": "De cette racine vient zaken, l'ancien ; le Talmud le lit « celui qui a acquis la sagesse ». La Torah dit : « Lève-toi devant les cheveux blancs. » Quelle sagesse d'un ancien vous accompagne ?"
+    },
+    {
+      "root": "זרח",
+      "letters": [
+        7,
+        20,
+        8
+      ],
+      "meaning": "se lever (soleil)",
+      "example": "מזרח",
+      "exampleTranslit": "mizrah",
+      "exampleMeaning": "orient",
+      "message": "De cette racine vient mizrah, l'orient, où le soleil se lève. Malachie promet : « Pour vous se lèvera le soleil de justice. » Quelle lumière se lève dans votre vie ?"
+    },
+    {
+      "root": "חבק",
+      "letters": [
+        8,
+        2,
+        19
+      ],
+      "meaning": "étreindre",
+      "example": "חיבוק",
+      "exampleTranslit": "hibouk",
+      "exampleMeaning": "étreinte",
+      "message": "De cette racine vient hibouk, l'étreinte ; Ésaü et Jacob, réconciliés, s'étreignirent. L'Ecclésiaste dit : « Il y a un temps pour étreindre. » Qui aimeriez-vous serrer dans vos bras ?"
+    },
+    {
+      "root": "חגג",
+      "letters": [
+        8,
+        3,
+        3
+      ],
+      "meaning": "fêter",
+      "example": "חג",
+      "exampleTranslit": "hag",
+      "exampleMeaning": "fête",
+      "message": "De cette racine vient hag, la fête. La Torah dit de la fête : « Tu ne seras que joie. » Qu'est-ce qui mérite d'être fêté dans votre vie ?"
+    },
+    {
+      "root": "חדר",
+      "letters": [
+        8,
+        4,
+        20
+      ],
+      "meaning": "pénétrer",
+      "example": "חדר",
+      "exampleTranslit": "héder",
+      "exampleMeaning": "chambre",
+      "message": "De cette racine vient héder, la chambre. Le Cantique dit : « Le roi m'a fait entrer dans ses appartements. » Entrer plus profond, c'est trouver l'intime. Quelle pièce intérieure voulez-vous visiter ?"
+    },
+    {
+      "root": "חלצ",
+      "letters": [
+        8,
+        12,
+        18
+      ],
+      "meaning": "délivrer",
+      "example": "חלוץ",
+      "exampleTranslit": "halouts",
+      "exampleMeaning": "pionnier",
+      "message": "De cette racine vient halouts, le pionnier, celui qui part devant. Le psaume dit : « Tu as délivré mon âme de la mort. » Pour quoi êtes-vous prêt(e) à ouvrir la route ?"
+    },
+    {
+      "root": "חמד",
+      "letters": [
+        8,
+        13,
+        4
+      ],
+      "meaning": "désirer",
+      "example": "חמדה",
+      "exampleTranslit": "hemda",
+      "exampleMeaning": "charme, trésor",
+      "message": "De cette racine vient hemda, le charme et le trésor ; le shabbat est appelé « le plus désirable des jours ». La Torah dit aussi : « Tu ne convoiteras pas. » Quel désir est juste, et lequel vous éloigne ?"
+    },
+    {
+      "root": "חמל",
+      "letters": [
+        8,
+        13,
+        12
+      ],
+      "meaning": "avoir pitié",
+      "example": "חמלה",
+      "exampleTranslit": "hemla",
+      "exampleMeaning": "compassion",
+      "message": "De cette racine vient hemla, la compassion. La fille de Pharaon vit l'enfant Moïse pleurer et « elle eut pitié de lui ». Devant quelle détresse votre cœur s'ouvre-t-il ?"
+    },
+    {
+      "root": "חנה",
+      "letters": [
+        8,
+        14,
+        5
+      ],
+      "meaning": "camper",
+      "example": "מחנה",
+      "exampleTranslit": "mahané",
+      "exampleMeaning": "camp",
+      "message": "De cette racine vient mahané, le camp. Au Sinaï, « Israël campa face à la montagne » : Rachi dit « comme un seul homme, d'un seul cœur ». Avec qui partagez-vous un même cœur ?"
+    },
+    {
+      "root": "חסה",
+      "letters": [
+        8,
+        15,
+        5
+      ],
+      "meaning": "se réfugier",
+      "example": "מחסה",
+      "exampleTranslit": "mahsé",
+      "exampleMeaning": "abri",
+      "message": "De cette racine vient mahsé, l'abri. Boaz dit à Ruth : « Tu es venue t'abriter sous ses ailes. » Où trouvez-vous refuge ?"
+    },
+    {
+      "root": "חסר",
+      "letters": [
+        8,
+        15,
+        20
+      ],
+      "meaning": "manquer",
+      "example": "חיסרון",
+      "exampleTranslit": "hissaron",
+      "exampleMeaning": "manque",
+      "message": "De cette racine vient hissaron, le manque. Le psaume dit : « L'Éternel est mon berger, je ne manque de rien. » Qu'est-ce qui vous manque vraiment, et qu'avez-vous déjà ?"
+    },
+    {
+      "root": "חפצ",
+      "letters": [
+        8,
+        17,
+        18
+      ],
+      "meaning": "désirer, vouloir",
+      "example": "חפץ",
+      "exampleTranslit": "héfets",
+      "exampleMeaning": "désir, objet",
+      "message": "Héfets veut dire à la fois le désir et l'objet. Le psaume demande : « Quel est l'homme qui désire la vie ? » Que désirez-vous, au-delà des choses ?"
+    },
+    {
+      "root": "חצה",
+      "letters": [
+        8,
+        18,
+        5
+      ],
+      "meaning": "partager en deux",
+      "example": "חצי",
+      "exampleTranslit": "hatsi",
+      "exampleMeaning": "moitié",
+      "message": "De cette racine vient hatsi, la moitié : chacun donnait un demi-shekel, comme si nul n'était complet sans les autres. Avec qui formez-vous un tout ?"
+    },
+    {
+      "root": "חקק",
+      "letters": [
+        8,
+        19,
+        19
+      ],
+      "meaning": "graver, légiférer",
+      "example": "חוק",
+      "exampleTranslit": "hok",
+      "exampleMeaning": "loi",
+      "message": "De cette racine vient hok, la loi, celle qu'on grave. Les houkim sont les lois dont la raison reste cachée. Quelle règle suivez-vous sans tout comprendre, et pourquoi ?"
+    },
+    {
+      "root": "חקר",
+      "letters": [
+        8,
+        19,
+        20
+      ],
+      "meaning": "explorer",
+      "example": "מחקר",
+      "exampleTranslit": "mehkar",
+      "exampleMeaning": "recherche",
+      "message": "De cette racine vient mehkar, la recherche. Le psaume dit : « Éternel, tu me sondes et tu me connais. » Qu'avez-vous envie d'explorer en profondeur ?"
+    },
+    {
+      "root": "חרש",
+      "letters": [
+        8,
+        20,
+        21
+      ],
+      "meaning": "labourer",
+      "example": "חריש",
+      "exampleTranslit": "harish",
+      "exampleMeaning": "labour",
+      "message": "Ces lettres donnent harish, le labour, mais aussi haresh, l'artisan, et heresh, le silence. Le laboureur prépare la terre en silence. Quel terrain préparez-vous pour une prochaine semence ?"
+    },
+    {
+      "root": "חשק",
+      "letters": [
+        8,
+        21,
+        19
+      ],
+      "meaning": "désirer ardemment",
+      "example": "חשק",
+      "exampleTranslit": "héshek",
+      "exampleMeaning": "désir",
+      "message": "De cette racine vient héshek, le désir ardent. La Torah dit que l'Éternel « s'est attaché » à son peuple, non parce qu'il était nombreux, mais par amour. Quel désir ardent vous habite ?"
+    },
+    {
+      "root": "חתמ",
+      "letters": [
+        8,
+        22,
+        13
+      ],
+      "meaning": "sceller",
+      "example": "חותם",
+      "exampleTranslit": "hotam",
+      "exampleMeaning": "sceau",
+      "message": "De cette racine vient hotam, le sceau. Le Cantique dit : « Pose-moi comme un sceau sur ton cœur. » Le Talmud dit que le sceau de Dieu est la vérité. Qu'est-ce qui scelle vos engagements ?"
+    },
+    {
+      "root": "חתנ",
+      "letters": [
+        8,
+        22,
+        14
+      ],
+      "meaning": "se marier",
+      "example": "חתונה",
+      "exampleTranslit": "hatouna",
+      "exampleMeaning": "mariage",
+      "message": "De cette racine vient hatouna, le mariage. Jérémie annonce le retour de « la voix de l'époux et la voix de l'épouse ». Quelle alliance voulez-vous célébrer ou renouveler ?"
+    },
+    {
+      "root": "טבע",
+      "letters": [
+        9,
+        2,
+        16
+      ],
+      "meaning": "enfoncer, imprimer",
+      "example": "טבע",
+      "exampleTranslit": "téva",
+      "exampleMeaning": "nature",
+      "message": "De cette racine viennent téva, la nature, et tabaat, l'anneau : la nature est ce qui est imprimé en nous. Le même verbe dit aussi « s'enfoncer », comme les chars de Pharaon dans la mer. Quelle empreinte la nature laisse-t-elle en vous ?"
+    },
+    {
+      "root": "טלל",
+      "letters": [
+        9,
+        12,
+        12
+      ],
+      "meaning": "couvrir, abriter",
+      "example": "טל",
+      "exampleTranslit": "tal",
+      "exampleMeaning": "rosée",
+      "message": "De cette racine vient tal, la rosée. Isaac bénit Jacob : « Que Dieu te donne de la rosée du ciel. » Osée fait dire à Dieu : « Je serai comme la rosée. » Quelle douceur discrète vous rafraîchit chaque matin ?"
+    },
+    {
+      "root": "טמנ",
+      "letters": [
+        9,
+        13,
+        14
+      ],
+      "meaning": "cacher",
+      "example": "מטמון",
+      "exampleTranslit": "matmon",
+      "exampleMeaning": "trésor",
+      "message": "De cette racine vient matmon, le trésor caché. Les Proverbes disent de la sagesse : « Si tu la cherches comme un trésor, tu la trouveras. » Le Talmud ajoute que la bénédiction repose sur ce qui est caché aux yeux. Quel trésor attend d'être découvert ?"
+    },
+    {
+      "root": "יגע",
+      "letters": [
+        10,
+        3,
+        16
+      ],
+      "meaning": "peiner",
+      "example": "יגיעה",
+      "exampleTranslit": "yeguia",
+      "exampleMeaning": "effort",
+      "message": "De cette racine vient yeguia, l'effort. Le Talmud dit : « Si quelqu'un te dit : J'ai peiné et j'ai trouvé, crois-le. » Quel effort pourrait porter ses fruits ?"
+    },
+    {
+      "root": "יחד",
+      "letters": [
+        10,
+        8,
+        4
+      ],
+      "meaning": "unir",
+      "example": "יחד",
+      "exampleTranslit": "yahad",
+      "exampleMeaning": "ensemble",
+      "message": "De cette racine vient yahad, ensemble. Au Sinaï, « tout le peuple répondit ensemble : Tout ce que l'Éternel a dit, nous le ferons. » Avec qui voulez-vous avancer ensemble ?"
+    },
+    {
+      "root": "יחל",
+      "letters": [
+        10,
+        8,
+        12
+      ],
+      "meaning": "espérer",
+      "example": "תוחלת",
+      "exampleTranslit": "tohélet",
+      "exampleMeaning": "espérance",
+      "message": "De cette racine vient tohélet, l'espérance. Les Proverbes disent : « Un espoir différé rend le cœur malade, mais un désir accompli est un arbre de vie. » Quel espoir attend de s'accomplir ?"
+    },
+    {
+      "root": "ינק",
+      "letters": [
+        10,
+        14,
+        19
+      ],
+      "meaning": "téter",
+      "example": "תינוק",
+      "exampleTranslit": "tinok",
+      "exampleMeaning": "bébé",
+      "message": "De cette racine vient tinok, le bébé, qui se nourrit au sein. Le psaume dit : « Par la bouche des enfants et des nourrissons, tu as fondé ta force. » Quelle force simple et nouvelle pourriez-vous recevoir ?"
+    },
+    {
+      "root": "יסר",
+      "letters": [
+        10,
+        15,
+        20
+      ],
+      "meaning": "instruire, corriger",
+      "example": "מוסר",
+      "exampleTranslit": "moussar",
+      "exampleMeaning": "morale",
+      "message": "De cette racine vient moussar, la morale et l'instruction. Les Proverbes disent : « Écoute, mon fils, l'instruction de ton père, et ne rejette pas l'enseignement de ta mère. » Quel enseignement reçu vous guide encore ?"
+    },
+    {
+      "root": "יפה",
+      "letters": [
+        10,
+        17,
+        5
+      ],
+      "meaning": "être beau",
+      "example": "יופי",
+      "exampleTranslit": "yofi",
+      "exampleMeaning": "beauté",
+      "message": "De cette racine vient yofi, la beauté. L'Ecclésiaste dit : « Dieu fait toute chose belle en son temps. » Quelle beauté attend son heure dans votre vie ?"
+    },
+    {
+      "root": "יקר",
+      "letters": [
+        10,
+        19,
+        20
+      ],
+      "meaning": "être précieux",
+      "example": "יקר",
+      "exampleTranslit": "yakar",
+      "exampleMeaning": "précieux, cher",
+      "message": "De cette racine vient yakar, précieux et cher. Les Proverbes disent de la sagesse : « Elle est plus précieuse que les perles. » Qu'est-ce qui est le plus précieux pour vous ?"
+    },
+    {
+      "root": "ירש",
+      "letters": [
+        10,
+        20,
+        21
+      ],
+      "meaning": "hériter",
+      "example": "ירושה",
+      "exampleTranslit": "yerousha",
+      "exampleMeaning": "héritage",
+      "message": "De cette racine vient yerousha, l'héritage. La Torah est appelée « l'héritage de l'assemblée de Jacob ». Quel héritage avez-vous reçu, et lequel voulez-vous laisser ?"
+    },
+    {
+      "root": "יתר",
+      "letters": [
+        10,
+        22,
+        20
+      ],
+      "meaning": "rester, dépasser",
+      "example": "יתרון",
+      "exampleTranslit": "yitaron",
+      "exampleMeaning": "avantage",
+      "message": "De cette racine vient yitaron, l'avantage. L'Ecclésiaste dit : « La sagesse l'emporte sur la folie comme la lumière sur les ténèbres. » Quel est votre véritable avantage ?"
+    },
+    {
+      "root": "כלה",
+      "letters": [
+        11,
+        12,
+        5
+      ],
+      "meaning": "achever",
+      "example": "תכלית",
+      "exampleTranslit": "takhlit",
+      "exampleMeaning": "but, finalité",
+      "message": "De cette racine vient takhlit, le but ; ses lettres sont aussi celles de kala, la fiancée. Au septième jour, « les cieux et la terre furent achevés ». Vers quel accomplissement tendez-vous ?"
+    },
+    {
+      "root": "כנס",
+      "letters": [
+        11,
+        14,
+        15
+      ],
+      "meaning": "rassembler",
+      "example": "כנסת",
+      "exampleTranslit": "knesset",
+      "exampleMeaning": "assemblée",
+      "message": "De cette racine viennent knesset, l'assemblée, et beit knesset, la synagogue, « la maison où l'on se rassemble ». Se rassembler donne de la force. Où pourriez-vous rejoindre les autres ?"
+    },
+    {
+      "root": "כעס",
+      "letters": [
+        11,
+        16,
+        15
+      ],
+      "meaning": "se fâcher",
+      "example": "כעס",
+      "exampleTranslit": "ka'as",
+      "exampleMeaning": "colère",
+      "message": "De cette racine vient ka'as, la colère. Le Talmud dit qu'on reconnaît un homme à sa coupe, à sa bourse et à sa colère. Que vous dit votre colère, et que voulez-vous en faire ?"
+    },
+    {
+      "root": "לבב",
+      "letters": [
+        12,
+        2,
+        2
+      ],
+      "meaning": "ravir le cœur",
+      "example": "לבב",
+      "exampleTranslit": "levav",
+      "exampleMeaning": "cœur",
+      "message": "De cette racine vient levav, le cœur. Le Shema dit : « Tu aimeras de tout ton cœur » ; les Sages voient dans les deux Beth de levav les deux penchants du cœur, à unir. Qu'est-ce qui a ravi votre cœur ?"
+    },
+    {
+      "root": "לבנ",
+      "letters": [
+        12,
+        2,
+        14
+      ],
+      "meaning": "être blanc",
+      "example": "לבנה",
+      "exampleTranslit": "levana",
+      "exampleMeaning": "lune",
+      "message": "De cette racine viennent lavan, blanc, et levana, la lune. Isaïe dit : « Si vos fautes sont comme l'écarlate, elles deviendront blanches comme la neige. » Qu'aimeriez-vous voir redevenir clair ?"
+    },
+    {
+      "root": "לוה",
+      "letters": [
+        12,
+        6,
+        5
+      ],
+      "meaning": "accompagner",
+      "example": "לוויה",
+      "exampleTranslit": "levaya",
+      "exampleMeaning": "accompagnement",
+      "message": "De cette racine vient levaya, l'accompagnement. Léa nomma son fils Lévi : « Cette fois, mon mari s'attachera à moi. » Qui accompagnez-vous, et qui vous accompagne ?"
+    },
+    {
+      "root": "לחש",
+      "letters": [
+        12,
+        8,
+        21
+      ],
+      "meaning": "chuchoter",
+      "example": "לחישה",
+      "exampleTranslit": "lehisha",
+      "exampleMeaning": "murmure",
+      "message": "De cette racine vient lehisha, le murmure. Isaïe dit que dans la détresse, le peuple « répandit un murmure de prière ». Une prière peut n'être qu'un souffle. Que murmure votre cœur ?"
+    },
+    {
+      "root": "לקט",
+      "letters": [
+        12,
+        19,
+        9
+      ],
+      "meaning": "glaner",
+      "example": "לקט",
+      "exampleTranslit": "léket",
+      "exampleMeaning": "glanage",
+      "message": "De cette racine vient léket, le glanage : la Torah ordonne de laisser les épis tombés aux pauvres. Ruth glanait dans le champ de Boaz, et c'est là que son avenir l'attendait. Que pourriez-vous glaner de ce qui semble perdu ?"
+    },
+    {
+      "root": "מהר",
+      "letters": [
+        13,
+        5,
+        20
+      ],
+      "meaning": "se hâter",
+      "example": "מהירות",
+      "exampleTranslit": "mehirout",
+      "exampleMeaning": "rapidité",
+      "message": "De cette racine vient mehirout, la rapidité. Quand trois voyageurs arrivèrent, « Abraham se hâta vers la tente » pour les accueillir. Pour quoi vaut-il la peine de vous hâter ?"
+    },
+    {
+      "root": "מזג",
+      "letters": [
+        13,
+        7,
+        3
+      ],
+      "meaning": "mélanger, verser",
+      "example": "מזג",
+      "exampleTranslit": "mézeg",
+      "exampleMeaning": "tempérament",
+      "message": "De cette racine vient mézeg, le tempérament, le juste mélange. Le Cantique parle d'« une coupe où le vin mêlé ne manque pas ». Quel équilibre cherchez-vous en vous ?"
+    },
+    {
+      "root": "מכר",
+      "letters": [
+        13,
+        11,
+        20
+      ],
+      "meaning": "vendre",
+      "example": "מכירה",
+      "exampleTranslit": "mekhira",
+      "exampleMeaning": "vente",
+      "message": "De cette racine vient mekhira, la vente. Joseph, vendu par ses frères, leur dit : « Ce n'est pas vous qui m'avez envoyé ici, c'est Dieu, pour sauver des vies. » Quelle blessure pourrait devenir un chemin ?"
+    },
+    {
+      "root": "מנה",
+      "letters": [
+        13,
+        14,
+        5
+      ],
+      "meaning": "compter",
+      "example": "מניין",
+      "exampleTranslit": "minyan",
+      "exampleMeaning": "nombre, quorum",
+      "message": "De cette racine vient minyan, le nombre et le quorum de prière. Le psaume demande : « Enseigne-nous à bien compter nos jours, pour acquérir un cœur sage. » Comment voulez-vous compter vos jours ?"
+    },
+    {
+      "root": "מסר",
+      "letters": [
+        13,
+        15,
+        20
+      ],
+      "meaning": "transmettre",
+      "example": "מסורת",
+      "exampleTranslit": "massoret",
+      "exampleMeaning": "tradition",
+      "message": "De cette racine vient massoret, la tradition : « Moïse reçut la Torah et la transmit à Josué. » Messirout nefesh, le dévouement, c'est se donner soi-même. Que voulez-vous transmettre ?"
+    },
+    {
+      "root": "משח",
+      "letters": [
+        13,
+        21,
+        8
+      ],
+      "meaning": "oindre",
+      "example": "משיח",
+      "exampleTranslit": "mashiah",
+      "exampleMeaning": "messie, oint",
+      "message": "De cette racine vient mashiah, l'oint : Samuel versa l'huile sur la tête de David. Le psaume dit : « Tu oins d'huile ma tête, ma coupe déborde. » Pour quelle mission vous sentez-vous choisi(e) ?"
+    },
+    {
+      "root": "משכ",
+      "letters": [
+        13,
+        21,
+        11
+      ],
+      "meaning": "tirer, prolonger",
+      "example": "המשך",
+      "exampleTranslit": "hemshekh",
+      "exampleMeaning": "suite, continuité",
+      "message": "De cette racine vient hemshekh, la continuité. Dieu dit par Jérémie : « Je t'ai aimée d'un amour éternel, c'est pourquoi je prolonge pour toi ma bonté. » Qu'est-ce qui mérite d'être poursuivi ?"
+    },
+    {
+      "root": "נבט",
+      "letters": [
+        14,
+        2,
+        9
+      ],
+      "meaning": "germer",
+      "example": "נבט",
+      "exampleTranslit": "névet",
+      "exampleMeaning": "pousse",
+      "message": "De cette racine viennent névet, la pousse, et habet, « regarde » : Dieu dit à Abraham : « Regarde le ciel et compte les étoiles. » Une graine germe, un regard s'ouvre. Que voyez-vous germer ?"
+    },
+    {
+      "root": "נגד",
+      "letters": [
+        14,
+        3,
+        4
+      ],
+      "meaning": "raconter",
+      "example": "הגדה",
+      "exampleTranslit": "haggada",
+      "exampleMeaning": "récit",
+      "message": "De cette racine vient haggada, le récit de Pessah : « Tu raconteras à ton fils en ce jour-là. » Raconter, c'est transmettre une délivrance. Quelle histoire voulez-vous raconter ?"
+    },
+    {
+      "root": "נגע",
+      "letters": [
+        14,
+        3,
+        16
+      ],
+      "meaning": "toucher",
+      "example": "מגע",
+      "exampleTranslit": "maga",
+      "exampleMeaning": "contact",
+      "message": "De cette racine vient maga, le contact. Un ange toucha les lèvres d'Isaïe avec une braise : « Ceci a touché tes lèvres. » Qu'est-ce qui vous a touché(e) récemment ?"
+    },
+    {
+      "root": "נדר",
+      "letters": [
+        14,
+        4,
+        20
+      ],
+      "meaning": "faire un vœu",
+      "example": "נדר",
+      "exampleTranslit": "néder",
+      "exampleMeaning": "vœu",
+      "message": "De cette racine vient néder, le vœu ; Jacob fit un vœu à Béthel. L'Ecclésiaste dit : « Mieux vaut ne pas faire de vœu que d'en faire un sans l'accomplir. » Quelle promesse voulez-vous tenir ?"
+    },
+    {
+      "root": "נהג",
+      "letters": [
+        14,
+        5,
+        3
+      ],
+      "meaning": "conduire",
+      "example": "מנהג",
+      "exampleTranslit": "minhag",
+      "exampleMeaning": "coutume",
+      "message": "De cette racine viennent minhag, la coutume, et noheg, celui qui conduit. On dit : « La coutume d'Israël est Torah. » Quelle habitude vous conduit, et où vous mène-t-elle ?"
+    },
+    {
+      "root": "נוע",
+      "letters": [
+        14,
+        6,
+        16
+      ],
+      "meaning": "bouger",
+      "example": "תנועה",
+      "exampleTranslit": "tnou'a",
+      "exampleMeaning": "mouvement",
+      "message": "De cette racine vient tnou'a, le mouvement. Quand Anne priait, « seules ses lèvres remuaient, sa voix ne s'entendait pas ». Un petit mouvement peut porter une grande prière. Qu'est-ce qui demande à bouger ?"
+    },
+    {
+      "root": "נזר",
+      "letters": [
+        14,
+        7,
+        20
+      ],
+      "meaning": "se consacrer",
+      "example": "נזיר",
+      "exampleTranslit": "nazir",
+      "exampleMeaning": "naziréen",
+      "message": "De cette racine vient nazir, le naziréen, consacré à Dieu ; le même mot donne nezer, la couronne : « La consécration de son Dieu est sur sa tête. » À quoi voulez-vous vous consacrer ?"
+    },
+    {
+      "root": "נחמ",
+      "letters": [
+        14,
+        8,
+        13
+      ],
+      "meaning": "consoler",
+      "example": "נחמה",
+      "exampleTranslit": "nehama",
+      "exampleMeaning": "consolation",
+      "message": "De cette racine viennent nehama, la consolation, et le prénom Menahem. Isaïe dit : « Consolez, consolez mon peuple. » Qui a besoin d'être consolé, vous ou quelqu'un près de vous ?"
+    },
+    {
+      "root": "נטה",
+      "letters": [
+        14,
+        9,
+        5
+      ],
+      "meaning": "incliner",
+      "example": "נטייה",
+      "exampleTranslit": "netiya",
+      "exampleMeaning": "penchant",
+      "message": "De cette racine vient netiya, le penchant. Les Proverbes disent : « N'incline ni à droite ni à gauche. » Dieu délivra Israël « à bras étendu ». Vers quoi penchez-vous ?"
+    },
+    {
+      "root": "נכר",
+      "letters": [
+        14,
+        11,
+        20
+      ],
+      "meaning": "reconnaître",
+      "example": "הכרה",
+      "exampleTranslit": "hakara",
+      "exampleMeaning": "reconnaissance",
+      "message": "De cette racine vient hakara, la reconnaissance, comme hakarat hatov, la gratitude. Joseph reconnut ses frères, mais eux ne le reconnurent pas. Que pourriez-vous reconnaître avec gratitude ?"
+    },
+    {
+      "root": "נצח",
+      "letters": [
+        14,
+        18,
+        8
+      ],
+      "meaning": "vaincre, durer",
+      "example": "נצח",
+      "exampleTranslit": "nétsah",
+      "exampleMeaning": "éternité",
+      "message": "De cette racine vient nétsah, l'éternité et la victoire, une sphère de l'Arbre de Vie. Samuel dit : « L'Éternité d'Israël ne ment pas. » Qu'est-ce qui, dans votre vie, a la saveur de l'éternel ?"
+    },
+    {
+      "root": "נקה",
+      "letters": [
+        14,
+        19,
+        5
+      ],
+      "meaning": "nettoyer",
+      "example": "ניקיון",
+      "exampleTranslit": "nikayon",
+      "exampleMeaning": "propreté",
+      "message": "De cette racine vient nikayon, la propreté. Le psaume demande : « Qui montera sur la montagne de l'Éternel ? Celui qui a les mains innocentes et le cœur pur. » Qu'avez-vous besoin de nettoyer ?"
+    },
+    {
+      "root": "נשק",
+      "letters": [
+        14,
+        21,
+        19
+      ],
+      "meaning": "embrasser",
+      "example": "נשיקה",
+      "exampleTranslit": "neshika",
+      "exampleMeaning": "baiser",
+      "message": "De cette racine vient neshika, le baiser. Le Cantique commence par : « Qu'il me baise des baisers de sa bouche. » La tradition dit que Moïse mourut d'un baiser de Dieu. Quelle tendresse voulez-vous offrir ?"
+    },
+    {
+      "root": "נשמ",
+      "letters": [
+        14,
+        21,
+        13
+      ],
+      "meaning": "respirer",
+      "example": "נשמה",
+      "exampleTranslit": "neshama",
+      "exampleMeaning": "âme",
+      "message": "De cette racine vient neshama, l'âme : « Dieu insuffla dans ses narines un souffle de vie. » Le dernier psaume dit : « Que tout ce qui respire loue l'Éternel. » Que vous dit votre respiration en ce moment ?"
+    },
+    {
+      "root": "סבל",
+      "letters": [
+        15,
+        2,
+        12
+      ],
+      "meaning": "porter, supporter",
+      "example": "סבלנות",
+      "exampleTranslit": "savlanout",
+      "exampleMeaning": "patience",
+      "message": "De cette racine vient savlanout, la patience, l'art de porter. Dieu dit par Isaïe : « Jusqu'à votre vieillesse, je vous porterai. » Que portez-vous, et qui vous porte ?"
+    },
+    {
+      "root": "סדר",
+      "letters": [
+        15,
+        4,
+        20
+      ],
+      "meaning": "mettre en ordre",
+      "example": "סדר",
+      "exampleTranslit": "séder",
+      "exampleMeaning": "ordre",
+      "message": "De cette racine viennent séder, l'ordre, comme le repas de Pessah, et sidour, le livre de prières. Mettre en ordre aide à voir. Qu'est-ce qui demande à être rangé dans votre vie ?"
+    },
+    {
+      "root": "סוד",
+      "letters": [
+        15,
+        6,
+        4
+      ],
+      "meaning": "tenir conseil",
+      "example": "סוד",
+      "exampleTranslit": "sod",
+      "exampleMeaning": "secret",
+      "message": "De cette racine vient sod, le secret, le sens le plus profond d'un texte. Le psaume dit : « Le secret de l'Éternel est pour ceux qui le craignent. » Quel secret votre cœur garde-t-il ?"
+    },
+    {
+      "root": "סעד",
+      "letters": [
+        15,
+        16,
+        4
+      ],
+      "meaning": "soutenir, restaurer",
+      "example": "סעודה",
+      "exampleTranslit": "se'ouda",
+      "exampleMeaning": "repas",
+      "message": "De cette racine vient se'ouda, le repas. Abraham dit à ses hôtes : « Prenez un morceau de pain, et restaurez votre cœur. » Qu'est-ce qui pourrait restaurer votre cœur ?"
+    },
+    {
+      "root": "ספק",
+      "letters": [
+        15,
+        17,
+        19
+      ],
+      "meaning": "suffire, douter",
+      "example": "ספק",
+      "exampleTranslit": "safek",
+      "exampleMeaning": "doute",
+      "message": "Safek veut dire le doute, mais la même racine donne sipouk, la satisfaction. Les Sages disent qu'il n'y a pas de joie comme celle d'un doute résolu. Quel doute aimeriez-vous résoudre ?"
+    },
+    {
+      "root": "עגל",
+      "letters": [
+        16,
+        3,
+        12
+      ],
+      "meaning": "être rond",
+      "example": "עיגול",
+      "exampleTranslit": "igoul",
+      "exampleMeaning": "cercle",
+      "message": "De cette racine vient igoul, le cercle. Honi traça un cercle sur le sol et refusa d'en sortir avant que la pluie ne tombe. Quel cercle voulez-vous tracer autour de votre prière ?"
+    },
+    {
+      "root": "עדנ",
+      "letters": [
+        16,
+        4,
+        14
+      ],
+      "meaning": "se délecter",
+      "example": "עדן",
+      "exampleTranslit": "éden",
+      "exampleMeaning": "Éden, délice",
+      "message": "De cette racine vient Éden, le jardin des délices. Sarah, à l'annonce d'un fils, rit : « Aurais-je encore ce plaisir ? » Quel délice inattendu pourrait encore vous être donné ?"
+    },
+    {
+      "root": "עטר",
+      "letters": [
+        16,
+        9,
+        20
+      ],
+      "meaning": "couronner",
+      "example": "עטרה",
+      "exampleTranslit": "atara",
+      "exampleMeaning": "couronne",
+      "message": "De cette racine vient atara, la couronne. Les Proverbes disent : « Les petits-enfants sont la couronne des anciens. » Qu'est-ce qui couronne votre vie ?"
+    },
+    {
+      "root": "עננ",
+      "letters": [
+        16,
+        14,
+        14
+      ],
+      "meaning": "couvrir de nuées",
+      "example": "ענן",
+      "exampleTranslit": "anan",
+      "exampleMeaning": "nuage",
+      "message": "De cette racine vient anan, la nuée : une colonne de nuée guidait Israël le jour. Dieu mit son arc dans la nuée, signe d'alliance. Quel signe voyez-vous dans ce qui semble couvert ?"
+    },
+    {
+      "root": "ענג",
+      "letters": [
+        16,
+        14,
+        3
+      ],
+      "meaning": "se délecter",
+      "example": "עונג",
+      "exampleTranslit": "oneg",
+      "exampleMeaning": "délice",
+      "message": "De cette racine vient oneg, le délice. Isaïe dit : « Si tu appelles le shabbat un délice… » Le Sefer Yetsirah note que ces lettres, dans un autre ordre, donnent néga, la plaie. Qu'est-ce qui pourrait se changer en délice ?"
+    },
+    {
+      "root": "עצב",
+      "letters": [
+        16,
+        18,
+        2
+      ],
+      "meaning": "être triste",
+      "example": "עצב",
+      "exampleTranslit": "étsev",
+      "exampleMeaning": "tristesse",
+      "message": "De cette racine vient étsev, la tristesse. Les Proverbes disent : « Un cœur joyeux éclaire le visage, mais la tristesse abat l'esprit. » Que demande votre tristesse pour s'alléger ?"
+    },
+    {
+      "root": "עקב",
+      "letters": [
+        16,
+        19,
+        2
+      ],
+      "meaning": "suivre à la trace",
+      "example": "עקבות",
+      "exampleTranslit": "ikvot",
+      "exampleMeaning": "traces",
+      "message": "De cette racine viennent ikvot, les traces, et le nom de Jacob, né en tenant le talon d'Ésaü. Le Cantique dit : « Suis les traces du troupeau. » Dans quelles traces marchez-vous ?"
+    },
+    {
+      "root": "ערכ",
+      "letters": [
+        16,
+        20,
+        11
+      ],
+      "meaning": "disposer, estimer",
+      "example": "ערך",
+      "exampleTranslit": "érekh",
+      "exampleMeaning": "valeur",
+      "message": "De cette racine vient érekh, la valeur ; le même verbe veut dire disposer, dresser. Le psaume dit : « Tu dresses devant moi une table. » À quoi donnez-vous de la valeur ?"
+    },
+    {
+      "root": "עתק",
+      "letters": [
+        16,
+        22,
+        19
+      ],
+      "meaning": "déplacer, copier",
+      "example": "עתיק",
+      "exampleTranslit": "atik",
+      "exampleMeaning": "ancien",
+      "message": "De cette racine vient atik, l'ancien. Daniel voit « l'Ancien des jours » assis sur un trône. Ce qui est ancien porte une sagesse. Quelle sagesse ancienne pourrait vous éclairer ?"
+    },
+    {
+      "root": "פאר",
+      "letters": [
+        17,
+        1,
+        20
+      ],
+      "meaning": "glorifier",
+      "example": "תפארת",
+      "exampleTranslit": "tiferet",
+      "exampleMeaning": "splendeur",
+      "message": "De cette racine vient tiferet, la splendeur, la sphère du cœur de l'Arbre de Vie. Isaïe promet « un diadème au lieu de la cendre » : pe'er au lieu d'efer, avec les mêmes lettres. Qu'est-ce qui pourrait se changer en splendeur ?"
+    },
+    {
+      "root": "פחד",
+      "letters": [
+        17,
+        8,
+        4
+      ],
+      "meaning": "avoir peur",
+      "example": "פחד",
+      "exampleTranslit": "pahad",
+      "exampleMeaning": "peur",
+      "message": "De cette racine vient pahad, la peur. Le psaume dit : « L'Éternel est ma lumière et mon salut, de qui aurais-je peur ? » Qu'est-ce qui vous fait peur, et qu'est-ce qui vous rassure ?"
+    },
+    {
+      "root": "פרד",
+      "letters": [
+        17,
+        20,
+        4
+      ],
+      "meaning": "se séparer",
+      "example": "פרידה",
+      "exampleTranslit": "prida",
+      "exampleMeaning": "adieu",
+      "message": "De cette racine vient prida, l'adieu. Abraham dit à Lot : « Sépare-toi de moi : si tu vas à gauche, j'irai à droite », pour garder la paix. De quoi avez-vous besoin de vous séparer en paix ?"
+    },
+    {
+      "root": "פרס",
+      "letters": [
+        17,
+        20,
+        15
+      ],
+      "meaning": "partager, récompenser",
+      "example": "פרס",
+      "exampleTranslit": "pras",
+      "exampleMeaning": "prix",
+      "message": "De cette racine vient pras, le prix ; le même verbe veut dire rompre le pain. Isaïe dit : « Partage ton pain avec celui qui a faim. » Que pourriez-vous partager ?"
+    },
+    {
+      "root": "פרצ",
+      "letters": [
+        17,
+        20,
+        18
+      ],
+      "meaning": "percer, déborder",
+      "example": "פרצה",
+      "exampleTranslit": "pirtsa",
+      "exampleMeaning": "brèche",
+      "message": "De cette racine vient pirtsa, la brèche. Pérets, l'ancêtre de David, reçut son nom en ouvrant une brèche à sa naissance. Dieu promet à Jacob : « Tu te répandras à l'occident et à l'orient. » Quelle brèche pourrait vous ouvrir un passage ?"
+    },
+    {
+      "root": "פשר",
+      "letters": [
+        17,
+        21,
+        20
+      ],
+      "meaning": "interpréter",
+      "example": "פשר",
+      "exampleTranslit": "pesher",
+      "exampleMeaning": "interprétation",
+      "message": "De cette racine vient pesher, l'interprétation. L'Ecclésiaste dit : « Qui connaît le sens des choses ? La sagesse de l'homme illumine son visage. » Quel sens donnez-vous à ce que vous vivez ?"
+    },
+    {
+      "root": "פתר",
+      "letters": [
+        17,
+        22,
+        20
+      ],
+      "meaning": "résoudre",
+      "example": "פתרון",
+      "exampleTranslit": "pitaron",
+      "exampleMeaning": "solution",
+      "message": "De cette racine vient pitaron, la solution, et aussi l'interprétation des rêves. Joseph dit : « Les interprétations n'appartiennent-elles pas à Dieu ? » Quelle solution pourrait venir d'ailleurs que de vous ?"
+    },
+    {
+      "root": "צבע",
+      "letters": [
+        18,
+        2,
+        16
+      ],
+      "meaning": "teindre",
+      "example": "צבע",
+      "exampleTranslit": "tséva",
+      "exampleMeaning": "couleur",
+      "message": "De cette racine vient tséva, la couleur. Le Talmud dit que le bleu du fil des tsitsit rappelle la mer, qui rappelle le ciel, qui rappelle le trône de gloire. Quelle couleur colore votre journée ?"
+    },
+    {
+      "root": "צומ",
+      "letters": [
+        18,
+        6,
+        13
+      ],
+      "meaning": "jeûner",
+      "example": "צום",
+      "exampleTranslit": "tsom",
+      "exampleMeaning": "jeûne",
+      "message": "De cette racine vient tsom, le jeûne. Isaïe dit : « Le jeûne que j'aime, c'est de délier les chaînes de l'injustice. » De quoi pourriez-vous vous abstenir pour mieux aimer ?"
+    },
+    {
+      "root": "צלח",
+      "letters": [
+        18,
+        12,
+        8
+      ],
+      "meaning": "réussir",
+      "example": "הצלחה",
+      "exampleTranslit": "hatslaha",
+      "exampleMeaning": "réussite",
+      "message": "De cette racine vient hatslaha, la réussite. De Joseph, la Genèse dit : « Tout ce qu'il faisait, l'Éternel le faisait réussir. » Quelle réussite cherchez-vous vraiment ?"
+    },
+    {
+      "root": "צעד",
+      "letters": [
+        18,
+        16,
+        4
+      ],
+      "meaning": "marcher",
+      "example": "צעד",
+      "exampleTranslit": "tsa'ad",
+      "exampleMeaning": "pas",
+      "message": "De cette racine vient tsa'ad, le pas. Les Proverbes disent : « Le cœur de l'homme médite sa voie, mais c'est l'Éternel qui dirige ses pas. » Quel pas êtes-vous prêt(e) à faire ?"
+    },
+    {
+      "root": "צער",
+      "letters": [
+        18,
+        16,
+        20
+      ],
+      "meaning": "souffrir",
+      "example": "צער",
+      "exampleTranslit": "tsa'ar",
+      "exampleMeaning": "chagrin",
+      "message": "De cette racine vient tsa'ar, le chagrin. Les Pirkei Avot disent : « Selon la peine, la récompense. » Le chagrin peut creuser une place pour la joie. Que vous enseigne votre peine ?"
+    },
+    {
+      "root": "צרפ",
+      "letters": [
+        18,
+        20,
+        17
+      ],
+      "meaning": "affiner, combiner",
+      "example": "צירוף",
+      "exampleTranslit": "tserouf",
+      "exampleMeaning": "combinaison",
+      "message": "De cette racine vient tserouf, la combinaison : le Sefer Yetsirah enseigne que le monde est né des combinaisons de lettres, comme votre tirage. Le psaume dit que la parole de Dieu est « un argent affiné au creuset ». Qu'est-ce qui s'affine en vous ?"
+    },
+    {
+      "root": "קבצ",
+      "letters": [
+        19,
+        2,
+        18
+      ],
+      "meaning": "rassembler",
+      "example": "קיבוץ",
+      "exampleTranslit": "kibbouts",
+      "exampleMeaning": "rassemblement",
+      "message": "De cette racine vient kibbouts, le rassemblement, comme kibbouts galouyot, le retour des exilés. Isaïe dit : « Il rassemble les agneaux dans ses bras. » Qu'avez-vous besoin de rassembler en vous ?"
+    },
+    {
+      "root": "קדמ",
+      "letters": [
+        19,
+        4,
+        13
+      ],
+      "meaning": "précéder",
+      "example": "קדמה",
+      "exampleTranslit": "kidma",
+      "exampleMeaning": "progrès",
+      "message": "De cette racine viennent kidma, le progrès, et kedem, à la fois l'orient et l'autrefois : avancer, c'est aussi retrouver l'origine. La prière dit : « Renouvelle nos jours comme autrefois. » Vers quelle origine voulez-vous avancer ?"
+    },
+    {
+      "root": "קהל",
+      "letters": [
+        19,
+        5,
+        12
+      ],
+      "meaning": "rassembler",
+      "example": "קהילה",
+      "exampleTranslit": "kehila",
+      "exampleMeaning": "communauté",
+      "message": "De cette racine viennent kehila, la communauté, et Kohélet, l'Ecclésiaste, « celui qui rassemble ». Kohélet dit : « Deux valent mieux qu'un. » À quelle communauté appartenez-vous ?"
+    },
+    {
+      "root": "קול",
+      "letters": [
+        19,
+        6,
+        12
+      ],
+      "meaning": "faire entendre",
+      "example": "קול",
+      "exampleTranslit": "kol",
+      "exampleMeaning": "voix",
+      "message": "De cette racine vient kol, la voix. Élie ne trouva Dieu ni dans le vent, ni dans le tremblement de terre, ni dans le feu, mais dans « une voix de fin silence ». Quelle voix douce parle en vous ?"
+    },
+    {
+      "root": "קצר",
+      "letters": [
+        19,
+        18,
+        20
+      ],
+      "meaning": "moissonner",
+      "example": "קציר",
+      "exampleTranslit": "katsir",
+      "exampleMeaning": "moisson",
+      "message": "De cette racine vient katsir, la moisson. Osée dit : « Semez selon la justice, moissonnez selon la bonté. » Qu'est-ce qui est prêt à être récolté dans votre vie ?"
+    },
+    {
+      "root": "קרנ",
+      "letters": [
+        19,
+        20,
+        14
+      ],
+      "meaning": "rayonner",
+      "example": "קרן",
+      "exampleTranslit": "kéren",
+      "exampleMeaning": "rayon",
+      "message": "De cette racine vient kéren, le rayon et la corne. En descendant du Sinaï, « la peau du visage de Moïse rayonnait ». Qu'est-ce qui fait rayonner votre visage ?"
+    },
+    {
+      "root": "רבה",
+      "letters": [
+        20,
+        2,
+        5
+      ],
+      "meaning": "se multiplier",
+      "example": "תרבות",
+      "exampleTranslit": "tarbout",
+      "exampleMeaning": "culture",
+      "message": "De cette racine viennent tarbout, la culture, et rav, le maître. Un sage du Talmud disait : « J'ai beaucoup appris de mes maîtres, plus de mes compagnons, et plus que tout de mes élèves. » Qu'est-ce qui grandit en vous en le partageant ?"
+    },
+    {
+      "root": "רגל",
+      "letters": [
+        20,
+        3,
+        12
+      ],
+      "meaning": "marcher",
+      "example": "רגל",
+      "exampleTranslit": "réguel",
+      "exampleMeaning": "pied",
+      "message": "De cette racine vient réguel, le pied ; les trois fêtes de pèlerinage s'appellent les regalim. Le psaume dit : « Ta parole est une lampe à mes pieds. » Où vos pieds vous portent-ils ?"
+    },
+    {
+      "root": "רדפ",
+      "letters": [
+        20,
+        4,
+        17
+      ],
+      "meaning": "poursuivre",
+      "example": "רדיפה",
+      "exampleTranslit": "redifa",
+      "exampleMeaning": "poursuite",
+      "message": "De cette racine vient redifa, la poursuite. Hillel disait : « Aime la paix et poursuis la paix. » Que poursuivez-vous, et qu'est-ce qui mérite votre poursuite ?"
+    },
+    {
+      "root": "רחק",
+      "letters": [
+        20,
+        8,
+        19
+      ],
+      "meaning": "s'éloigner",
+      "example": "מרחק",
+      "exampleTranslit": "merhak",
+      "exampleMeaning": "distance",
+      "message": "De cette racine vient merhak, la distance. Isaïe dit : « Paix, paix à celui qui est loin et à celui qui est proche. » De qui vous sentez-vous loin, et comment vous rapprocher ?"
+    },
+    {
+      "root": "רכב",
+      "letters": [
+        20,
+        11,
+        2
+      ],
+      "meaning": "chevaucher",
+      "example": "מרכבה",
+      "exampleTranslit": "merkava",
+      "exampleMeaning": "char",
+      "message": "De cette racine vient merkava, le char divin de la vision d'Ézéchiel ; Élie monta au ciel dans un char de feu. Qu'est-ce qui pourrait vous porter plus haut ?"
+    },
+    {
+      "root": "רמז",
+      "letters": [
+        20,
+        13,
+        7
+      ],
+      "meaning": "faire signe",
+      "example": "רמז",
+      "exampleTranslit": "rémez",
+      "exampleMeaning": "allusion",
+      "message": "De cette racine vient rémez, l'allusion, le deuxième sens d'un texte, après le sens simple. La vie parle aussi par signes discrets. Quel signe avez-vous remarqué récemment ?"
+    },
+    {
+      "root": "רננ",
+      "letters": [
+        20,
+        14,
+        14
+      ],
+      "meaning": "chanter de joie",
+      "example": "רינה",
+      "exampleTranslit": "rina",
+      "exampleMeaning": "chant de joie",
+      "message": "De cette racine vient rina, le chant de joie. Le psaume dit : « Le soir viennent les pleurs, et le matin, le chant de joie. » Quel matin de joie attendez-vous ?"
+    },
+    {
+      "root": "רשמ",
+      "letters": [
+        20,
+        21,
+        13
+      ],
+      "meaning": "inscrire",
+      "example": "רושם",
+      "exampleTranslit": "roshem",
+      "exampleMeaning": "impression",
+      "message": "De cette racine vient roshem, l'impression ; la Kabbale parle du reshimou, la trace de lumière qui reste quand la lumière s'est retirée. Quelle trace une personne ou un moment a-t-il laissée en vous ?"
+    },
+    {
+      "root": "שבח",
+      "letters": [
+        21,
+        2,
+        8
+      ],
+      "meaning": "louer",
+      "example": "שבח",
+      "exampleTranslit": "shévah",
+      "exampleMeaning": "louange",
+      "message": "De cette racine vient shévah, la louange. Le psaume dit : « Jérusalem, célèbre l'Éternel ! » Louer, c'est reconnaître ce qui est grand. Que pourriez-vous louer aujourd'hui ?"
+    },
+    {
+      "root": "שחק",
+      "letters": [
+        21,
+        8,
+        19
+      ],
+      "meaning": "jouer, rire",
+      "example": "משחק",
+      "exampleTranslit": "mis'hak",
+      "exampleMeaning": "jeu",
+      "message": "De cette racine vient mis'hak, le jeu. Dans les Proverbes, la Sagesse dit : « Je jouais devant lui en tout temps, je jouais sur son globe terrestre. » Quelle part de jeu manque à votre vie ?"
+    },
+    {
+      "root": "שחר",
+      "letters": [
+        21,
+        8,
+        20
+      ],
+      "meaning": "chercher, guetter",
+      "example": "שחר",
+      "exampleTranslit": "shahar",
+      "exampleMeaning": "aube",
+      "message": "De cette racine viennent shahar, l'aube, et le verbe chercher. La Sagesse dit : « Ceux qui me cherchent me trouvent. » Que cherchez-vous dès l'aube ?"
+    },
+    {
+      "root": "שיח",
+      "letters": [
+        21,
+        10,
+        8
+      ],
+      "meaning": "converser",
+      "example": "שיחה",
+      "exampleTranslit": "siha",
+      "exampleMeaning": "conversation",
+      "message": "De cette racine vient siha, la conversation, et siah, l'arbuste. Isaac « sortit pour méditer dans les champs » : le Talmud y voit la prière du soir. Avec qui, ou avec quoi, voulez-vous converser ?"
+    },
+    {
+      "root": "שכל",
+      "letters": [
+        21,
+        11,
+        12
+      ],
+      "meaning": "comprendre",
+      "example": "שכל",
+      "exampleTranslit": "sékhel",
+      "exampleMeaning": "intelligence",
+      "message": "De cette racine vient sékhel, l'intelligence. Quand Jacob bénit ses petits-fils, il croisa les mains « en connaissance de cause ». Quelle décision demande votre intelligence ?"
+    },
+    {
+      "root": "שלג",
+      "letters": [
+        21,
+        12,
+        3
+      ],
+      "meaning": "neiger",
+      "example": "שלג",
+      "exampleTranslit": "shéleg",
+      "exampleMeaning": "neige",
+      "message": "De cette racine vient shéleg, la neige. Dieu demande à Job : « Es-tu entré dans les trésors de la neige ? » Le monde a des trésors cachés à qui sait regarder. Quel trésor discret voyez-vous ?"
+    },
+    {
+      "root": "שמנ",
+      "letters": [
+        21,
+        13,
+        14
+      ],
+      "meaning": "engraisser",
+      "example": "שמן",
+      "exampleTranslit": "shémen",
+      "exampleMeaning": "huile",
+      "message": "De cette racine vient shémen, l'huile ; à Hanoukka, un peu d'huile brilla huit jours. Le psaume dit : « Comme l'huile précieuse sur la tête… » Quelle petite réserve pourrait durer plus que prévu ?"
+    },
+    {
+      "root": "שנה",
+      "letters": [
+        21,
+        14,
+        5
+      ],
+      "meaning": "changer, répéter",
+      "example": "שנה",
+      "exampleTranslit": "shana",
+      "exampleMeaning": "année",
+      "message": "De cette racine viennent shana, l'année, shinouy, le changement, et Mishna, la répétition. Une année revient et pourtant tout change. Qu'est-ce qui change en vous d'année en année ?"
+    },
+    {
+      "root": "שקה",
+      "letters": [
+        21,
+        19,
+        5
+      ],
+      "meaning": "abreuver",
+      "example": "משקה",
+      "exampleTranslit": "mashké",
+      "exampleMeaning": "boisson",
+      "message": "De cette racine vient mashké, la boisson. Rébecca donna à boire au serviteur d'Abraham, et à ses chameaux aussi. Qui pourriez-vous abreuver ?"
+    },
+    {
+      "root": "שקל",
+      "letters": [
+        21,
+        19,
+        12
+      ],
+      "meaning": "peser",
+      "example": "משקל",
+      "exampleTranslit": "mishkal",
+      "exampleMeaning": "poids",
+      "message": "De cette racine viennent mishkal, le poids, et shekel, la monnaie. Les Pirkei Avot disent : « Juge tout homme sur le plateau du mérite. » Comment pesez-vous les autres, et vous-même ?"
+    },
+    {
+      "root": "שרת",
+      "letters": [
+        21,
+        20,
+        22
+      ],
+      "meaning": "servir",
+      "example": "שירות",
+      "exampleTranslit": "sherout",
+      "exampleMeaning": "service",
+      "message": "De cette racine vient sherout, le service. Josué était « le serviteur de Moïse » avant de lui succéder. Servir prépare à guider. Qui servez-vous ?"
+    },
+    {
+      "root": "תמה",
+      "letters": [
+        22,
+        13,
+        5
+      ],
+      "meaning": "s'étonner",
+      "example": "תמיהה",
+      "exampleTranslit": "temiha",
+      "exampleMeaning": "étonnement",
+      "message": "De cette racine vient temiha, l'étonnement. Le rabbin Abraham Heschel plaçait l'émerveillement au cœur de la vie de foi. Qu'est-ce qui vous étonne encore ?"
+    },
+    {
+      "root": "תמכ",
+      "letters": [
+        22,
+        13,
+        11
+      ],
+      "meaning": "soutenir",
+      "example": "תמיכה",
+      "exampleTranslit": "tmikha",
+      "exampleMeaning": "soutien",
+      "message": "De cette racine vient tmikha, le soutien. Les Proverbes disent de la sagesse : « Elle est un arbre de vie pour ceux qui la saisissent, et heureux ceux qui la soutiennent. » Qui soutenez-vous, et qui vous soutient ?"
+    }
+  ]
+}

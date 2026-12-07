@@ -1,0 +1,93 @@
+{
+  "source": "Prières écrites à partir d'un texte de Gemini, retouchées le 20/11/2026 : chaque prière s'adresse à Dieu, la lettre en est l'image.",
+  "prayers": [
+    {
+      "id": 1,
+      "text": "Source première de toute existence, je me tiens devant Toi dans le silence. Comme l'Aleph, qui ne se prononce pas et pourtant ouvre toutes les paroles, que mon souffle se fasse humble et présent. Rassemble mes pensées dispersées et ramène-les vers Ton unité. Que je devienne un lieu paisible où Ta paix puisse passer. Amen."
+    },
+    {
+      "id": 2,
+      "text": "Éternel, Toi qui as ouvert la Torah par la lettre Beth, apprends-moi à bâtir en moi une demeure pour Ta présence. Que mon esprit cesse d'errer dans l'agitation du monde et trouve le repos sous Ton toit. Ouvre les portes de ma maison et de mon cœur, afin que je sache recevoir Tes bienfaits et les partager à mon tour. Amen."
+    },
+    {
+      "id": 3,
+      "text": "Source de toute bonté, Toi qui donnes sans compter, enseigne-moi le chemin du Guimel, qui court vers le pauvre pour lui porter secours. Fais de moi quelqu'un qui partage, capable d'apporter l'eau de la compassion là où règne la sécheresse. Que ma main ne se ferme jamais devant la détresse, et que mon cœur demeure confiant dans Ton abondance. Amen."
+    },
+    {
+      "id": 4,
+      "text": "Mon Dieu, je me tiens devant Toi comme le Daleth, humble et ouvert. Apprends-moi à courber mon orgueil pour franchir sans crainte les seuils qui m'attendent. Que chaque porte de ma vie s'ouvre sur un chemin plus vrai, et conduis mes pas vers les espaces de Ta liberté. Amen."
+    },
+    {
+      "id": 5,
+      "text": "Éternel, Toi qui as créé le monde d'un souffle léger, je lève les bras vers Toi comme le Hé. À chaque inspiration, remplis-moi de Ta clarté ; à chaque expiration, libère-moi de mes peurs. Dissipe les brumes du doute, et que mon souffle tout entier devienne une louange. Amen."
+    },
+    {
+      "id": 6,
+      "text": "Toi qui relies le ciel et la terre, attache mon cœur à Ta vérité comme le Vav unit ce qui était séparé. Quand je me sens divisé, rassemble en moi le haut et le bas, le visible et l'invisible. Donne-moi la droiture du Vav, pour demeurer ferme dans la tempête. Amen."
+    },
+    {
+      "id": 7,
+      "text": "Éternel, donne-moi le discernement du Zayin, qui sépare le vrai du faux comme une lame de lumière. Aide-moi à me défaire de mes illusions, de mes peurs et de mes attachements stériles. Et comme le septième jour couronne la semaine, accorde à mon âme le repos de Ta paix. Amen."
+    },
+    {
+      "id": 8,
+      "text": "Source de la vie, Toi qui as mis le Heth en tête du mot Hayim, la vie, entoure mon âme de Ta protection comme un enclos bienveillant. Préserve mon cœur de l'agitation qui détruit, et garde-moi ouvert à la vie qui dépasse toutes mes limites. Amen."
+    },
+    {
+      "id": 9,
+      "text": "Créateur de toute chose, Ta bonté se cache parfois comme une graine dans la terre : aide-moi à découvrir le bien au cœur même de mes épreuves. Comme le Teth, première lettre du mot Tov, le bien, que je porte en moi la patience de ce qui mûrit en secret. Fais grandir en moi la semence de Ta bonté. Amen."
+    },
+    {
+      "id": 10,
+      "text": "Éternel, Ton Nom commence par le Yod, la plus petite des lettres : apprends-moi la force de ce qui est humble. Allume en moi l'étincelle de Ta présence, et qu'elle grandisse sans bruit. Rappelle-moi que dans le plus petit point de mon être, Tu demeures tout entier. Amen."
+    },
+    {
+      "id": 11,
+      "text": "Mon Dieu, j'ouvre devant Toi mes deux paumes, comme le Kaph. J'y dépose mes projets et mes fardeaux, et je reçois ce que Tu me donnes. Rends mes mains habiles à accomplir le bien, et que mes efforts deviennent, sous Ton regard, une couronne de service. Amen."
+    },
+    {
+      "id": 12,
+      "text": "Éternel, Toi qui enseignes la sagesse, élève mes pensées comme le Lamed, la plus haute des lettres, qui monte vers le ciel. Que l'aiguillon de Ta parole me tienne éveillé et me remette en chemin. Fais de moi un élève de toute une vie, prêt à apprendre, à grandir et à transmettre avec amour. Amen."
+    },
+    {
+      "id": 13,
+      "text": "Source intarissable de toute vie, Ta tendresse est vaste comme les eaux du Mem. Lave mon cœur de ses amertumes, emporte loin de moi les peurs qui enchaînent mes pas. Plonge-moi dans Ta miséricorde, afin que j'en ressorte apaisé, comme on remonte d'une eau vive. Amen."
+    },
+    {
+      "id": 14,
+      "text": "Éternel, Toi qui relèves ceux qui tombent, donne-moi la fidélité du Noun et la souplesse du poisson dans les eaux profondes. Que je traverse les courants contraires sans me briser. Et lorsque je chute, relève-moi, car Ton secours est proche de ceux qui espèrent en Toi. Amen."
+    },
+    {
+      "id": 15,
+      "text": "Éternel, Toi qui soutiens tous ceux qui tombent et redresses tous ceux qui sont courbés, entoure-moi comme le cercle du Samekh. Sois mon appui dans les heures de solitude et de faiblesse. Je me confie à Toi, au centre de ce cercle, en paix. Amen."
+    },
+    {
+      "id": 16,
+      "text": "Toi qui vois tout, ouvre les yeux de mon cœur, comme l'Ayin, l'œil et la source. Délivre-moi du regard étroit qui juge, et apprends-moi à voir le monde et les autres avec bienveillance. Que Ta lumière éclaire mes choix. Amen."
+    },
+    {
+      "id": 17,
+      "text": "Éternel, ouvre mes lèvres, et ma bouche dira Ta louange. Comme le Pé, que ma bouche s'ouvre pour bénir et non pour blesser. Garde mes lèvres du mensonge, de la médisance et de la vanité. Fais de ma parole un baume pour ceux qui souffrent. Amen."
+    },
+    {
+      "id": 18,
+      "text": "Dieu de justice, fais grandir en moi le juste, le tsadik, dont le Tsadé porte le nom. Aide-moi à faire le bien sans chercher la gloire, et à rester droit même quand personne ne regarde. Que ma vie serve d'appui aux plus faibles. Amen."
+    },
+    {
+      "id": 19,
+      "text": "Éternel, Toi qui es saint, Qadosh, apprends-moi à chercher la sainteté dans les gestes de chaque jour. Comme le Qoph, qui regarde ce qui est derrière, aide-moi à tirer leçon de mon passé sans m'y enfermer. Purifie mes pensées et mes désirs, afin que je reflète un peu de Ta lumière. Amen."
+    },
+    {
+      "id": 20,
+      "text": "Toi qui renouvelles chaque jour l'œuvre de la création, renouvelle aussi mon esprit, comme le Resh, la tête et le commencement. Libère-moi de ce qui m'enferme dans le passé. Accorde-moi la clarté pour faire des choix qui élèvent mon âme, et la force de recommencer. Amen."
+    },
+    {
+      "id": 21,
+      "text": "Éternel, Ta parole est comme un feu. Que la flamme du Shin réchauffe ce qui est froid en moi et consume mes peurs anciennes. Purifie ce qui entrave ma liberté d'aimer, et que ce feu devienne paix, Shalom, qui commence par le Shin. Amen."
+    },
+    {
+      "id": 22,
+      "text": "Éternel, Ton sceau est la vérité, Emet, qui s'achève par le Tav : viens clore en moi les cycles de la souffrance et de l'ignorance. Imprime dans mon âme la marque de la fidélité et de l'amour. Je remets mon chemin entre Tes mains, confiant dans l'accomplissement de Ton œuvre. Amen."
+    }
+  ]
+}

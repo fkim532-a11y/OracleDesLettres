@@ -1,0 +1,343 @@
+<resources>
+    <!-- English: the default language (étape 11, 21/11). French is in values-fr/strings.xml -->
+    <string name="app_name">Oracle of Letters</string>
+
+    <!-- Accueil : démarrage par l'Arbre de Vie -->
+    <string name="home_brand">ORACLE OF LETTERS</string>
+    <string name="home_swipe_up">SWIPE UP</string>
+    <string name="home_skip">SKIP ›</string>
+
+    <!-- Menu -->
+    <string name="menu_daily">Letter of the day</string>
+    <string name="menu_breastplate">The breastplate</string>
+    <string name="menu_meditate">Meditate</string>
+    <string name="menu_sky">My sky</string>
+    <!-- Le pectoral -->
+    <string name="bp_about">The breastplate of the high priest</string>
+    <string name="bp_tribe">Tribe of %1$s (%2$s)</string>
+    <string name="bp_engraved">Engraved letters:</string>
+    <string name="bp_question_hint">Ask your question to the breastplate of the high priest</string>
+    <string name="bp_ask">Ask the breastplate</string>
+    <string name="bp_again">Ask again</string>
+    <string name="root_value">Value: %1$s = %2$d</string>
+    <string name="root_found">Your letters form a root</string>
+    <string name="root_hidden">Your letters also hide…</string>
+    <string name="root_example">Example: %1$s (%2$s), “%3$s”</string>
+    <string name="root_pos_1">The origin</string>
+    <string name="root_pos_2">The path</string>
+    <string name="root_pos_3">The fulfillment</string>
+    <string name="meditate_with_name">Meditate with %1$s</string>
+    <string-array name="root_none">
+        <item>Your letters do not form a known word: their meaning is to be found in their meeting.</item>
+        <item>These three letters do not make up a known root. Let them answer one another: the answer lies in their dialogue.</item>
+        <item>No word of the tradition brings these three letters together. It is up to you to write their meaning.</item>
+        <item>These letters do not have a word yet. Like a seed, their meaning will grow with time.</item>
+        <item>No known root here: read each letter, then listen to what they say together.</item>
+        <item>Your letters form a word never written before. It belongs to you.</item>
+    </string-array>
+    <!-- Mon ciel -->
+    <string name="sky_title">My sky</string>
+    <string name="sky_enter">Enter</string>
+    <string name="sky_help">What is My sky?</string>
+    <string name="sky_never">Not meditated yet</string>
+    <plurals name="sky_meditated">
+        <item quantity="one">Meditated once</item>
+        <item quantity="other">Meditated %1$d times</item>
+    </plurals>
+    <string name="sky_close">Close</string>
+    <string name="sky_complete">The twenty-two paths of your sky are lit. From Aleph to Tav, each letter has found its place within you.</string>
+    <string name="session_see_sky">See my sky</string>
+    <string name="sky_none">No path lit yet</string>
+    <plurals name="sky_count">
+        <item quantity="one">%1$d path lit out of 22</item>
+        <item quantity="other">%1$d paths lit out of 22</item>
+    </plurals>
+    <string name="menu_name">My name</string>
+    <string name="menu_birth">My birth</string>
+    <string name="menu_my_letters">My letters</string>
+    <string name="menu_prayers">Prayers</string>
+    <string name="my_letters_name_hint">Your first name in Hebrew letters</string>
+    <string name="my_letters_birth_hint">The letters of your month and day of birth</string>
+    <string name="menu_other_birth">Someone else</string>
+    <string name="my_letters_other_hint">The birth letters and first name of someone else</string>
+    <string name="prayers_daily">The prayer of your letter of the day</string>
+    <string name="prayer_title">Prayer</string>
+    <string name="menu_letters">The 22 letters</string>
+    <string name="menu_journal">Journal</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About</string>
+
+    <!-- Méditation -->
+    <string name="meditate_title">Meditate</string>
+    <string name="meditate_with_letter">Meditate with this letter</string>
+    <string name="meditate_change_letter">Change letter</string>
+    <string name="meditate_pick_letter">Choose a letter</string>
+    <string name="meditate_duration">Duration</string>
+    <string name="meditate_minutes">%1$d min</string>
+    <string name="meditate_rhythm">Rhythm</string>
+    <string name="meditate_options">During the meditation</string>
+    <string name="meditate_sound">Bell at the start and the end</string>
+    <string name="meditate_ambiance">Background sound</string>
+    <string name="ambiance_silence">🔇 Silence</string>
+    <string name="ambiance_water">💧 Water</string>
+    <string name="ambiance_birds">🐦 Birds</string>
+    <string name="meditate_vibration">Vibration at each breath</string>
+    <string name="meditate_show_time">Show time remaining</string>
+    <string name="meditate_start">Begin</string>
+    <string name="rhythm_gentle">Gentle</string>
+    <string name="rhythm_gentle_detail">breathe in 4 s · hold 2 s · breathe out 6 s</string>
+    <string name="rhythm_coherence">Heart coherence</string>
+    <string name="rhythm_coherence_detail">breathe in 5 s · breathe out 5 s</string>
+    <string name="rhythm_coherence_note">Heart coherence is ideally practiced 3 times a day, for 5 minutes.</string>
+    <string name="rhythm_square">Box breathing</string>
+    <string name="rhythm_square_detail">breathe in 4 s · hold 4 s · breathe out 4 s · hold 4 s, lungs empty</string>
+    <string name="rhythm_deep">Deep</string>
+    <string name="rhythm_deep_detail">breathe in 4 s · hold 7 s · breathe out 8 s</string>
+    <string name="breath_inhale">Breathe in</string>
+    <string name="breath_hold">Hold</string>
+    <string name="breath_exhale">Breathe out</string>
+    <string name="session_pause">Pause</string>
+    <string name="session_resume">Resume</string>
+    <string name="session_stop">Stop</string>
+    <string name="session_stop_title">Stop the meditation?</string>
+    <string name="session_stop_text">It will not count in your sky: a meditation counts when it goes all the way to the end.</string>
+    <string name="session_stop_confirm">Stop</string>
+    <string name="session_continue">Continue</string>
+    <string name="session_paused">Paused</string>
+    <string name="session_done">Meditation complete</string>
+    <string name="session_back">Go back</string>
+    <string name="meditation_summary">%1$d min · %2$s</string>
+    <string name="journal_meditation_kind">Meditation · %1$d min · %2$s</string>
+    <string name="journal_delete_meditation">Delete this meditation</string>
+    <string name="journal_delete_meditation_title">Delete this meditation?</string>
+    <string name="journal_delete_meditation_text">The meditation and its note will be permanently erased.</string>
+
+    <!-- Journal -->
+    <string name="journal_title">Journal</string>
+    <string name="journal_all">All</string>
+    <string name="journal_favorites">Favorites</string>
+    <string name="journal_kind_daily">Letter of the day</string>
+    <string name="journal_kind_root">Breastplate</string>
+    <string name="journal_kind_name">Name</string>
+    <string name="journal_kind_birth">Birth</string>
+    <string name="journal_kind_meditation">Meditation</string>
+    <string name="journal_no_match">Nothing matches this choice.</string>
+    <plurals name="journal_month_count">
+        <item quantity="one">%1$d entry</item>
+        <item quantity="other">%1$d entries</item>
+    </plurals>
+    <string name="journal_empty">Your journal is still empty.\nYour readings and meditations will appear here, with your notes.</string>
+    <string name="journal_no_favorites">No favorites yet.\nTouch ☆ on a reading to find it here.</string>
+    <string name="journal_delete">Delete this reading</string>
+    <string name="journal_delete_title">Delete this reading?</string>
+    <string name="journal_delete_text">The reading and its note will be permanently erased.</string>
+    <string name="journal_delete_confirm">Delete</string>
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+    <string name="type_daily">The letter of the day</string>
+    <string name="type_root">The root</string>
+    <string name="type_name">My name</string>
+    <string name="type_birth">My birth</string>
+
+    <!-- Tirage : la grille d'Ahitophel -->
+    <string name="draw_intro_calm">Breathe slowly…\nlet calm fill you.</string>
+    <string name="draw_intro_touch">Close your eyes…\nand touch the sky.</string>
+    <string name="draw_all_drawn">Your five letters are drawn for today.\nCome back tomorrow for a new reading.</string>
+    <string name="draw_theme_title">What is your question about?</string>
+    <string name="draw_ready">I am ready</string>
+    <string name="draw_another_theme">Draw for another theme</string>
+    <string name="section_my_note">My note</string>
+    <string name="note_add">Add a note</string>
+    <string name="note_edit">Edit the note</string>
+    <string name="note_save">Save</string>
+    <string name="note_cancel">Cancel</string>
+
+    <!-- Pastilles de thème (avant le tirage) -->
+    <string name="chip_general">General</string>
+    <string name="chip_love">Love</string>
+    <string name="chip_work">Work</string>
+    <string name="chip_wellbeing">Well-being</string>
+    <string name="chip_spiritual">Spiritual</string>
+
+    <!-- Galerie -->
+    <string name="gallery_title">The twenty-two letters</string>
+    <string name="filter_all">All</string>
+    <string name="filter_mother">Mothers</string>
+    <string name="filter_double">Doubles</string>
+    <string name="filter_simple">Simples</string>
+
+    <!-- Fiche d'une lettre -->
+    <string name="group_mother">Mother letter</string>
+    <string name="group_double">Double letter</string>
+    <string name="group_simple">Simple letter</string>
+    <string name="letter_value">Value %1$d</string>
+    <string name="section_symbolism">Symbolism</string>
+    <string name="read_more">Read more ›</string>
+    <string name="section_message">Message</string>
+    <string name="theme_general">General message</string>
+    <string name="theme_love">Love and relationships</string>
+    <string name="theme_work">Work and projects</string>
+    <string name="theme_wellbeing">Well-being</string>
+    <string name="theme_spiritual">Spiritual path</string>
+    <string name="section_meditation">Meditation</string>
+    <string name="back">Back</string>
+
+    <!-- Mon prénom -->
+    <string name="name_intro">Write your first name: the oracle offers you its spelling in Hebrew letters.</string>
+    <string name="name_hint">Your first name</string>
+    <string name="name_clear">Clear the name</string>
+    <string name="name_write">Write in Hebrew</string>
+    <string name="name_biblical">Your first name comes from Hebrew:</string>
+    <string name="name_biblical_part">%1$s comes from Hebrew:</string>
+    <string name="name_not_unique">There is more than one way to write a first name in Hebrew; adjust it if you wish.</string>
+    <string name="name_edit">Correct</string>
+    <string name="name_edit_done">Finish correcting</string>
+    <string name="name_kb_add">Touch a letter to add it, or a box of the name to select it.</string>
+    <string name="name_kb_replace">Touch a letter to replace the selected one.</string>
+    <string name="name_kb_remove">Remove</string>
+    <string name="name_kb_left">Move left</string>
+    <string name="name_kb_right">Move right</string>
+    <string name="name_kb_restore">Restore</string>
+    <string name="name_reading">Letter by letter</string>
+    <string name="name_value">Value of your name: %1$d</string>
+    <string name="name_save">Add to journal</string>
+    <string name="name_saved">Kept in the journal</string>
+
+    <!-- À propos -->
+    <string name="about_app_title">The app</string>
+    <string name="about_app">The Oracle of the Hebrew Letters is a tool for meditation and reflection on the twenty-two letters of the Hebrew alphabet. It does not predict the future: each letter is an invitation to look at your day, your questions and yourself in a new light.</string>
+    <string name="about_letters_title">The twenty-two letters</string>
+    <string name="about_letters">In the Jewish tradition, a letter is not a mere sign: it has a shape, a name, a value and an original image. The Sefer Yetzirah, the “Book of Formation”, divides them into three families.</string>
+    <string name="about_group_mothers">The three mother letters: air, water and fire.</string>
+    <string name="about_group_doubles">The seven double letters: each has two pronunciations, and each is linked to a day of the week.</string>
+    <string name="about_group_simples">The twelve simple letters: each is linked to a month of the year and to a human faculty.</string>
+    <string name="about_draws_title">The readings</string>
+    <string name="about_draws">The grid of Ahithophel is inspired by an ancient practice in which one places a finger on a grid of letters without looking. The breastplate recalls the twelve stones of the high priest, on which, according to the Talmud, letters lit up to give an answer.</string>
+    <string name="about_tree_title">The Tree of Life</string>
+    <string name="about_privacy_title">Your privacy</string>
+    <string name="about_privacy_link">Privacy policy</string>
+    <string name="about_privacy_url">https://fkim532-a11y.github.io/tarots-legal/lettres/privacy.html#en</string>
+    <string name="about_credits_title">Credits</string>
+    <string name="about_credits">Frank Ruhl Libre and Cormorant Garamond fonts (SIL Open Font License). Sounds from Freesound (public domain, CC0). Music: “Sacred Echoes” by JamesFrancoJr (Pixabay).</string>
+    <string name="about_font_licences">Font licenses</string>
+    <string name="about_close">Close</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="share">Share</string>
+    <string name="share_app_name">Oracle of the Hebrew Letters</string>
+    <string name="share_letter_line">%1$s · value %2$d</string>
+    <string name="share_value">value %1$d</string>
+    <string name="share_daily">My letter of the day</string>
+    <string name="share_root">The breastplate</string>
+    <string name="share_name">My first name in Hebrew letters</string>
+    <string name="share_birth">My birth letters</string>
+    <string name="share_birth_other">Birth letters</string>
+    <string name="share_birth_of">The birth letters of %1$s</string>
+    <string name="share_mine">My reading</string>
+    <string name="share_by">Reading by %1$s</string>
+
+    <!-- Réglages -->
+    <string name="settings_user_name">Your first name</string>
+    <string name="settings_user_name_hint">To sign what you share</string>
+    <string name="settings_user_name_note">It signs what you share: “Reading by %1$s”. It stays on this phone.</string>
+    <string name="settings_birth">My date of birth</string>
+    <string name="settings_birth_none">Not given yet</string>
+    <string name="settings_birth_evening">%1$s, after sunset</string>
+    <string name="settings_birth_give">Give my date</string>
+    <string name="settings_birth_edit">Edit</string>
+    <string name="settings_birth_clear">Erase my date</string>
+    <string name="settings_birth_clear_title">Erase your date of birth?</string>
+    <string name="settings_birth_clear_text">It will be removed from this phone. Portraits already kept in the journal will remain.</string>
+    <string name="settings_birth_clear_ok">Erase</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_daily_reminder">Letter of the day reminder</string>
+    <string name="settings_at">at %1$s</string>
+    <string name="settings_coherence_reminder">Heart coherence reminders</string>
+    <string name="settings_birthday_reminder">Hebrew birthday</string>
+    <string name="settings_birthday_next">On the morning of your Hebrew birthday, around 9 AM. Next: %1$s.</string>
+    <string name="settings_notifications_blocked">Notifications are blocked: allow them in Android settings.</string>
+    <string name="notif_channel">Reminders</string>
+    <string name="notif_coherence">Five minutes to breathe with your letter.</string>
+    <string name="notif_birthday">Today is your Hebrew birthday. Your birth letter, %1$s, is waiting for you.</string>
+    <string name="notif_daily">Your letter of the day is waiting for you.</string>
+    <string name="settings_startup">Startup</string>
+    <string name="settings_skip_startup">Always skip the animation</string>
+    <string name="settings_skip_startup_help">Otherwise, the Tree of Life is drawn once a day, the first time you open the app.</string>
+    <string name="settings_startup_thunder">Thunder at startup</string>
+    <string name="settings_startup_thunder_help">A distant rumble while the lightning comes down the tree. Never when the phone is on silent.</string>
+    <string name="settings_background_music">Background music</string>
+    <string name="settings_background_music_help">Soft music after the thunder, which falls silent during readings and meditation. Never when the phone is on silent.</string>
+    <string name="settings_reveal_music">Drawing music</string>
+    <string name="settings_reveal_music_help">After the chime of the letter of the day and during the breastplate, music accompanies the drawing; the speaker icon turns it off. Never when the phone is on silent.</string>
+    <string name="time_increase">Increase</string>
+    <string name="time_decrease">Decrease</string>
+    <string name="settings_meditation">Meditation</string>
+
+    <!-- Ma naissance -->
+    <string name="birth_intro">The Sefer Yetzirah entrusts a simple letter to each Hebrew month, and a double letter to each day of the week. Give your date of birth to discover yours.</string>
+    <string name="birth_picker_title">Your date of birth</string>
+    <string name="birth_choose_date">Choose my date of birth</string>
+    <string name="birth_after_sunset">I was born after sunset</string>
+    <string name="birth_sunset_help">The Hebrew day begins at sunset: an evening birth already belongs to the next day.</string>
+    <string name="birth_private">Your date stays only on this phone.</string>
+    <string name="birth_discover">Discover my letters</string>
+    <string name="birth_ok">Confirm</string>
+    <string name="birth_edit">Change my date of birth</string>
+    <string name="birth_month_title">The letter of your month</string>
+    <string name="birth_sign">Sign: %1$s</string>
+    <string name="birth_gift">Your gift: %1$s</string>
+    <string name="birth_day_title">The letter of your day</string>
+    <string name="birth_path">Your path lies between %1$s and %2$s</string>
+    <string name="birth_date_title">Your Hebrew date of birth</string>
+    <string name="birth_civil">Born on %1$s</string>
+    <string name="birth_civil_evening">Born on %1$s, after sunset</string>
+    <string name="birth_anniversary_title">Your Hebrew birthday</string>
+    <string name="birth_anniversary_next">Your next Hebrew birthday: %1$s</string>
+    <string name="birth_anniversary_today">Today is your Hebrew birthday</string>
+    <string name="birth_meditate">Meditate with my letter</string>
+    <!-- La naissance d'une autre personne (20/11) ; en anglais, « your » pour « ton » comme pour « votre » -->
+    <string name="birth_of">The letters of %1$s</string>
+    <string name="birth_intro_other">The Sefer Yetzirah entrusts a simple letter to each Hebrew month, and a double letter to each day of the week. Give someone else\'s date of birth to discover theirs.</string>
+    <string name="birth_person_hint">Their first name (optional)</string>
+    <string name="birth_choose_date_other">Choose their date of birth</string>
+    <string name="birth_picker_title_other">Their date of birth</string>
+    <string name="birth_after_sunset_other">Born after sunset</string>
+    <string name="birth_private_other">This date is not saved in your settings.</string>
+    <string name="birth_discover_other">Discover their letters</string>
+    <string name="birth_edit_other">Change the date of birth</string>
+    <string name="birth_meditate_other">Meditate with their letter</string>
+    <string name="birth_month_title_other">The letter of your month</string>
+    <string name="birth_gift_other">Your gift: %1$s</string>
+    <string name="birth_day_title_other">The letter of your day</string>
+    <string name="birth_path_other">Your path lies between %1$s and %2$s</string>
+    <string name="birth_date_title_other">Your Hebrew date of birth</string>
+    <string name="birth_anniversary_title_other">Your Hebrew birthday</string>
+    <string name="birth_anniversary_next_other">Your next Hebrew birthday: %1$s</string>
+    <string name="birth_anniversary_today_other">Today is your Hebrew birthday</string>
+    <string name="birth_person_help">The birth letters come from the date alone. The first name, if given, is written in Hebrew letters on a separate card.</string>
+    <string name="birth_name_title_other">Your first name in Hebrew letters</string>
+    <string name="birth_name_value_other">Value of your name: %1$d</string>
+    <string name="share_birth_name">The first name in Hebrew letters: %1$s (value %2$d)</string>
+    <!-- La langue (étape 11) -->
+    <string name="settings_language">Langue · Language</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="settings_language_auto">The app follows the phone\'s language: French, otherwise English.</string>
+    <string name="journal_birth_of">Birth of %1$s</string>
+    <string name="sky_birth_letter">✦ Your birth letter</string>
+    <!-- Welcome (07/12): four pages the very first time the app opens -->
+    <string name="welcome_skip">Skip</string>
+    <string name="welcome_next">Next ›</string>
+    <string name="welcome_start">Begin</string>
+    <string name="welcome_birth_button">Enter my date of birth</string>
+    <string name="welcome_later">Later</string>
+    <string name="welcome_1_title">Twenty-two letters</string>
+    <string name="welcome_1_text">According to tradition, the world was created through the twenty-two letters of the Hebrew alphabet. Each one carries an image, a number and a meaning.\n\nThis app invites you to meet them, one by one, the way one listens to a word.</string>
+    <string name="welcome_2_title">Questioning the letters</string>
+    <string name="welcome_2_text">Each day, a letter comes to you through the grid of Ahitophel. The breastplate of the high priest can also answer a question with three letters.\n\nThis is not a prediction: it is a mirror for reflection.</string>
+    <string name="welcome_2_caption">or — light</string>
+    <string name="welcome_3_title">Meditate and light up your sky</string>
+    <string name="welcome_3_text">Breathe with a letter, at the rhythm that calms you. Each meditation carried through to the end lights up its path in your Tree of Life.\n\nLittle by little, your sky lights up.</string>
+    <string name="welcome_4_title">Your birth letters</string>
+    <string name="welcome_4_text">The Sefer Yetzirah links each month and each day of the week to a letter. Enter your date of birth to discover yours; it stays on your phone only.</string>
+    <string name="welcome_4_settings">Reminders, sounds, meditation and language: everything can be adjusted in Settings.</string>
+</resources>

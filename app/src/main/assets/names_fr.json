@@ -1,0 +1,907 @@
+{
+  "note": "Les prénoms d'origine hébraïque sont donnés sous leur forme biblique. Les autres sont des transcriptions phonétiques : plusieurs écritures sont possibles. Le geresh (') après ז, ג ou צ indique un son étranger (j, dj, tch) ; il est ignoré pour la lecture des lettres.",
+  "names": [
+    {
+      "variants": [
+        "jean",
+        "yann",
+        "johan",
+        "ivan"
+      ],
+      "hebrew": "יוחנן",
+      "type": "biblical",
+      "translit": "Yohanan",
+      "meaning": "Dieu fait grâce"
+    },
+    {
+      "variants": [
+        "jeanne",
+        "johanna",
+        "joanna",
+        "jeannine"
+      ],
+      "hebrew": "יוחנה",
+      "type": "biblical",
+      "translit": "Yohana",
+      "meaning": "Dieu fait grâce"
+    },
+    {
+      "variants": [
+        "marie",
+        "myriam",
+        "miriam",
+        "maria",
+        "mariam",
+        "manon",
+        "maryse",
+        "marion"
+      ],
+      "hebrew": "מרים",
+      "type": "biblical",
+      "translit": "Miryam",
+      "meaning": "nom de la sœur de Moïse ; la tradition y lit l'amertume de la mer ou « bien-aimée »"
+    },
+    {
+      "variants": [
+        "joseph",
+        "josé",
+        "josette"
+      ],
+      "hebrew": "יוסף",
+      "type": "biblical",
+      "translit": "Yossef",
+      "meaning": "Il ajoutera"
+    },
+    {
+      "variants": [
+        "michel",
+        "michaël",
+        "mickaël",
+        "michèle",
+        "michelle",
+        "mikael"
+      ],
+      "hebrew": "מיכאל",
+      "type": "biblical",
+      "translit": "Mikhaël",
+      "meaning": "Qui est comme Dieu ?"
+    },
+    {
+      "variants": [
+        "gabriel",
+        "gabrielle"
+      ],
+      "hebrew": "גבריאל",
+      "type": "biblical",
+      "translit": "Gavriel",
+      "meaning": "Dieu est ma force"
+    },
+    {
+      "variants": [
+        "raphaël",
+        "raphaëlle",
+        "rafael"
+      ],
+      "hebrew": "רפאל",
+      "type": "biblical",
+      "translit": "Refaël",
+      "meaning": "Dieu guérit"
+    },
+    {
+      "variants": [
+        "daniel",
+        "danielle",
+        "daniela"
+      ],
+      "hebrew": "דניאל",
+      "type": "biblical",
+      "translit": "Daniel",
+      "meaning": "Dieu est mon juge"
+    },
+    {
+      "variants": [
+        "david"
+      ],
+      "hebrew": "דוד",
+      "type": "biblical",
+      "translit": "David",
+      "meaning": "Bien-aimé"
+    },
+    {
+      "variants": [
+        "élisabeth",
+        "elisabeth",
+        "élise",
+        "elise",
+        "isabelle",
+        "lisa",
+        "babeth",
+        "elsa"
+      ],
+      "hebrew": "אלישבע",
+      "type": "biblical",
+      "translit": "Elisheva",
+      "meaning": "Mon Dieu est serment"
+    },
+    {
+      "variants": [
+        "anne",
+        "anna",
+        "annie",
+        "hannah",
+        "anaïs",
+        "annette"
+      ],
+      "hebrew": "חנה",
+      "type": "biblical",
+      "translit": "Hanna",
+      "meaning": "Grâce"
+    },
+    {
+      "variants": [
+        "jacques",
+        "jacob",
+        "jacqueline",
+        "james"
+      ],
+      "hebrew": "יעקב",
+      "type": "biblical",
+      "translit": "Yaakov",
+      "meaning": "Celui qui tient le talon"
+    },
+    {
+      "variants": [
+        "samuel"
+      ],
+      "hebrew": "שמואל",
+      "type": "biblical",
+      "translit": "Shmouel",
+      "meaning": "Son nom est Dieu"
+    },
+    {
+      "variants": [
+        "benjamin"
+      ],
+      "hebrew": "בנימין",
+      "type": "biblical",
+      "translit": "Binyamin",
+      "meaning": "Fils de la droite"
+    },
+    {
+      "variants": [
+        "nathan"
+      ],
+      "hebrew": "נתן",
+      "type": "biblical",
+      "translit": "Natan",
+      "meaning": "Il a donné"
+    },
+    {
+      "variants": [
+        "matthieu",
+        "mathieu",
+        "mathias",
+        "matthias"
+      ],
+      "hebrew": "מתתיהו",
+      "type": "biblical",
+      "translit": "Mattityahou",
+      "meaning": "Don de Dieu"
+    },
+    {
+      "variants": [
+        "emmanuel",
+        "emmanuelle",
+        "manuel"
+      ],
+      "hebrew": "עמנואל",
+      "type": "biblical",
+      "translit": "Imanouel",
+      "meaning": "Dieu avec nous"
+    },
+    {
+      "variants": [
+        "élie",
+        "elie",
+        "élias",
+        "elias",
+        "eliott",
+        "elliot"
+      ],
+      "hebrew": "אליהו",
+      "type": "biblical",
+      "translit": "Eliyahou",
+      "meaning": "Mon Dieu est le Seigneur"
+    },
+    {
+      "variants": [
+        "sarah",
+        "sara",
+        "sarra"
+      ],
+      "hebrew": "שרה",
+      "type": "biblical",
+      "translit": "Sarah",
+      "meaning": "Princesse"
+    },
+    {
+      "variants": [
+        "rachel"
+      ],
+      "hebrew": "רחל",
+      "type": "biblical",
+      "translit": "Rahel",
+      "meaning": "Brebis"
+    },
+    {
+      "variants": [
+        "rébecca",
+        "rebecca"
+      ],
+      "hebrew": "רבקה",
+      "type": "biblical",
+      "translit": "Rivka",
+      "meaning": "Lien, attache"
+    },
+    {
+      "variants": [
+        "léa",
+        "lea"
+      ],
+      "hebrew": "לאה",
+      "type": "biblical",
+      "translit": "Léa",
+      "meaning": "Lasse, ou gazelle selon certains"
+    },
+    {
+      "variants": [
+        "judith"
+      ],
+      "hebrew": "יהודית",
+      "type": "biblical",
+      "translit": "Yehoudit",
+      "meaning": "Louée"
+    },
+    {
+      "variants": [
+        "suzanne",
+        "suzie",
+        "susan"
+      ],
+      "hebrew": "שושנה",
+      "type": "biblical",
+      "translit": "Shoshana",
+      "meaning": "Lys, rose"
+    },
+    {
+      "variants": [
+        "ève",
+        "eve",
+        "éva",
+        "eva"
+      ],
+      "hebrew": "חוה",
+      "type": "biblical",
+      "translit": "Hava",
+      "meaning": "Vie"
+    },
+    {
+      "variants": [
+        "adam"
+      ],
+      "hebrew": "אדם",
+      "type": "biblical",
+      "translit": "Adam",
+      "meaning": "Homme, tiré de la terre"
+    },
+    {
+      "variants": [
+        "noé"
+      ],
+      "hebrew": "נח",
+      "type": "biblical",
+      "translit": "Noah",
+      "meaning": "Repos"
+    },
+    {
+      "variants": [
+        "jonathan"
+      ],
+      "hebrew": "יהונתן",
+      "type": "biblical",
+      "translit": "Yehonatan",
+      "meaning": "Dieu a donné"
+    },
+    {
+      "variants": [
+        "noémie",
+        "naomi"
+      ],
+      "hebrew": "נעמי",
+      "type": "biblical",
+      "translit": "Naomi",
+      "meaning": "Ma douceur"
+    },
+    {
+      "variants": [
+        "simon",
+        "siméon"
+      ],
+      "hebrew": "שמעון",
+      "type": "biblical",
+      "translit": "Shimon",
+      "meaning": "Il a entendu"
+    },
+    {
+      "variants": [
+        "josué"
+      ],
+      "hebrew": "יהושע",
+      "type": "biblical",
+      "translit": "Yehoshoua",
+      "meaning": "Dieu sauve"
+    },
+    {
+      "variants": [
+        "zacharie"
+      ],
+      "hebrew": "זכריה",
+      "type": "biblical",
+      "translit": "Zekharya",
+      "meaning": "Dieu se souvient"
+    },
+    {
+      "variants": [
+        "joël",
+        "joëlle",
+        "joel"
+      ],
+      "hebrew": "יואל",
+      "type": "biblical",
+      "translit": "Yoël",
+      "meaning": "Le Seigneur est Dieu"
+    },
+    {
+      "variants": [
+        "isaac"
+      ],
+      "hebrew": "יצחק",
+      "type": "biblical",
+      "translit": "Yitshak",
+      "meaning": "Il rira"
+    },
+    {
+      "variants": [
+        "abraham"
+      ],
+      "hebrew": "אברהם",
+      "type": "biblical",
+      "translit": "Avraham",
+      "meaning": "Père d'une multitude"
+    },
+    {
+      "variants": [
+        "moïse",
+        "moise"
+      ],
+      "hebrew": "משה",
+      "type": "biblical",
+      "translit": "Moshé",
+      "meaning": "Tiré des eaux"
+    },
+    {
+      "variants": [
+        "aaron"
+      ],
+      "hebrew": "אהרן",
+      "type": "biblical",
+      "translit": "Aharon",
+      "meaning": "nom du frère de Moïse"
+    },
+    {
+      "variants": [
+        "esther"
+      ],
+      "hebrew": "אסתר",
+      "type": "biblical",
+      "translit": "Esther",
+      "meaning": "Étoile (origine perse)"
+    },
+    {
+      "variants": [
+        "ruth"
+      ],
+      "hebrew": "רות",
+      "type": "biblical",
+      "translit": "Routh",
+      "meaning": "Amie, compagne"
+    },
+    {
+      "variants": [
+        "déborah",
+        "deborah"
+      ],
+      "hebrew": "דבורה",
+      "type": "biblical",
+      "translit": "Devora",
+      "meaning": "Abeille"
+    },
+    {
+      "variants": [
+        "jonas"
+      ],
+      "hebrew": "יונה",
+      "type": "biblical",
+      "translit": "Yona",
+      "meaning": "Colombe"
+    },
+    {
+      "variants": [
+        "lazare",
+        "éléazar"
+      ],
+      "hebrew": "אלעזר",
+      "type": "biblical",
+      "translit": "Elazar",
+      "meaning": "Dieu a aidé"
+    },
+    {
+      "variants": [
+        "joachim"
+      ],
+      "hebrew": "יהויקים",
+      "type": "biblical",
+      "translit": "Yehoyakim",
+      "meaning": "Dieu élève"
+    },
+    {
+      "variants": [
+        "tobie"
+      ],
+      "hebrew": "טוביה",
+      "type": "biblical",
+      "translit": "Toviya",
+      "meaning": "Dieu est bon"
+    },
+    {
+      "variants": [
+        "jérémie",
+        "jeremy",
+        "jérémy"
+      ],
+      "hebrew": "ירמיהו",
+      "type": "biblical",
+      "translit": "Yirmeyahou",
+      "meaning": "Dieu élève"
+    },
+    {
+      "variants": [
+        "ariel",
+        "arielle"
+      ],
+      "hebrew": "אריאל",
+      "type": "biblical",
+      "translit": "Ariel",
+      "meaning": "Lion de Dieu"
+    },
+    {
+      "variants": [
+        "abel"
+      ],
+      "hebrew": "הבל",
+      "type": "biblical",
+      "translit": "Hevel",
+      "meaning": "Souffle"
+    },
+    {
+      "variants": [
+        "salomon"
+      ],
+      "hebrew": "שלמה",
+      "type": "biblical",
+      "translit": "Shlomo",
+      "meaning": "Paisible"
+    },
+    {
+      "variants": [
+        "salomé"
+      ],
+      "hebrew": "שלומית",
+      "type": "biblical",
+      "translit": "Shlomit",
+      "meaning": "Paisible"
+    },
+    {
+      "variants": [
+        "dina",
+        "dinah"
+      ],
+      "hebrew": "דינה",
+      "type": "biblical",
+      "translit": "Dina",
+      "meaning": "Jugée, justifiée"
+    },
+    {
+      "variants": [
+        "tamar"
+      ],
+      "hebrew": "תמר",
+      "type": "biblical",
+      "translit": "Tamar",
+      "meaning": "Palmier"
+    },
+    {
+      "variants": [
+        "gad"
+      ],
+      "hebrew": "גד",
+      "type": "biblical",
+      "translit": "Gad",
+      "meaning": "Bonne fortune"
+    },
+    {
+      "variants": [
+        "françois"
+      ],
+      "hebrew": "פרנסואה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "françoise"
+      ],
+      "hebrew": "פרנסואז",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "pierre"
+      ],
+      "hebrew": "פייר",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "philippe"
+      ],
+      "hebrew": "פיליפ",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "louis"
+      ],
+      "hebrew": "לואי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "nicolas"
+      ],
+      "hebrew": "ניקולא",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "christophe"
+      ],
+      "hebrew": "כריסטוף",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "bernard"
+      ],
+      "hebrew": "ברנאר",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "alain"
+      ],
+      "hebrew": "אלן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "patrick"
+      ],
+      "hebrew": "פטריק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "catherine"
+      ],
+      "hebrew": "קתרין",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "sophie"
+      ],
+      "hebrew": "סופי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "claire"
+      ],
+      "hebrew": "קלר",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "nathalie"
+      ],
+      "hebrew": "נטלי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "sylvie"
+      ],
+      "hebrew": "סילבי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "monique"
+      ],
+      "hebrew": "מוניק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "martine"
+      ],
+      "hebrew": "מרטין",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "nicole"
+      ],
+      "hebrew": "ניקול",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "christine"
+      ],
+      "hebrew": "כריסטין",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "julien"
+      ],
+      "hebrew": "ז'וליאן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "laurent"
+      ],
+      "hebrew": "לורן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "olivier"
+      ],
+      "hebrew": "אוליבייה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "paul"
+      ],
+      "hebrew": "פול",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "thomas"
+      ],
+      "hebrew": "תומא",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "antoine"
+      ],
+      "hebrew": "אנטואן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "chantal"
+      ],
+      "hebrew": "שנטל",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "brigitte"
+      ],
+      "hebrew": "בריז'יט",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "dominique"
+      ],
+      "hebrew": "דומיניק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "andré"
+      ],
+      "hebrew": "אנדרה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "rené"
+      ],
+      "hebrew": "רנה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "bruno"
+      ],
+      "hebrew": "ברונו",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "marc"
+      ],
+      "hebrew": "מרק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "luc"
+      ],
+      "hebrew": "לוק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "lucie"
+      ],
+      "hebrew": "לוסי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "julie"
+      ],
+      "hebrew": "ז'ולי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "camille"
+      ],
+      "hebrew": "קמיי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "chloé"
+      ],
+      "hebrew": "קלואה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "hugo"
+      ],
+      "hebrew": "הוגו",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "léo"
+      ],
+      "hebrew": "לאו",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "louise"
+      ],
+      "hebrew": "לואיז",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "martin"
+      ],
+      "hebrew": "מרטן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "vincent"
+      ],
+      "hebrew": "ונסן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "valérie"
+      ],
+      "hebrew": "ולרי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "véronique"
+      ],
+      "hebrew": "ורוניק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "stéphane"
+      ],
+      "hebrew": "סטפן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "frédéric"
+      ],
+      "hebrew": "פרדריק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "éric"
+      ],
+      "hebrew": "אריק",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "sébastien"
+      ],
+      "hebrew": "סבסטיאן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "guillaume"
+      ],
+      "hebrew": "גיום",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "arthur"
+      ],
+      "hebrew": "ארתור",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "jules"
+      ],
+      "hebrew": "ז'ול",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "gérard"
+      ],
+      "hebrew": "ז'ראר",
+      "type": "phonetic"
+    }
+  ]
+}

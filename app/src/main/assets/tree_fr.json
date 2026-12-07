@@ -1,0 +1,231 @@
+{
+  "source": "Arbre de Vie selon la tradition du Gaon de Vilna (Gra)",
+  "intro": "Dans la tradition de la kabbale, l'Arbre de Vie relie dix sphères, les sefirot, par vingt-deux chemins. Chaque chemin correspond à une lettre de l'alphabet hébreu : les trois lettres mères forment les chemins horizontaux, les sept lettres doubles les chemins verticaux, et les douze lettres simples les chemins en diagonale. Chaque méditation allume le chemin de sa lettre dans votre ciel.",
+  "note": "Il existe plusieurs façons de dessiner l'Arbre de Vie et d'y placer les lettres. Cette application suit la disposition attribuée au Gaon de Vilna.",
+  "sefirot": [
+    {
+      "id": 1,
+      "hebrew": "כתר",
+      "translit": "Keter",
+      "name": "La Couronne",
+      "x": 0.5,
+      "y": 0.06,
+      "text": "La plus haute des sphères, au sommet de l'arbre. Elle évoque la volonté première, la source de tout, au-delà de ce que l'on peut comprendre."
+    },
+    {
+      "id": 2,
+      "hebrew": "חכמה",
+      "translit": "Hokhmah",
+      "name": "La Sagesse",
+      "x": 0.82,
+      "y": 0.19,
+      "text": "L'éclair de l'intuition, le point de départ de toute pensée. C'est la sagesse qui jaillit avant même d'avoir des mots."
+    },
+    {
+      "id": 3,
+      "hebrew": "בינה",
+      "translit": "Binah",
+      "name": "L'Intelligence",
+      "x": 0.18,
+      "y": 0.19,
+      "text": "La compréhension qui développe et met en forme ce que la sagesse a reçu. La tradition l'appelle aussi « la Mère »."
+    },
+    {
+      "id": 4,
+      "hebrew": "חסד",
+      "translit": "Hessed",
+      "name": "La Bonté",
+      "x": 0.82,
+      "y": 0.4,
+      "text": "L'amour qui se donne sans compter, la générosité sans limite. C'est la force qui ouvre et qui accueille."
+    },
+    {
+      "id": 5,
+      "hebrew": "גבורה",
+      "translit": "Guevourah",
+      "name": "La Rigueur",
+      "x": 0.18,
+      "y": 0.4,
+      "text": "La force qui pose des limites et qui fait respecter la justice. Elle donne sa juste mesure à la bonté."
+    },
+    {
+      "id": 6,
+      "hebrew": "תפארת",
+      "translit": "Tiferet",
+      "name": "La Beauté",
+      "x": 0.5,
+      "y": 0.53,
+      "text": "Le cœur de l'arbre, l'harmonie entre la bonté et la rigueur. On l'associe à la vérité, à la compassion et à l'équilibre."
+    },
+    {
+      "id": 7,
+      "hebrew": "נצח",
+      "translit": "Netsah",
+      "name": "La Persévérance",
+      "x": 0.82,
+      "y": 0.67,
+      "text": "La force qui dure et qui avance malgré les obstacles. Son nom signifie aussi « éternité » et « victoire »."
+    },
+    {
+      "id": 8,
+      "hebrew": "הוד",
+      "translit": "Hod",
+      "name": "La Splendeur",
+      "x": 0.18,
+      "y": 0.67,
+      "text": "La gratitude, l'humilité et la reconnaissance. C'est la capacité de s'incliner et de rendre grâce."
+    },
+    {
+      "id": 9,
+      "hebrew": "יסוד",
+      "translit": "Yessod",
+      "name": "Le Fondement",
+      "x": 0.5,
+      "y": 0.8,
+      "text": "Le canal qui rassemble toutes les forces d'en haut pour les transmettre au monde. C'est la sphère du lien et de la fidélité."
+    },
+    {
+      "id": 10,
+      "hebrew": "מלכות",
+      "translit": "Malkhout",
+      "name": "Le Royaume",
+      "x": 0.5,
+      "y": 0.94,
+      "text": "La base de l'arbre, le monde concret où tout prend forme. La tradition y voit aussi la Présence divine qui habite parmi nous."
+    }
+  ],
+  "paths": [
+    {
+      "letter": 5,
+      "char": "ה",
+      "from": 1,
+      "to": 2
+    },
+    {
+      "letter": 6,
+      "char": "ו",
+      "from": 1,
+      "to": 3
+    },
+    {
+      "letter": 2,
+      "char": "ב",
+      "from": 1,
+      "to": 6
+    },
+    {
+      "letter": 21,
+      "char": "ש",
+      "from": 2,
+      "to": 3
+    },
+    {
+      "letter": 3,
+      "char": "ג",
+      "from": 2,
+      "to": 4
+    },
+    {
+      "letter": 7,
+      "char": "ז",
+      "from": 2,
+      "to": 6
+    },
+    {
+      "letter": 4,
+      "char": "ד",
+      "from": 3,
+      "to": 5
+    },
+    {
+      "letter": 8,
+      "char": "ח",
+      "from": 3,
+      "to": 6
+    },
+    {
+      "letter": 1,
+      "char": "א",
+      "from": 4,
+      "to": 5
+    },
+    {
+      "letter": 9,
+      "char": "ט",
+      "from": 4,
+      "to": 6
+    },
+    {
+      "letter": 11,
+      "char": "כ",
+      "from": 4,
+      "to": 7
+    },
+    {
+      "letter": 12,
+      "char": "ל",
+      "from": 4,
+      "to": 9
+    },
+    {
+      "letter": 10,
+      "char": "י",
+      "from": 5,
+      "to": 6
+    },
+    {
+      "letter": 17,
+      "char": "פ",
+      "from": 5,
+      "to": 8
+    },
+    {
+      "letter": 14,
+      "char": "נ",
+      "from": 5,
+      "to": 9
+    },
+    {
+      "letter": 20,
+      "char": "ר",
+      "from": 6,
+      "to": 9
+    },
+    {
+      "letter": 13,
+      "char": "מ",
+      "from": 7,
+      "to": 8
+    },
+    {
+      "letter": 15,
+      "char": "ס",
+      "from": 7,
+      "to": 9
+    },
+    {
+      "letter": 18,
+      "char": "צ",
+      "from": 7,
+      "to": 10
+    },
+    {
+      "letter": 16,
+      "char": "ע",
+      "from": 8,
+      "to": 9
+    },
+    {
+      "letter": 19,
+      "char": "ק",
+      "from": 8,
+      "to": 10
+    },
+    {
+      "letter": 22,
+      "char": "ת",
+      "from": 9,
+      "to": 10
+    }
+  ]
+}

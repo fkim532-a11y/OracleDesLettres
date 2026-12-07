@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- L'étoile du centre de la fleur, pleine et blanche (Android teinte l'icône des notifications) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12 2.5l2.3 6.9h7.2l-5.8 4.3 2.2 6.9L12 16.4l-5.9 4.2 2.2-6.9-5.8-4.3h7.2z" />
+</vector>

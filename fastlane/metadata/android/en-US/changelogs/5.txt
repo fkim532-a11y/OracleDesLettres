@@ -1,0 +1,9 @@
+What's new:
+• Welcome: four screens to discover the app
+• Each symbol comes alive as its letter is revealed
+• The breastplate: a message from the oracle for each of the 325 roots
+• Music accompanies the drawings (adjustable in Settings)
+• Meditation: the letter breathes more fully
+• Settings: simpler time picker, optional background music
+• Prayers: small corrections
+• Fixes: back arrow ← and language choice

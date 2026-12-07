@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Images de travail (originaux dans ~/Images)
+/travail_symboles/*
+!/travail_symboles/preparer_symboles.py
+__pycache__/
+
+# Clé de signature : jamais dans git
+keystore.properties
+*.jks
+*.keystore

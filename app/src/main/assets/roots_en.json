@@ -1,0 +1,4229 @@
+{
+  "roots": [
+    {
+      "root": "אהב",
+      "letters": [
+        1,
+        5,
+        2
+      ],
+      "meaning": "to love",
+      "example": "אהבה",
+      "exampleTranslit": "ahava",
+      "exampleMeaning": "love",
+      "message": "From this root comes ahava, love; some teachers hear in it hav, \"give.\" We love what we give ourselves to. To what, or to whom, are you giving today?"
+    },
+    {
+      "root": "אכל",
+      "letters": [
+        1,
+        11,
+        12
+      ],
+      "meaning": "to eat",
+      "example": "אוכל",
+      "exampleTranslit": "okhel",
+      "exampleMeaning": "food",
+      "message": "From the same root come okhel, food, and maakhal, a dish. What nourishes us becomes part of us. What is your soul feeding on right now?"
+    },
+    {
+      "root": "אמנ",
+      "letters": [
+        1,
+        13,
+        14
+      ],
+      "meaning": "to believe, to be faithful",
+      "example": "אמונה",
+      "exampleTranslit": "emuna",
+      "exampleMeaning": "faith, trust",
+      "message": "From this root come emuna, faith, and amen, \"it is sure.\" In Hebrew, to believe is first to lean on what holds firm. What can you lean on with confidence?"
+    },
+    {
+      "root": "אמר",
+      "letters": [
+        1,
+        13,
+        20
+      ],
+      "meaning": "to say",
+      "example": "מאמר",
+      "exampleTranslit": "maamar",
+      "exampleMeaning": "saying, article",
+      "message": "From this root come maamar, a saying, and imra, a chosen word. The psalm says of Creation: \"He spoke, and it was.\" What word is waiting for you to say it?"
+    },
+    {
+      "root": "אספ",
+      "letters": [
+        1,
+        15,
+        17
+      ],
+      "meaning": "to gather",
+      "example": "אסיפה",
+      "exampleTranslit": "asefa",
+      "exampleMeaning": "assembly",
+      "message": "From this root come asefa, an assembly, and osef, a collection. To gather is to give each thing its place among the others. What do you need to bring together?"
+    },
+    {
+      "root": "ארכ",
+      "letters": [
+        1,
+        20,
+        11
+      ],
+      "meaning": "to be long, to last",
+      "example": "אורך",
+      "exampleTranslit": "orekh",
+      "exampleMeaning": "length",
+      "message": "The Bible calls God erekh apayim, \"long to anger\": His patience takes time. What lasts asks for slowness. What could you let ripen without hurrying it?"
+    },
+    {
+      "root": "אור",
+      "letters": [
+        1,
+        6,
+        20
+      ],
+      "meaning": "to shine, to give light",
+      "example": "אור",
+      "exampleTranslit": "or",
+      "exampleMeaning": "light",
+      "message": "Or, light, is the first word of Creation: \"Let there be light.\" Before anything else, there had to be seeing. What in your life is asking to be brought into the light?"
+    },
+    {
+      "root": "אמצ",
+      "letters": [
+        1,
+        13,
+        18
+      ],
+      "meaning": "to be courageous",
+      "example": "אומץ",
+      "exampleTranslit": "omets",
+      "exampleMeaning": "courage",
+      "message": "From this root comes omets, courage; God tells Joshua, \"Be strong and courageous.\" In Hebrew, courage is a strength you gather within. Where do you need that breath today?"
+    },
+    {
+      "root": "אבד",
+      "letters": [
+        1,
+        2,
+        4
+      ],
+      "meaning": "to be lost",
+      "example": "אבדה",
+      "exampleTranslit": "aveda",
+      "exampleMeaning": "lost object",
+      "message": "Returning a lost object, hashavat aveda, is a commandment of the Torah. What goes astray can always find its way back. What have you lost sight of that you would like to find again?"
+    },
+    {
+      "root": "אסר",
+      "letters": [
+        1,
+        15,
+        20
+      ],
+      "meaning": "to bind, to tie",
+      "example": "אסור",
+      "exampleTranslit": "asur",
+      "exampleMeaning": "forbidden",
+      "message": "From this root come asir, a prisoner, and issur, a prohibition. A bond can hold you or shut you in, depending on whether you choose it or endure it. Which bond in you is asking to be looked at?"
+    },
+    {
+      "root": "בוא",
+      "letters": [
+        2,
+        6,
+        1
+      ],
+      "meaning": "to come, to enter",
+      "example": "מבוא",
+      "exampleTranslit": "mavo",
+      "exampleMeaning": "entrance, introduction",
+      "message": "From this root comes mavo, an entrance; bo means \"come.\" Every arrival begins at a threshold you dare to cross. Which door is inviting you in?"
+    },
+    {
+      "root": "בחר",
+      "letters": [
+        2,
+        8,
+        20
+      ],
+      "meaning": "to choose",
+      "example": "בחירה",
+      "exampleTranslit": "behira",
+      "exampleMeaning": "choice",
+      "message": "From this root comes behira, choice; behira hofshit is free will. The tradition teaches that every person is free to choose their path. Which choice is waiting for your decision?"
+    },
+    {
+      "root": "בטח",
+      "letters": [
+        2,
+        9,
+        8
+      ],
+      "meaning": "to trust",
+      "example": "ביטחון",
+      "exampleTranslit": "bitahon",
+      "exampleMeaning": "trust, security",
+      "message": "From this root come bitahon, trust, and lavetah, \"in safety.\" In Hebrew, to trust is to be able to rest. Where could you lay down your worry?"
+    },
+    {
+      "root": "בינ",
+      "letters": [
+        2,
+        10,
+        14
+      ],
+      "meaning": "to understand, to discern",
+      "example": "בינה",
+      "exampleTranslit": "bina",
+      "exampleMeaning": "understanding",
+      "message": "From this root come bina, understanding, and bein, \"between.\" To understand is to know how to tell one thing from another. Between what and what must you discern today?"
+    },
+    {
+      "root": "בכה",
+      "letters": [
+        2,
+        11,
+        5
+      ],
+      "meaning": "to weep",
+      "example": "בכי",
+      "exampleTranslit": "bekhi",
+      "exampleMeaning": "weeping",
+      "message": "From this root comes bekhi, weeping. The tradition says that the gates of tears are never closed. Which tears are asking to be welcomed rather than held back?"
+    },
+    {
+      "root": "בנה",
+      "letters": [
+        2,
+        14,
+        5
+      ],
+      "meaning": "to build",
+      "example": "בניין",
+      "exampleTranslit": "binyan",
+      "exampleMeaning": "building",
+      "message": "From this root comes binyan, a building; the Sages link banim, children, with bonim, builders. What we raise up raises us in turn. What are you building, stone by stone?"
+    },
+    {
+      "root": "בקש",
+      "letters": [
+        2,
+        19,
+        21
+      ],
+      "meaning": "to seek, to ask",
+      "example": "בקשה",
+      "exampleTranslit": "bakasha",
+      "exampleMeaning": "request, plea",
+      "message": "From this root comes bakasha, a request, which is also a prayer. To seek is already to turn toward something. What are you truly seeking, beneath your question?"
+    },
+    {
+      "root": "ברא",
+      "letters": [
+        2,
+        20,
+        1
+      ],
+      "meaning": "to create",
+      "example": "בריאה",
+      "exampleTranslit": "beria",
+      "exampleMeaning": "creation",
+      "message": "In the Bible, bara, \"to create,\" is said of God alone: \"In the beginning, God created.\" It means bringing to birth what did not exist. What in you is asking to be born?"
+    },
+    {
+      "root": "ברכ",
+      "letters": [
+        2,
+        20,
+        11
+      ],
+      "meaning": "to bless",
+      "example": "ברכה",
+      "exampleTranslit": "berakha",
+      "exampleMeaning": "blessing",
+      "message": "From this root come berakha, blessing, and berekh, the knee. To bless is perhaps to bow before what we are given. Which blessing could you recognize today?"
+    },
+    {
+      "root": "בדל",
+      "letters": [
+        2,
+        4,
+        12
+      ],
+      "meaning": "to separate, to distinguish",
+      "example": "הבדלה",
+      "exampleTranslit": "havdala",
+      "exampleMeaning": "separation",
+      "message": "Havdala marks the end of Shabbat: it separates holy time from ordinary time. To distinguish is to give each thing its rightful place. What do you need to separate in order to see clearly?"
+    },
+    {
+      "root": "בטל",
+      "letters": [
+        2,
+        9,
+        12
+      ],
+      "meaning": "to cease, to cancel",
+      "example": "ביטול",
+      "exampleTranslit": "bitul",
+      "exampleMeaning": "cancellation",
+      "message": "From this root comes bitul, cancellation; the Hasidic masters speak of bitul, the letting go of self before something greater. Letting go can set you free. What could you lay down?"
+    },
+    {
+      "root": "ברח",
+      "letters": [
+        2,
+        20,
+        8
+      ],
+      "meaning": "to flee",
+      "example": "בריחה",
+      "exampleTranslit": "brikha",
+      "exampleMeaning": "flight",
+      "message": "\"Jonah rose to flee\": yet his flight brought him back to what he had to accomplish. What we flee often waits for us further on. What are you turning away from right now?"
+    },
+    {
+      "root": "בשר",
+      "letters": [
+        2,
+        21,
+        20
+      ],
+      "meaning": "to announce",
+      "example": "בשורה",
+      "exampleTranslit": "besora",
+      "exampleMeaning": "announcement, news",
+      "message": "From this root comes besora, news; its letters are also those of basar, flesh. Good news is lived in the body as much as in the mind. What news are you waiting for, or carrying?"
+    },
+    {
+      "root": "גדל",
+      "letters": [
+        3,
+        4,
+        12
+      ],
+      "meaning": "to grow",
+      "example": "גדול",
+      "exampleTranslit": "gadol",
+      "exampleMeaning": "great",
+      "message": "From this root come gadol, great, and migdal, a tower. To grow is to rise without losing your roots. In what part of your life do you feel yourself growing?"
+    },
+    {
+      "root": "גור",
+      "letters": [
+        3,
+        6,
+        20
+      ],
+      "meaning": "to sojourn, to dwell",
+      "example": "מגורים",
+      "exampleTranslit": "megurim",
+      "exampleMeaning": "dwelling",
+      "message": "From this root come megurim, a dwelling, and ger, the stranger who resides among you. The Torah reminds us: \"You were strangers in Egypt.\" Where do you feel you are passing through, and where at home?"
+    },
+    {
+      "root": "גלה",
+      "letters": [
+        3,
+        12,
+        5
+      ],
+      "meaning": "to reveal, to uncover",
+      "example": "גילוי",
+      "exampleTranslit": "gilui",
+      "exampleMeaning": "revelation",
+      "message": "From this root come gilui, revelation, and galut, exile. Going far away sometimes uncovers what was hidden. What is seeking to reveal itself to you?"
+    },
+    {
+      "root": "גמל",
+      "letters": [
+        3,
+        13,
+        12
+      ],
+      "meaning": "to do good, to reward",
+      "example": "גמול",
+      "exampleTranslit": "gmul",
+      "exampleMeaning": "reward",
+      "message": "From this root comes gemilut hasadim, acts of kindness, which the Sages count among the pillars of the world. Doing good means giving without counting. Which act of kindness is being offered to you today?"
+    },
+    {
+      "root": "גבר",
+      "letters": [
+        3,
+        2,
+        20
+      ],
+      "meaning": "to be strong, to prevail",
+      "example": "גבורה",
+      "exampleTranslit": "gevura",
+      "exampleMeaning": "strength, valor",
+      "message": "From this root comes gevura, strength. The Ethics of the Fathers asks: \"Who is strong? One who masters their own impulse.\" On what is your strength called to work?"
+    },
+    {
+      "root": "גאל",
+      "letters": [
+        3,
+        1,
+        12
+      ],
+      "meaning": "to redeem, to deliver",
+      "example": "גאולה",
+      "exampleTranslit": "geula",
+      "exampleMeaning": "deliverance, redemption",
+      "message": "From this root come geula, redemption, and goel, the kinsman who redeems, as Boaz did for Ruth. Deliverance often comes through a bond. Who could help you, or whom could you help?"
+    },
+    {
+      "root": "גשמ",
+      "letters": [
+        3,
+        21,
+        13
+      ],
+      "meaning": "to rain",
+      "example": "גשם",
+      "exampleTranslit": "geshem",
+      "exampleMeaning": "rain",
+      "message": "From this root come geshem, rain, and gashmiut, materiality. Rain comes down from the sky to make the earth sprout. What in your life is waiting to be watered?"
+    },
+    {
+      "root": "גלל",
+      "letters": [
+        3,
+        12,
+        12
+      ],
+      "meaning": "to roll",
+      "example": "גלגל",
+      "exampleTranslit": "galgal",
+      "exampleMeaning": "wheel",
+      "message": "From this root come galgal, a wheel, and megila, a scroll that is unrolled. What rolls comes back, but never quite to the same place. Which cycle of your life is beginning again now?"
+    },
+    {
+      "root": "דבר",
+      "letters": [
+        4,
+        2,
+        20
+      ],
+      "meaning": "to speak",
+      "example": "דבר",
+      "exampleTranslit": "davar",
+      "exampleMeaning": "word, thing",
+      "message": "Davar means both \"word\" and \"thing\": in Hebrew, what is spoken takes on substance. Its letters are also those of midbar, the desert, where the Torah was given. Which word do you want to see become real?"
+    },
+    {
+      "root": "דרש",
+      "letters": [
+        4,
+        20,
+        21
+      ],
+      "meaning": "to seek, to interpret",
+      "example": "מדרש",
+      "exampleTranslit": "midrash",
+      "exampleMeaning": "interpretation, teaching",
+      "message": "From this root comes midrash, the interpretation that searches beneath the words. Isaiah says: \"Seek the Eternal One while He may be found.\" Which question deserves that you dig deeper?"
+    },
+    {
+      "root": "דרכ",
+      "letters": [
+        4,
+        20,
+        11
+      ],
+      "meaning": "to walk, to tread",
+      "example": "דרך",
+      "exampleTranslit": "derekh",
+      "exampleMeaning": "way, path",
+      "message": "From this root comes derekh, the way; derekh eretz, \"the way of the land,\" means everyday decency. A path is made by walking. Which road are your steps taking you along?"
+    },
+    {
+      "root": "דמה",
+      "letters": [
+        4,
+        13,
+        5
+      ],
+      "meaning": "to resemble",
+      "example": "דמיון",
+      "exampleTranslit": "dimyon",
+      "exampleMeaning": "imagination",
+      "message": "Humankind was created \"in our image, after our likeness\": kidmutenu comes from this root, as does dimyon, imagination. To imagine is to see what could be. Which image of yourself do you want to help grow?"
+    },
+    {
+      "root": "דינ",
+      "letters": [
+        4,
+        10,
+        14
+      ],
+      "meaning": "to judge",
+      "example": "דין",
+      "exampleTranslit": "din",
+      "exampleMeaning": "judgment",
+      "message": "From this root come din, judgment, and beit din, a court; in the Tree of Life, Din is the rigor that sets limits. Justice begins with a fair look. On what must you pass a clear judgment?"
+    },
+    {
+      "root": "דלק",
+      "letters": [
+        4,
+        12,
+        19
+      ],
+      "meaning": "to kindle, to burn",
+      "example": "הדלקה",
+      "exampleTranslit": "hadlaka",
+      "exampleMeaning": "kindling",
+      "message": "From this root comes hadlaka, kindling, like the lighting of the Shabbat candles. One flame lights another and loses nothing. What light could you pass on?"
+    },
+    {
+      "root": "דשא",
+      "letters": [
+        4,
+        21,
+        1
+      ],
+      "meaning": "to grow green",
+      "example": "דשא",
+      "exampleTranslit": "deshe",
+      "exampleMeaning": "green grass",
+      "message": "On the third day, God said: \"Let the earth bring forth grass,\" deshe. The psalm says: \"He makes me lie down in green pastures.\" Where do you find your place of rest and renewal?"
+    },
+    {
+      "root": "הלכ",
+      "letters": [
+        5,
+        12,
+        11
+      ],
+      "meaning": "to go, to walk",
+      "example": "הליכה",
+      "exampleTranslit": "halikha",
+      "exampleMeaning": "walking",
+      "message": "From this root comes halikha, walking, and also halakha, the law: in Hebrew, a rule is a way of walking. Moving forward step by step is enough. What is your next step?"
+    },
+    {
+      "root": "הלל",
+      "letters": [
+        5,
+        12,
+        12
+      ],
+      "meaning": "to praise, to celebrate",
+      "example": "הלל",
+      "exampleTranslit": "hallel",
+      "exampleMeaning": "praise",
+      "message": "From this root comes hallel, praise, as in halleluya, \"praise Yah.\" To praise is to see what is good and say it. What could you celebrate today?"
+    },
+    {
+      "root": "הפכ",
+      "letters": [
+        5,
+        17,
+        11
+      ],
+      "meaning": "to turn, to change",
+      "example": "הפך",
+      "exampleTranslit": "hefekh",
+      "exampleMeaning": "opposite",
+      "message": "The Book of Esther says: \"And it was turned around\": the announced misfortune became deliverance. The Sages say of the Torah: \"Turn it and turn it again, for everything is in it.\" What would change its meaning if seen another way?"
+    },
+    {
+      "root": "הגה",
+      "letters": [
+        5,
+        3,
+        5
+      ],
+      "meaning": "to meditate, to murmur",
+      "example": "הגות",
+      "exampleTranslit": "hagut",
+      "exampleMeaning": "reflection, meditation",
+      "message": "The first psalm says of the righteous: \"He meditates on His law day and night,\" yehge, murmurs. In Hebrew, to meditate is to let a word resound within you. Which word do you want to murmur today?"
+    },
+    {
+      "root": "זכר",
+      "letters": [
+        7,
+        11,
+        20
+      ],
+      "meaning": "to remember",
+      "example": "זיכרון",
+      "exampleTranslit": "zikaron",
+      "exampleMeaning": "memory, remembrance",
+      "message": "From this root come zikaron, memory, and zakhor, \"remember,\" the commandment of Shabbat. Remembering keeps alive what matters. Which memory is lighting your way right now?"
+    },
+    {
+      "root": "זרע",
+      "letters": [
+        7,
+        20,
+        16
+      ],
+      "meaning": "to sow",
+      "example": "זרע",
+      "exampleTranslit": "zera",
+      "exampleMeaning": "seed",
+      "message": "From this root comes zera, seed. The psalm says: \"Those who sow in tears will reap in joy.\" What are you sowing today for tomorrow?"
+    },
+    {
+      "root": "זהר",
+      "letters": [
+        7,
+        5,
+        20
+      ],
+      "meaning": "to shine, to warn",
+      "example": "זוהר",
+      "exampleTranslit": "zohar",
+      "exampleMeaning": "radiance, splendor",
+      "message": "From this root comes zohar, radiance, which gave its name to the great book of Kabbalah. Daniel says: \"The wise will shine like the radiance of the sky.\" What light is seeking to shine through you?"
+    },
+    {
+      "root": "חבר",
+      "letters": [
+        8,
+        2,
+        20
+      ],
+      "meaning": "to unite, to join",
+      "example": "חבר",
+      "exampleTranslit": "haver",
+      "exampleMeaning": "friend, companion",
+      "message": "From this root come haver, a friend, and hevra, society. The Ethics of the Fathers advises: \"Make yourself a teacher, and acquire a friend.\" With whom are you called to join?"
+    },
+    {
+      "root": "חדש",
+      "letters": [
+        8,
+        4,
+        21
+      ],
+      "meaning": "to be new",
+      "example": "חודש",
+      "exampleTranslit": "hodesh",
+      "exampleMeaning": "month (new moon)",
+      "message": "From this root come hadash, new, and hodesh, the month that begins with the new moon. The moon is renewed again and again, and yet it is the same. What in you is asking to be renewed?"
+    },
+    {
+      "root": "חזק",
+      "letters": [
+        8,
+        7,
+        19
+      ],
+      "meaning": "to be strong",
+      "example": "חזק",
+      "exampleTranslit": "hazak",
+      "exampleMeaning": "strong",
+      "message": "\"Hazak, hazak, venit'hazek!\": \"Be strong, be strong, and let us be strengthened,\" is said at the end of each book of the Torah. Strength is also received from others. Who could strengthen you, or whom could you strengthen?"
+    },
+    {
+      "root": "חיה",
+      "letters": [
+        8,
+        10,
+        5
+      ],
+      "meaning": "to live",
+      "example": "חיים",
+      "exampleTranslit": "hayim",
+      "exampleMeaning": "life",
+      "message": "From this root comes hayim, life, always plural in Hebrew; people toast with \"L'haim!\", to life. The Torah says: \"Choose life.\" What makes you feel alive?"
+    },
+    {
+      "root": "חכמ",
+      "letters": [
+        8,
+        11,
+        13
+      ],
+      "meaning": "to be wise",
+      "example": "חכמה",
+      "exampleTranslit": "hokhma",
+      "exampleMeaning": "wisdom",
+      "message": "From this root comes hokhma, wisdom, the second sphere of the Tree of Life. The Ethics of the Fathers asks: \"Who is wise? One who learns from every person.\" From whom could you learn today?"
+    },
+    {
+      "root": "חלמ",
+      "letters": [
+        8,
+        12,
+        13
+      ],
+      "meaning": "to dream",
+      "example": "חלום",
+      "exampleTranslit": "halom",
+      "exampleMeaning": "dream",
+      "message": "From this root comes halom, the dream, Joseph's and Jacob's. The Talmud says: \"A dream that is not interpreted is like a letter that is not read.\" Which dream is waiting for you to listen to it?"
+    },
+    {
+      "root": "חננ",
+      "letters": [
+        8,
+        14,
+        14
+      ],
+      "meaning": "to show grace",
+      "example": "חן",
+      "exampleTranslit": "hen",
+      "exampleMeaning": "grace",
+      "message": "From this root come hen, grace, and the names Hannah and Yohanan. The priestly blessing says: \"May the Eternal One make His face shine upon you and be gracious to you.\" What grace have you received without asking for it?"
+    },
+    {
+      "root": "חסד",
+      "letters": [
+        8,
+        15,
+        4
+      ],
+      "meaning": "to be kind",
+      "example": "חסד",
+      "exampleTranslit": "hesed",
+      "exampleMeaning": "kindness, loving-kindness",
+      "message": "From this root comes hesed, loving-kindness, the sphere of Abraham in the Tree of Life. The psalm says: \"The world is built by kindness.\" Which act of kindness could build your day?"
+    },
+    {
+      "root": "חשב",
+      "letters": [
+        8,
+        21,
+        2
+      ],
+      "meaning": "to think",
+      "example": "מחשבה",
+      "exampleTranslit": "mahshava",
+      "exampleMeaning": "thought",
+      "message": "From this root come mahshava, thought, and heshbon hanefesh, the accounting of the soul. To think is also to settle accounts with oneself. What does your inner reckoning tell you?"
+    },
+    {
+      "root": "חטא",
+      "letters": [
+        8,
+        9,
+        1
+      ],
+      "meaning": "to miss the mark",
+      "example": "חטא",
+      "exampleTranslit": "het",
+      "exampleMeaning": "sin, fault",
+      "message": "Het, sin, first means \"to miss the mark,\" like an archer. One can always aim again. Toward what do you want to readjust your aim?"
+    },
+    {
+      "root": "חלק",
+      "letters": [
+        8,
+        12,
+        19
+      ],
+      "meaning": "to share",
+      "example": "חלק",
+      "exampleTranslit": "helek",
+      "exampleMeaning": "portion",
+      "message": "From this root comes helek, a portion. The Ethics of the Fathers asks: \"Who is rich? One who rejoices in their portion.\" Which part of your life could you rejoice in?"
+    },
+    {
+      "root": "חפש",
+      "letters": [
+        8,
+        17,
+        21
+      ],
+      "meaning": "to seek, to set free",
+      "example": "חופש",
+      "exampleTranslit": "hofesh",
+      "exampleMeaning": "freedom",
+      "message": "Two words share these letters: hipus, searching, and hofesh, freedom. Searching sets us free, and freedom opens the search. What are you looking for in order to be freer?"
+    },
+    {
+      "root": "חנכ",
+      "letters": [
+        8,
+        14,
+        11
+      ],
+      "meaning": "to dedicate, to educate",
+      "example": "חינוך",
+      "exampleTranslit": "hinukh",
+      "exampleMeaning": "education",
+      "message": "From this root come hinukh, education, and Hanukkah, the dedication of the Temple. Proverbs says: \"Educate a child according to their way.\" What in you is asking to be dedicated anew?"
+    },
+    {
+      "root": "חשכ",
+      "letters": [
+        8,
+        21,
+        11
+      ],
+      "meaning": "to grow dark",
+      "example": "חושך",
+      "exampleTranslit": "hoshekh",
+      "exampleMeaning": "darkness",
+      "message": "In the beginning, \"darkness was upon the face of the deep,\" hoshekh, before light was spoken. A Hasidic saying holds that a little light dispels much darkness. What small light could you kindle?"
+    },
+    {
+      "root": "טהר",
+      "letters": [
+        9,
+        5,
+        20
+      ],
+      "meaning": "to be pure",
+      "example": "טהרה",
+      "exampleTranslit": "tahara",
+      "exampleMeaning": "purity",
+      "message": "From this root comes tahara, purity. The psalm prays: \"Create in me a pure heart, O God.\" What in you longs to be washed and renewed?"
+    },
+    {
+      "root": "טעמ",
+      "letters": [
+        9,
+        16,
+        13
+      ],
+      "meaning": "to taste",
+      "example": "טעם",
+      "exampleTranslit": "taam",
+      "exampleMeaning": "taste, sense",
+      "message": "Taam means both taste and meaning: what has flavor has sense. The psalm says: \"Taste and see that the Eternal One is good.\" What gives flavor to your life?"
+    },
+    {
+      "root": "טוב",
+      "letters": [
+        9,
+        6,
+        2
+      ],
+      "meaning": "to be good",
+      "example": "טוב",
+      "exampleTranslit": "tov",
+      "exampleMeaning": "good",
+      "message": "On each day of Creation, \"God saw that it was good,\" ki tov. Seeing the good is the first look upon the world. What good can you see today?"
+    },
+    {
+      "root": "ידע",
+      "letters": [
+        10,
+        4,
+        16
+      ],
+      "meaning": "to know",
+      "example": "דעת",
+      "exampleTranslit": "daat",
+      "exampleMeaning": "knowledge",
+      "message": "From this root comes daat, knowledge; \"Adam knew Eve\": in Hebrew, to know is to unite. True knowledge comes through encounter. What do you need to know from the inside?"
+    },
+    {
+      "root": "ילד",
+      "letters": [
+        10,
+        12,
+        4
+      ],
+      "meaning": "to give birth",
+      "example": "ילד",
+      "exampleTranslit": "yeled",
+      "exampleMeaning": "child",
+      "message": "From this root come yeled, a child, and toledot, generations, which are also stories. Every birth opens a story. Which part of you is being born?"
+    },
+    {
+      "root": "יצא",
+      "letters": [
+        10,
+        18,
+        1
+      ],
+      "meaning": "to go out",
+      "example": "יציאה",
+      "exampleTranslit": "yetsia",
+      "exampleMeaning": "going out, exodus",
+      "message": "From this root comes yetsia, going out, as in the Exodus from Egypt. The Hasidic masters read Mitzrayim, Egypt, as metsarim, narrow places. From which narrowness are you called to go out?"
+    },
+    {
+      "root": "ירא",
+      "letters": [
+        10,
+        20,
+        1
+      ],
+      "meaning": "to fear, to revere",
+      "example": "יראה",
+      "exampleTranslit": "yira",
+      "exampleMeaning": "awe, reverence",
+      "message": "From this root comes yira, awe and reverence. Proverbs says: \"The beginning of wisdom is the awe of the Eternal One.\" Before what do you feel a respect that makes you grow?"
+    },
+    {
+      "root": "ירד",
+      "letters": [
+        10,
+        20,
+        4
+      ],
+      "meaning": "to go down",
+      "example": "ירידה",
+      "exampleTranslit": "yerida",
+      "exampleMeaning": "descent",
+      "message": "From this root come yerida, descent, and Yarden, the Jordan, \"the one that descends.\" The Hasidic masters teach that every descent prepares an ascent. Which descent might announce your rising?"
+    },
+    {
+      "root": "ישב",
+      "letters": [
+        10,
+        21,
+        2
+      ],
+      "meaning": "to sit, to dwell",
+      "example": "ישיבה",
+      "exampleTranslit": "yeshiva",
+      "exampleMeaning": "place of study, sitting",
+      "message": "From this root come yeshiva, a house of study, and shevet, sitting. The psalm sings: \"How good and how pleasant it is for brothers to sit together!\" Where, and with whom, could you settle?"
+    },
+    {
+      "root": "ישע",
+      "letters": [
+        10,
+        21,
+        16
+      ],
+      "meaning": "to save",
+      "example": "ישועה",
+      "exampleTranslit": "yeshua",
+      "exampleMeaning": "salvation, deliverance",
+      "message": "From this root come yeshua, salvation, and the names of Joshua, Yehoshua, and Isaiah, Yeshayahu. Salvation opens space where we were suffocating. Where do you need air and deliverance?"
+    },
+    {
+      "root": "יכל",
+      "letters": [
+        10,
+        11,
+        12
+      ],
+      "meaning": "to be able",
+      "example": "יכולת",
+      "exampleTranslit": "yekholet",
+      "exampleMeaning": "ability",
+      "message": "From this root comes yekholet, ability. After wrestling with the angel, Jacob hears: \"You have striven with God and with men, and you have prevailed.\" What are you able to do beyond what you believe?"
+    },
+    {
+      "root": "יסד",
+      "letters": [
+        10,
+        15,
+        4
+      ],
+      "meaning": "to found",
+      "example": "יסוד",
+      "exampleTranslit": "yesod",
+      "exampleMeaning": "foundation",
+      "message": "From this root comes yesod, foundation, the sphere that carries the whole Tree of Life. Proverbs says: \"The righteous one is the foundation of the world.\" On what foundation do you want to build?"
+    },
+    {
+      "root": "יעצ",
+      "letters": [
+        10,
+        16,
+        18
+      ],
+      "meaning": "to advise",
+      "example": "עצה",
+      "exampleTranslit": "etsa",
+      "exampleMeaning": "advice",
+      "message": "From this root comes etsa, counsel. Proverbs says: \"In a multitude of counselors there is safety.\" Whom could you ask for advice?"
+    },
+    {
+      "root": "כבד",
+      "letters": [
+        11,
+        2,
+        4
+      ],
+      "meaning": "to be heavy, to honor",
+      "example": "כבוד",
+      "exampleTranslit": "kavod",
+      "exampleMeaning": "honor, glory",
+      "message": "Kaved means \"heavy,\" and kavod, honor: to honor is to give weight. \"Honor your father and your mother,\" says the Torah. To whom, or to what, do you want to give its rightful weight?"
+    },
+    {
+      "root": "כתב",
+      "letters": [
+        11,
+        22,
+        2
+      ],
+      "meaning": "to write",
+      "example": "מכתב",
+      "exampleTranslit": "mikhtav",
+      "exampleMeaning": "letter (mail)",
+      "message": "From this root come mikhtav, a letter, and Ketuvim, the Writings of the Bible. The Torah says: \"You shall write them on the doorposts of your house.\" What would you like to write down so as not to forget it?"
+    },
+    {
+      "root": "כונ",
+      "letters": [
+        11,
+        6,
+        14
+      ],
+      "meaning": "to establish, to direct",
+      "example": "כוונה",
+      "exampleTranslit": "kavana",
+      "exampleMeaning": "intention",
+      "message": "From this root come kavana, intention, and nakhon, right. The Talmud says: \"The Holy One, blessed be He, desires the heart.\" With what intention do you want to live this day?"
+    },
+    {
+      "root": "כפר",
+      "letters": [
+        11,
+        17,
+        20
+      ],
+      "meaning": "to cover, to atone",
+      "example": "כיפור",
+      "exampleTranslit": "kipur",
+      "exampleMeaning": "atonement",
+      "message": "From this root come Kippur, atonement, and kaporet, the cover of the ark. To atone is to cover over so that a new start becomes possible. What is waiting to be forgiven, to you or by you?"
+    },
+    {
+      "root": "כתר",
+      "letters": [
+        11,
+        22,
+        20
+      ],
+      "meaning": "to crown",
+      "example": "כתר",
+      "exampleTranslit": "keter",
+      "exampleMeaning": "crown",
+      "message": "From this root comes keter, the crown, the highest sphere of the Tree of Life. The Ethics of the Fathers says: \"There are three crowns, but the crown of a good name surpasses them all.\" What name do you want to leave behind?"
+    },
+    {
+      "root": "כלל",
+      "letters": [
+        11,
+        12,
+        12
+      ],
+      "meaning": "to include",
+      "example": "כלל",
+      "exampleTranslit": "klal",
+      "exampleMeaning": "general rule",
+      "message": "From this root comes klal, the general rule. Rabbi Akiva said of \"Love your neighbor as yourself\": \"This is a great principle of the Torah.\" Which principle holds your whole life together?"
+    },
+    {
+      "root": "כסה",
+      "letters": [
+        11,
+        15,
+        5
+      ],
+      "meaning": "to cover",
+      "example": "כיסוי",
+      "exampleTranslit": "kisuy",
+      "exampleMeaning": "covering",
+      "message": "From this root comes kisuy, a covering. Proverbs says: \"Love covers all offenses.\" What could you cover with kindness rather than expose?"
+    },
+    {
+      "root": "לבש",
+      "letters": [
+        12,
+        2,
+        21
+      ],
+      "meaning": "to put on clothing",
+      "example": "לבוש",
+      "exampleTranslit": "levush",
+      "exampleMeaning": "garment",
+      "message": "From this root comes levush, clothing: in the Garden of Eden, God Himself clothed Adam and Eve. The psalm says that the Eternal One \"is robed in majesty.\" Which quality do you want to clothe yourself in today?"
+    },
+    {
+      "root": "למד",
+      "letters": [
+        12,
+        13,
+        4
+      ],
+      "meaning": "to learn",
+      "example": "תלמיד",
+      "exampleTranslit": "talmid",
+      "exampleMeaning": "student",
+      "message": "From this root come talmid, a student, and Talmud, study; the letter Lamed itself takes its name from it. Learning makes both the learner and the teacher grow. What do you feel like learning?"
+    },
+    {
+      "root": "לקח",
+      "letters": [
+        12,
+        19,
+        8
+      ],
+      "meaning": "to take",
+      "example": "לקח",
+      "exampleTranslit": "lekah",
+      "exampleMeaning": "lesson",
+      "message": "From this root comes lekah, a lesson: what you take with you. Proverbs says: \"I give you good instruction.\" What lesson can you take from what you are living through?"
+    },
+    {
+      "root": "לחמ",
+      "letters": [
+        12,
+        8,
+        13
+      ],
+      "meaning": "to fight, to feed",
+      "example": "לחם",
+      "exampleTranslit": "lehem",
+      "exampleMeaning": "bread",
+      "message": "These letters give lehem, bread, and milhama, war; Bethlehem is \"the house of bread.\" We often fight over what nourishes us. Which battle truly deserves your energy?"
+    },
+    {
+      "root": "מלא",
+      "letters": [
+        13,
+        12,
+        1
+      ],
+      "meaning": "to be full",
+      "example": "מלא",
+      "exampleTranslit": "malei",
+      "exampleMeaning": "full",
+      "message": "From this root comes male, full. Isaiah hears the angels sing: \"The whole earth is full of His glory.\" What is filling your life right now?"
+    },
+    {
+      "root": "מלכ",
+      "letters": [
+        13,
+        12,
+        11
+      ],
+      "meaning": "to reign",
+      "example": "מלך",
+      "exampleTranslit": "melekh",
+      "exampleMeaning": "king",
+      "message": "From this root come melekh, king, and Malkhut, kingship, the sphere of the Tree of Life that touches the earth. To reign is first to govern oneself. Over what are you called to reign?"
+    },
+    {
+      "root": "מצא",
+      "letters": [
+        13,
+        18,
+        1
+      ],
+      "meaning": "to find",
+      "example": "מציאה",
+      "exampleTranslit": "metsia",
+      "exampleMeaning": "find, bargain",
+      "message": "From this root comes metsia, a find. Proverbs says: \"Happy is the one who has found wisdom.\" What have you found recently without looking for it?"
+    },
+    {
+      "root": "משל",
+      "letters": [
+        13,
+        21,
+        12
+      ],
+      "meaning": "to rule, to compare",
+      "example": "משל",
+      "exampleTranslit": "mashal",
+      "exampleMeaning": "parable",
+      "message": "From this root come mashal, a parable, and Mishlei, the Book of Proverbs; the same verb means \"to govern.\" A fitting image guides better than an order. Which image could shed light on your situation?"
+    },
+    {
+      "root": "מדד",
+      "letters": [
+        13,
+        4,
+        4
+      ],
+      "meaning": "to measure",
+      "example": "מידה",
+      "exampleTranslit": "mida",
+      "exampleMeaning": "measure, quality",
+      "message": "From this root comes mida, measure, which also means a quality of character. The Sages speak of \"measure for measure.\" Which quality do you want to cultivate, in due measure?"
+    },
+    {
+      "root": "מחל",
+      "letters": [
+        13,
+        8,
+        12
+      ],
+      "meaning": "to forgive",
+      "example": "מחילה",
+      "exampleTranslit": "mehila",
+      "exampleMeaning": "forgiveness",
+      "message": "From this root comes mehila, forgiveness. The Talmud teaches that Yom Kippur does not erase wrongs done to others until they have been made right. Whom could you ask for forgiveness, or forgive?"
+    },
+    {
+      "root": "מטר",
+      "letters": [
+        13,
+        9,
+        20
+      ],
+      "meaning": "to rain",
+      "example": "מטר",
+      "exampleTranslit": "matar",
+      "exampleMeaning": "rain",
+      "message": "From this root comes matar, rain. Moses sings: \"May my teaching drop like the rain.\" What could quench what is thirsty in you?"
+    },
+    {
+      "root": "נבא",
+      "letters": [
+        14,
+        2,
+        1
+      ],
+      "meaning": "to prophesy",
+      "example": "נביא",
+      "exampleTranslit": "navi",
+      "exampleMeaning": "prophet",
+      "message": "From this root comes navi, a prophet. Moses exclaims: \"Would that all the Eternal One's people were prophets!\" Which intuition speaks within you and asks to be heard?"
+    },
+    {
+      "root": "נגנ",
+      "letters": [
+        14,
+        3,
+        14
+      ],
+      "meaning": "to play music",
+      "example": "מנגינה",
+      "exampleTranslit": "mangina",
+      "exampleMeaning": "melody",
+      "message": "From this root come mangina, melody, and nigun, the wordless song of the Hasidim. For Elisha, \"when the musician played, the hand of the Eternal One came upon him.\" Which music soothes or awakens your soul?"
+    },
+    {
+      "root": "נתנ",
+      "letters": [
+        14,
+        22,
+        14
+      ],
+      "meaning": "to give",
+      "example": "מתנה",
+      "exampleTranslit": "matana",
+      "exampleMeaning": "gift",
+      "message": "From this root come matana, a gift, and matan Torah, the giving of the Torah; נתן reads the same in both directions. Giving comes back to the giver. What could you offer today?"
+    },
+    {
+      "root": "נשא",
+      "letters": [
+        14,
+        21,
+        1
+      ],
+      "meaning": "to carry, to lift up",
+      "example": "נשיא",
+      "exampleTranslit": "nasi",
+      "exampleMeaning": "prince, leader",
+      "message": "From this root come nasi, a prince, and the act of carrying, of lifting up. The blessing says: \"May the Eternal One lift up His face toward you and give you peace.\" What are you carrying, and what lifts you up?"
+    },
+    {
+      "root": "נצל",
+      "letters": [
+        14,
+        18,
+        12
+      ],
+      "meaning": "to rescue",
+      "example": "הצלה",
+      "exampleTranslit": "hatsala",
+      "exampleMeaning": "rescue",
+      "message": "From this root comes hatsala, rescue. God says to Moses: \"I have come down to deliver them.\" What do you need to be delivered from, or whom could you deliver?"
+    },
+    {
+      "root": "נוח",
+      "letters": [
+        14,
+        6,
+        8
+      ],
+      "meaning": "to rest",
+      "example": "מנוחה",
+      "exampleTranslit": "menuha",
+      "exampleMeaning": "rest",
+      "message": "From this root come menuha, the rest of Shabbat, and the name of Noah. The psalm says: \"He leads me beside still waters.\" Where could you find rest?"
+    },
+    {
+      "root": "נטע",
+      "letters": [
+        14,
+        9,
+        16
+      ],
+      "meaning": "to plant",
+      "example": "נטיעה",
+      "exampleTranslit": "netia",
+      "exampleMeaning": "planting",
+      "message": "From this root comes netia, planting. Honi saw an old man planting a carob tree: \"My ancestors planted for me, and I plant for my children.\" What are you planting for those who will come?"
+    },
+    {
+      "root": "נסע",
+      "letters": [
+        14,
+        15,
+        16
+      ],
+      "meaning": "to travel",
+      "example": "נסיעה",
+      "exampleTranslit": "nesia",
+      "exampleMeaning": "journey",
+      "message": "From this root comes nesia, a journey. \"And Abram journeyed on, going ever onward,\" says Genesis after the call \"Go forth.\" Where would your heart like to set out for?"
+    },
+    {
+      "root": "נפל",
+      "letters": [
+        14,
+        17,
+        12
+      ],
+      "meaning": "to fall",
+      "example": "נפילה",
+      "exampleTranslit": "nefila",
+      "exampleMeaning": "fall",
+      "message": "From this root comes nefila, a fall. Proverbs says: \"The righteous one falls seven times and rises again.\" From which fall can you rise?"
+    },
+    {
+      "root": "נהר",
+      "letters": [
+        14,
+        5,
+        20
+      ],
+      "meaning": "to flow, to shine",
+      "example": "נהר",
+      "exampleTranslit": "nahar",
+      "exampleMeaning": "river",
+      "message": "From this root comes nahar, a river: \"A river went out of Eden to water the garden.\" In Aramaic, nehora means light. What flows and shines through you?"
+    },
+    {
+      "root": "סגר",
+      "letters": [
+        15,
+        3,
+        20
+      ],
+      "meaning": "to close",
+      "example": "מסגרת",
+      "exampleTranslit": "misgeret",
+      "exampleMeaning": "frame",
+      "message": "From this root comes misgeret, a frame. When the Flood came, \"the Eternal One shut the door behind Noah\" to protect him. Which door would you do well to close in order to be safe?"
+    },
+    {
+      "root": "ספר",
+      "letters": [
+        15,
+        17,
+        20
+      ],
+      "meaning": "to count, to tell",
+      "example": "ספר",
+      "exampleTranslit": "sefer",
+      "exampleMeaning": "book",
+      "message": "From this root come sefer, a book, sipur, a story, and mispar, a number. The Sefer Yetzirah says the world was created through book, number and story. What story do you tell about your life?"
+    },
+    {
+      "root": "סלח",
+      "letters": [
+        15,
+        12,
+        8
+      ],
+      "meaning": "to forgive",
+      "example": "סליחה",
+      "exampleTranslit": "sli'ha",
+      "exampleMeaning": "forgiveness",
+      "message": "From this root come slicha, forgiveness, and the selichot, the prayers for forgiveness. God answers Moses: \"I have forgiven, as you asked.\" Which forgiveness could lighten your heart?"
+    },
+    {
+      "root": "סבב",
+      "letters": [
+        15,
+        2,
+        2
+      ],
+      "meaning": "to turn, to surround",
+      "example": "סביבה",
+      "exampleTranslit": "sviva",
+      "exampleMeaning": "surroundings, environment",
+      "message": "From this root comes sviva, what surrounds us. Ecclesiastes says: \"The wind goes round and round, and returns on its circuits.\" What is circling around you right now?"
+    },
+    {
+      "root": "סתר",
+      "letters": [
+        15,
+        22,
+        20
+      ],
+      "meaning": "to hide",
+      "example": "סתר",
+      "exampleTranslit": "seter",
+      "exampleMeaning": "secret shelter",
+      "message": "From this root comes seter, a secret shelter. The psalm says: \"Whoever dwells in the shelter of the Most High abides in the shadow of the Almighty.\" Where is your inner refuge?"
+    },
+    {
+      "root": "סמכ",
+      "letters": [
+        15,
+        13,
+        11
+      ],
+      "meaning": "to support, to lean on",
+      "example": "סמיכה",
+      "exampleTranslit": "smikha",
+      "exampleMeaning": "support, ordination",
+      "message": "From this root come smikha, support, and the name of the letter Samekh. Moses laid his hands on Joshua to pass on his charge. On whom can you lean, and who leans on you?"
+    },
+    {
+      "root": "עבד",
+      "letters": [
+        16,
+        2,
+        4
+      ],
+      "meaning": "to work, to serve",
+      "example": "עבודה",
+      "exampleTranslit": "avoda",
+      "exampleMeaning": "work, service",
+      "message": "From this root comes avoda, which means both work and the service of God. Adam was placed in the garden \"to till it and to keep it.\" What are you serving through your work?"
+    },
+    {
+      "root": "עבר",
+      "letters": [
+        16,
+        2,
+        20
+      ],
+      "meaning": "to pass, to cross",
+      "example": "עבר",
+      "exampleTranslit": "avar",
+      "exampleMeaning": "past",
+      "message": "From this root come avar, the past, and ivri, Hebrew, \"one who has crossed to the other side,\" like Abraham. To pass over is to dare to cross. Which shore awaits you on the other side?"
+    },
+    {
+      "root": "עזר",
+      "letters": [
+        16,
+        7,
+        20
+      ],
+      "meaning": "to help",
+      "example": "עזרה",
+      "exampleTranslit": "ezra",
+      "exampleMeaning": "help",
+      "message": "From this root comes ezra, help. The psalm says: \"My help comes from the Eternal One, maker of heaven and earth.\" Where does your help come from, and to whom can you bring some?"
+    },
+    {
+      "root": "עלה",
+      "letters": [
+        16,
+        12,
+        5
+      ],
+      "meaning": "to go up",
+      "example": "עלייה",
+      "exampleTranslit": "aliya",
+      "exampleMeaning": "ascent",
+      "message": "From this root comes aliya, ascent. In Jacob's dream, the angels \"were going up and down\" the ladder. Toward what does your soul want to rise?"
+    },
+    {
+      "root": "עמד",
+      "letters": [
+        16,
+        13,
+        4
+      ],
+      "meaning": "to stand",
+      "example": "עמוד",
+      "exampleTranslit": "amud",
+      "exampleMeaning": "pillar",
+      "message": "From this root come amud, a pillar, and the Amida, the prayer said standing. The Ethics of the Fathers says: \"The world stands on three things: study, service and kindness.\" What do you stand on?"
+    },
+    {
+      "root": "ענה",
+      "letters": [
+        16,
+        14,
+        5
+      ],
+      "meaning": "to answer",
+      "example": "מענה",
+      "exampleTranslit": "maane",
+      "exampleMeaning": "answer",
+      "message": "From this root comes maane, an answer. Proverbs says: \"A gentle answer turns away wrath.\" What answer could you give with gentleness?"
+    },
+    {
+      "root": "עשה",
+      "letters": [
+        16,
+        21,
+        5
+      ],
+      "meaning": "to do",
+      "example": "מעשה",
+      "exampleTranslit": "maase",
+      "exampleMeaning": "deed, act",
+      "message": "From this root comes maase, a deed. At Sinai, the people said: \"We will do, and we will understand.\" What step could you take even before understanding everything?"
+    },
+    {
+      "root": "עופ",
+      "letters": [
+        16,
+        6,
+        17
+      ],
+      "meaning": "to fly",
+      "example": "עוף",
+      "exampleTranslit": "of",
+      "exampleMeaning": "bird",
+      "message": "From this root comes of, a bird. The psalm sighs: \"If I had wings like a dove, I would fly away and be at rest.\" Toward what would your soul like to fly?"
+    },
+    {
+      "root": "עור",
+      "letters": [
+        16,
+        6,
+        20
+      ],
+      "meaning": "to awaken",
+      "example": "התעוררות",
+      "exampleTranslit": "hitorerut",
+      "exampleMeaning": "awakening",
+      "message": "From this root comes hitorerut, awakening. David sings: \"Awake, my soul! I will awaken the dawn.\" What in you is asking to wake up?"
+    },
+    {
+      "root": "עינ",
+      "letters": [
+        16,
+        10,
+        14
+      ],
+      "meaning": "to observe, to examine",
+      "example": "עיון",
+      "exampleTranslit": "iyun",
+      "exampleMeaning": "close study",
+      "message": "From this root come iyun, careful study, and ayin, the eye and the spring, the name of the letter Ayin. To observe is to let what you see flow into you. What do you see when you look more closely?"
+    },
+    {
+      "root": "ערב",
+      "letters": [
+        16,
+        20,
+        2
+      ],
+      "meaning": "to mix, to be sweet",
+      "example": "ערב",
+      "exampleTranslit": "erev",
+      "exampleMeaning": "evening",
+      "message": "From this root comes erev, evening: \"There was evening, and there was morning.\" The Talmud also says: \"All are guarantors (arevim) for one another.\" For whom do you stand surety, and who stands surety for you?"
+    },
+    {
+      "root": "עלמ",
+      "letters": [
+        16,
+        12,
+        13
+      ],
+      "meaning": "to be hidden",
+      "example": "עולם",
+      "exampleTranslit": "olam",
+      "exampleMeaning": "world, eternity",
+      "message": "From this root comes olam, the world and eternity; the Hasidic masters read in it heelem, concealment: the world hides as much as it reveals. What is hidden behind what you are living?"
+    },
+    {
+      "root": "עמל",
+      "letters": [
+        16,
+        13,
+        12
+      ],
+      "meaning": "to toil",
+      "example": "עמל",
+      "exampleTranslit": "amal",
+      "exampleMeaning": "toil",
+      "message": "From this root comes amal, toil. Ecclesiastes asks: \"What profit has a person from all their toil under the sun?\" What is worth the effort for you?"
+    },
+    {
+      "root": "עצמ",
+      "letters": [
+        16,
+        18,
+        13
+      ],
+      "meaning": "to be mighty",
+      "example": "עוצמה",
+      "exampleTranslit": "otsma",
+      "exampleMeaning": "might",
+      "message": "From this root come otsma, power, and etsem, bone, essence, and atsmi, \"myself.\" Strength comes from what lies deepest within. What is your essential strength?"
+    },
+    {
+      "root": "פתח",
+      "letters": [
+        17,
+        22,
+        8
+      ],
+      "meaning": "to open",
+      "example": "פתח",
+      "exampleTranslit": "petah",
+      "exampleMeaning": "opening",
+      "message": "From this root comes petah, an opening. The Midrash has God say: \"Open for Me a door the size of the eye of a needle, and I will open for you a door like a palace gate.\" What small opening could you make?"
+    },
+    {
+      "root": "פגש",
+      "letters": [
+        17,
+        3,
+        21
+      ],
+      "meaning": "to meet",
+      "example": "פגישה",
+      "exampleTranslit": "pgisha",
+      "exampleMeaning": "meeting",
+      "message": "From this root comes pgisha, a meeting. The psalm says: \"Kindness and truth have met.\" Which meeting is waiting to happen in your life?"
+    },
+    {
+      "root": "פדה",
+      "letters": [
+        17,
+        4,
+        5
+      ],
+      "meaning": "to redeem",
+      "example": "פדיון",
+      "exampleTranslit": "pidyon",
+      "exampleMeaning": "redemption",
+      "message": "From this root comes pidyon, redemption. The psalm says: \"Into Your hands I commit my spirit; You have redeemed me.\" What is asking to be set free, at the cost of an effort?"
+    },
+    {
+      "root": "פלא",
+      "letters": [
+        17,
+        12,
+        1
+      ],
+      "meaning": "to be wonderful",
+      "example": "פלא",
+      "exampleTranslit": "pele",
+      "exampleMeaning": "wonder",
+      "message": "From this root comes pele, a wonder. The psalm says: \"I praise You, for I am wonderfully made.\" Which wonder have you stopped seeing?"
+    },
+    {
+      "root": "פנה",
+      "letters": [
+        17,
+        14,
+        5
+      ],
+      "meaning": "to turn toward",
+      "example": "פנים",
+      "exampleTranslit": "panim",
+      "exampleMeaning": "face",
+      "message": "From this root come panim, the face, and pnim, the inside: the face shows what is within. To turn toward someone is to offer them your face. Toward whom do you want to turn?"
+    },
+    {
+      "root": "פרח",
+      "letters": [
+        17,
+        20,
+        8
+      ],
+      "meaning": "to blossom",
+      "example": "פרח",
+      "exampleTranslit": "perah",
+      "exampleMeaning": "flower",
+      "message": "From this root comes perah, a flower; Aaron's staff blossomed in a single night. The psalm says: \"The righteous one will flourish like the palm tree.\" What in you is ready to blossom?"
+    },
+    {
+      "root": "פרה",
+      "letters": [
+        17,
+        20,
+        5
+      ],
+      "meaning": "to bear fruit",
+      "example": "פרי",
+      "exampleTranslit": "pri",
+      "exampleMeaning": "fruit",
+      "message": "From this root comes pri, fruit; the first blessing of the Bible is: \"Be fruitful and multiply.\" All life is made to bear fruit. What fruit is your life bearing?"
+    },
+    {
+      "root": "פלל",
+      "letters": [
+        17,
+        12,
+        12
+      ],
+      "meaning": "to pray, to intercede",
+      "example": "תפילה",
+      "exampleTranslit": "tefila",
+      "exampleMeaning": "prayer",
+      "message": "From this root comes tefila, prayer; lehitpalel, \"to pray,\" has a reflexive form that can be read as \"to judge oneself.\" To pray is also to look at oneself in truth. What do you see when you turn inward?"
+    },
+    {
+      "root": "פשט",
+      "letters": [
+        17,
+        21,
+        9
+      ],
+      "meaning": "to spread out, to simplify",
+      "example": "פשט",
+      "exampleTranslit": "pshat",
+      "exampleMeaning": "plain meaning",
+      "message": "From this root comes pshat, the plain meaning of a text. The Talmud says: \"A verse never leaves its plain meaning.\" What if the answer to your question were simple?"
+    },
+    {
+      "root": "פקד",
+      "letters": [
+        17,
+        19,
+        4
+      ],
+      "meaning": "to visit, to entrust",
+      "example": "תפקיד",
+      "exampleTranslit": "tafkid",
+      "exampleMeaning": "role, mission",
+      "message": "From this root comes tafkid, a mission. \"And the Eternal One remembered Sarah,\" says Genesis, to give her a son. What mission is entrusted to you right now?"
+    },
+    {
+      "root": "צדק",
+      "letters": [
+        18,
+        4,
+        19
+      ],
+      "meaning": "to be righteous",
+      "example": "צדקה",
+      "exampleTranslit": "tsedaka",
+      "exampleMeaning": "justice, charity",
+      "message": "From this root come tsedaka, justice that is also charity, and tsadik, the righteous one. The Torah says: \"Justice, justice shall you pursue.\" Which justice is asking for your attention?"
+    },
+    {
+      "root": "צחק",
+      "letters": [
+        18,
+        8,
+        19
+      ],
+      "meaning": "to laugh",
+      "example": "צחוק",
+      "exampleTranslit": "tsehok",
+      "exampleMeaning": "laughter",
+      "message": "From this root comes tsehok, laughter, and the name of Isaac, Yitshak, \"he will laugh,\" for Sarah laughed on hearing of his birth. Laughter can welcome the impossible. What could make you laugh with joy?"
+    },
+    {
+      "root": "צמח",
+      "letters": [
+        18,
+        13,
+        8
+      ],
+      "meaning": "to sprout",
+      "example": "צמח",
+      "exampleTranslit": "tsemah",
+      "exampleMeaning": "plant",
+      "message": "From this root comes tsemah, a plant. Rashi teaches that no grass had sprouted until Adam prayed for rain. What is waiting for your prayer in order to sprout?"
+    },
+    {
+      "root": "צוה",
+      "letters": [
+        18,
+        6,
+        5
+      ],
+      "meaning": "to command",
+      "example": "מצווה",
+      "exampleTranslit": "mitsva",
+      "exampleMeaning": "commandment",
+      "message": "From this root comes mitzva, a commandment; the Hasidic masters link it to tsavta, \"togetherness.\" To obey is also to bind oneself. To what do you feel called to connect?"
+    },
+    {
+      "root": "צלמ",
+      "letters": [
+        18,
+        12,
+        13
+      ],
+      "meaning": "to represent",
+      "example": "צלם",
+      "exampleTranslit": "tselem",
+      "exampleMeaning": "image",
+      "message": "From this root comes tselem, image: \"God created humankind in His image.\" Every face bears a reflection of the infinite. Which image of yourself do you want to honor?"
+    },
+    {
+      "root": "צפה",
+      "letters": [
+        18,
+        17,
+        5
+      ],
+      "meaning": "to watch, to hope",
+      "example": "ציפייה",
+      "exampleTranslit": "tsipiya",
+      "exampleMeaning": "expectation",
+      "message": "From this root come tsipiya, expectation, and tsofe, the watchman. The Talmud says each of us will be asked: \"Did you hope for redemption?\" What are you waiting for with hope?"
+    },
+    {
+      "root": "קדש",
+      "letters": [
+        19,
+        4,
+        21
+      ],
+      "meaning": "to be holy",
+      "example": "קדושה",
+      "exampleTranslit": "kedusha",
+      "exampleMeaning": "holiness",
+      "message": "From this root come kedusha, holiness, and kiddush, the blessing over wine. The Torah says: \"Be holy, for I am holy.\" To be holy is to be set apart. Which moment of your day could you set apart?"
+    },
+    {
+      "root": "קומ",
+      "letters": [
+        19,
+        6,
+        13
+      ],
+      "meaning": "to rise",
+      "example": "תקומה",
+      "exampleTranslit": "tkuma",
+      "exampleMeaning": "revival",
+      "message": "From this root comes tkuma, rising again. Isaiah says: \"Arise, shine, for your light has come!\" What is inviting you to rise?"
+    },
+    {
+      "root": "קרא",
+      "letters": [
+        19,
+        20,
+        1
+      ],
+      "meaning": "to call, to read",
+      "example": "מקרא",
+      "exampleTranslit": "mikra",
+      "exampleMeaning": "reading, Scripture",
+      "message": "The same verb means \"to call\" and \"to read\": reading is answering a call. The Book of Leviticus begins: \"He called to Moses.\" Which call do you hear?"
+    },
+    {
+      "root": "קרב",
+      "letters": [
+        19,
+        20,
+        2
+      ],
+      "meaning": "to draw near",
+      "example": "קרוב",
+      "exampleTranslit": "karov",
+      "exampleMeaning": "near",
+      "message": "From this root come karov, near, and korban, an offering, that which draws near. The psalm says: \"The Eternal One is near to all who call upon Him.\" To whom, or to what, do you want to draw near?"
+    },
+    {
+      "root": "קבל",
+      "letters": [
+        19,
+        2,
+        12
+      ],
+      "meaning": "to receive",
+      "example": "קבלה",
+      "exampleTranslit": "kabbala",
+      "exampleMeaning": "received tradition",
+      "message": "From this root comes kabbala, received tradition: \"Moses received the Torah at Sinai.\" Shammai taught: \"Receive every person with a pleasant face.\" What are you ready to receive?"
+    },
+    {
+      "root": "קוה",
+      "letters": [
+        19,
+        6,
+        5
+      ],
+      "meaning": "to hope",
+      "example": "תקווה",
+      "exampleTranslit": "tikva",
+      "exampleMeaning": "hope",
+      "message": "From this root come tikva, hope, and kav, a cord: hope is a thread stretched toward tomorrow. The psalm says: \"Hope in the Eternal One; be strong.\" To which thread of hope are you holding?"
+    },
+    {
+      "root": "קנה",
+      "letters": [
+        19,
+        14,
+        5
+      ],
+      "meaning": "to acquire",
+      "example": "קנייה",
+      "exampleTranslit": "kniya",
+      "exampleMeaning": "purchase",
+      "message": "From this root comes kniya, acquisition. Proverbs says: \"Acquire wisdom; with all you have, acquire understanding.\" Which inner wealth do you want to acquire?"
+    },
+    {
+      "root": "קשר",
+      "letters": [
+        19,
+        21,
+        20
+      ],
+      "meaning": "to tie, to connect",
+      "example": "קשר",
+      "exampleTranslit": "kesher",
+      "exampleMeaning": "bond",
+      "message": "From this root comes kesher, a bond. Of Jacob and Benjamin, Genesis says: \"His soul is bound up with his soul.\" Which bond matters most to you right now?"
+    },
+    {
+      "root": "ראה",
+      "letters": [
+        20,
+        1,
+        5
+      ],
+      "meaning": "to see",
+      "example": "מראה",
+      "exampleTranslit": "mar'e",
+      "exampleMeaning": "sight, appearance",
+      "message": "From this root comes mare, a vision. On Mount Moriah, Abraham named the place \"The Eternal One will see,\" for there he found what was needed. What would you see if you looked with trust?"
+    },
+    {
+      "root": "רפא",
+      "letters": [
+        20,
+        17,
+        1
+      ],
+      "meaning": "to heal",
+      "example": "רפואה",
+      "exampleTranslit": "refua",
+      "exampleMeaning": "healing",
+      "message": "From this root come refua, healing, and the name of the angel Raphael. The Torah says: \"I am the Eternal One who heals you.\" What in you is asking for gentleness in order to heal?"
+    },
+    {
+      "root": "רחמ",
+      "letters": [
+        20,
+        8,
+        13
+      ],
+      "meaning": "to have compassion",
+      "example": "רחמים",
+      "exampleTranslit": "rahamim",
+      "exampleMeaning": "mercy",
+      "message": "From this root come rahamim, compassion, and rehem, the womb. Compassion is a love that carries, like a mother. Toward whom, or toward yourself, could you show more gentleness?"
+    },
+    {
+      "root": "רוח",
+      "letters": [
+        20,
+        6,
+        8
+      ],
+      "meaning": "to blow, to breathe",
+      "example": "רוח",
+      "exampleTranslit": "ruah",
+      "exampleMeaning": "breath, spirit",
+      "message": "Ruah means wind, breath and spirit. \"The spirit of God hovered over the waters\" before anything was created. What does your breath tell you when you listen to it?"
+    },
+    {
+      "root": "רצה",
+      "letters": [
+        20,
+        18,
+        5
+      ],
+      "meaning": "to want, to accept",
+      "example": "רצון",
+      "exampleTranslit": "ratson",
+      "exampleMeaning": "will",
+      "message": "From this root comes ratson, will. The Ethics of the Fathers says: \"Make His will your will.\" What do you truly want, deep down?"
+    },
+    {
+      "root": "רעה",
+      "letters": [
+        20,
+        16,
+        5
+      ],
+      "meaning": "to shepherd",
+      "example": "רועה",
+      "exampleTranslit": "ro'e",
+      "exampleMeaning": "shepherd",
+      "message": "From this root comes roe, the shepherd: Moses and David kept flocks. The psalm says: \"The Eternal One is my shepherd.\" Who guides your steps, and whom do you take care of?"
+    },
+    {
+      "root": "רקד",
+      "letters": [
+        20,
+        19,
+        4
+      ],
+      "meaning": "to dance",
+      "example": "ריקוד",
+      "exampleTranslit": "rikud",
+      "exampleMeaning": "dance",
+      "message": "From this root comes rikud, dance; David danced for joy before the ark. Ecclesiastes says: \"There is a time to weep and a time to dance.\" What could put the dance back in your step?"
+    },
+    {
+      "root": "רגע",
+      "letters": [
+        20,
+        3,
+        16
+      ],
+      "meaning": "to calm down",
+      "example": "רוגע",
+      "exampleTranslit": "roga",
+      "exampleMeaning": "calm",
+      "message": "The same letters give roga, calm, and rega, a moment. Calm is found one moment after another. Which moment of calm could you give yourself now?"
+    },
+    {
+      "root": "רומ",
+      "letters": [
+        20,
+        6,
+        13
+      ],
+      "meaning": "to rise up",
+      "example": "מרום",
+      "exampleTranslit": "marom",
+      "exampleMeaning": "height",
+      "message": "From this root come marom, the heights, and teruma, the offering that is lifted up. To rise is also to lift up what you give. What lifts you up?"
+    },
+    {
+      "root": "שאל",
+      "letters": [
+        21,
+        1,
+        12
+      ],
+      "meaning": "to ask",
+      "example": "שאלה",
+      "exampleTranslit": "sheela",
+      "exampleMeaning": "question",
+      "message": "From this root comes sheela, a question; the name of Saul, Shaul, means \"asked for.\" The night of Passover begins with questions. Which question deserves to be asked aloud?"
+    },
+    {
+      "root": "שבת",
+      "letters": [
+        21,
+        2,
+        22
+      ],
+      "meaning": "to cease, to rest",
+      "example": "שבת",
+      "exampleTranslit": "shabbat",
+      "exampleMeaning": "Shabbat, rest",
+      "message": "On the seventh day, God \"ceased from all His work\": vayishbot, from which Shabbat comes. It is said that more than Israel has kept Shabbat, Shabbat has kept Israel. What do you need to stop and rest from?"
+    },
+    {
+      "root": "שוב",
+      "letters": [
+        21,
+        6,
+        2
+      ],
+      "meaning": "to return",
+      "example": "תשובה",
+      "exampleTranslit": "teshuva",
+      "exampleMeaning": "return, repentance",
+      "message": "From this root comes teshuva, return: to repent is to come back. The Talmud says teshuva was created before the world. To what do you want to return?"
+    },
+    {
+      "root": "שיר",
+      "letters": [
+        21,
+        10,
+        20
+      ],
+      "meaning": "to sing",
+      "example": "שיר",
+      "exampleTranslit": "shir",
+      "exampleMeaning": "song",
+      "message": "From this root comes shir, song, the song of the Song of Songs. After the Red Sea, \"Moses sang this song.\" What song is rising in you?"
+    },
+    {
+      "root": "שכב",
+      "letters": [
+        21,
+        11,
+        2
+      ],
+      "meaning": "to lie down",
+      "example": "משכב",
+      "exampleTranslit": "mishkav",
+      "exampleMeaning": "bed",
+      "message": "The Shema says of these words: \"You shall speak of them when you lie down and when you rise up.\" Jacob lay down on a stone and saw the ladder in a dream. Which thought do you want to take into your sleep?"
+    },
+    {
+      "root": "שכנ",
+      "letters": [
+        21,
+        11,
+        14
+      ],
+      "meaning": "to dwell",
+      "example": "שכינה",
+      "exampleTranslit": "shekhina",
+      "exampleMeaning": "divine presence",
+      "message": "From this root come Shekhina, the divine Presence, mishkan, the sanctuary, and shakhen, the neighbor. \"Let them make Me a sanctuary, that I may dwell among them.\" Where do you sense a presence near you?"
+    },
+    {
+      "root": "שלמ",
+      "letters": [
+        21,
+        12,
+        13
+      ],
+      "meaning": "to be whole",
+      "example": "שלום",
+      "exampleTranslit": "shalom",
+      "exampleMeaning": "peace",
+      "message": "The breastplate answers you with the root of peace: from שלם come shalom, peace, and shalem, whole. In Hebrew, peace is not only the absence of conflict: it is the state of what is whole, where nothing is missing. What in you is waiting to be gathered together?"
+    },
+    {
+      "root": "שמע",
+      "letters": [
+        21,
+        13,
+        16
+      ],
+      "meaning": "to hear, to listen",
+      "example": "שמועה",
+      "exampleTranslit": "shmua",
+      "exampleMeaning": "news",
+      "message": "From this root comes Shema, \"Hear, O Israel.\" Solomon asked God for \"a listening heart.\" What would you hear if you truly listened?"
+    },
+    {
+      "root": "שמר",
+      "letters": [
+        21,
+        13,
+        20
+      ],
+      "meaning": "to keep",
+      "example": "שומר",
+      "exampleTranslit": "shomer",
+      "exampleMeaning": "guardian",
+      "message": "From this root comes shomer, the guardian. The psalm says: \"The guardian of Israel neither slumbers nor sleeps.\" What do you want to keep safe?"
+    },
+    {
+      "root": "שמח",
+      "letters": [
+        21,
+        13,
+        8
+      ],
+      "meaning": "to rejoice",
+      "example": "שמחה",
+      "exampleTranslit": "simha",
+      "exampleMeaning": "joy",
+      "message": "From this root comes simha, joy. The psalm says: \"Serve the Eternal One with joy,\" and Rabbi Nachman: \"It is a great mitzva to be joyful always.\" Where is your joy today?"
+    },
+    {
+      "root": "שפט",
+      "letters": [
+        21,
+        17,
+        9
+      ],
+      "meaning": "to judge",
+      "example": "משפט",
+      "exampleTranslit": "mishpat",
+      "exampleMeaning": "justice, judgment",
+      "message": "From this root come mishpat, justice, and shoftim, judges. Micah says: \"Do justice, love kindness, and walk humbly with your God.\" Which fair judgment must you make?"
+    },
+    {
+      "root": "שבע",
+      "letters": [
+        21,
+        2,
+        16
+      ],
+      "meaning": "to be satisfied",
+      "example": "שובע",
+      "exampleTranslit": "sova",
+      "exampleMeaning": "fullness",
+      "message": "From this root comes sova, being satisfied; its letters are also those of sheva, seven. The Torah says: \"You shall eat, be satisfied, and bless.\" What truly fulfills you?"
+    },
+    {
+      "root": "שבר",
+      "letters": [
+        21,
+        2,
+        20
+      ],
+      "meaning": "to break",
+      "example": "שבר",
+      "exampleTranslit": "shever",
+      "exampleMeaning": "breaking",
+      "message": "From this root comes shever, a break. The psalm says: \"The Eternal One is near to the brokenhearted,\" and a Hasidic master: \"Nothing is more whole than a broken heart.\" What can be born from what has broken in you?"
+    },
+    {
+      "root": "שלח",
+      "letters": [
+        21,
+        12,
+        8
+      ],
+      "meaning": "to send",
+      "example": "שליח",
+      "exampleTranslit": "shaliah",
+      "exampleMeaning": "envoy, messenger",
+      "message": "From this root comes shaliah, an envoy. Isaiah heard: \"Whom shall I send?\" and answered: \"Here I am, send me.\" Toward what do you feel sent?"
+    },
+    {
+      "root": "שכח",
+      "letters": [
+        21,
+        11,
+        8
+      ],
+      "meaning": "to forget",
+      "example": "שכחה",
+      "exampleTranslit": "shikha",
+      "exampleMeaning": "forgetting",
+      "message": "From this root comes shikha, forgetting; the Torah commands that the forgotten sheaf be left for the poor. Even forgetting can become a gift. What do you need to forget, or not to forget?"
+    },
+    {
+      "root": "שפע",
+      "letters": [
+        21,
+        17,
+        16
+      ],
+      "meaning": "to abound",
+      "example": "שפע",
+      "exampleTranslit": "shefa",
+      "exampleMeaning": "abundance",
+      "message": "From this root comes shefa, abundance; in Kabbalah, shefa is the flow of blessing that descends through the Tree of Life. Abundance flows toward whoever lets it pass. Where could you let abundance flow?"
+    },
+    {
+      "root": "שרש",
+      "letters": [
+        21,
+        20,
+        21
+      ],
+      "meaning": "to take root",
+      "example": "שורש",
+      "exampleTranslit": "shoresh",
+      "exampleMeaning": "root",
+      "message": "From this root comes shoresh, a root, which is what your three letters form. Jeremiah speaks of the trusting person \"like a tree planted by the waters, that sends out its roots by the stream.\" Where do your roots reach down?"
+    },
+    {
+      "root": "שאר",
+      "letters": [
+        21,
+        1,
+        20
+      ],
+      "meaning": "to remain",
+      "example": "שארית",
+      "exampleTranslit": "sheerit",
+      "exampleMeaning": "remnant",
+      "message": "From this root comes sheerit, a remnant. Isaiah named his son Shear-Yashuv, \"a remnant shall return.\" What remains after a trial is precious. What do you still have, and what holds you?"
+    },
+    {
+      "root": "שקט",
+      "letters": [
+        21,
+        19,
+        9
+      ],
+      "meaning": "to be quiet",
+      "example": "שקט",
+      "exampleTranslit": "sheket",
+      "exampleMeaning": "calm, silence",
+      "message": "From this root comes sheket, calm. Isaiah says: \"In quietness and trust shall be your strength.\" Where could you find silence today?"
+    },
+    {
+      "root": "שמש",
+      "letters": [
+        21,
+        13,
+        21
+      ],
+      "meaning": "to serve",
+      "example": "שמש",
+      "exampleTranslit": "shemesh",
+      "exampleMeaning": "sun",
+      "message": "From this root come shemesh, the sun, and shamash, the candle used to light the others on Hanukkah. To serve is to give light without putting oneself at the center. Whom could you light up?"
+    },
+    {
+      "root": "תקנ",
+      "letters": [
+        22,
+        19,
+        14
+      ],
+      "meaning": "to repair",
+      "example": "תיקון",
+      "exampleTranslit": "tikun",
+      "exampleMeaning": "repair",
+      "message": "From this root comes tikkun, repair; tikkun olam, \"repairing the world,\" is everyone's mission. Every right action repairs a little. What could you repair today?"
+    },
+    {
+      "root": "תממ",
+      "letters": [
+        22,
+        13,
+        13
+      ],
+      "meaning": "to be whole, to complete",
+      "example": "תמים",
+      "exampleTranslit": "tamim",
+      "exampleMeaning": "upright, whole",
+      "message": "From this root comes tamim, whole and blameless. God says to Abraham: \"Walk before Me and be whole.\" Where could you live more wholeheartedly?"
+    },
+    {
+      "root": "אבל",
+      "letters": [
+        1,
+        2,
+        12
+      ],
+      "meaning": "to mourn",
+      "example": "אבל",
+      "exampleTranslit": "evel",
+      "exampleMeaning": "mourning",
+      "message": "From this root comes evel, mourning. Ecclesiastes says: \"It is better to go to a house of mourning than to a house of feasting.\" Mourning makes us measure what matters. What does what you have lost teach you?"
+    },
+    {
+      "root": "אגד",
+      "letters": [
+        1,
+        3,
+        4
+      ],
+      "meaning": "to bind, to gather",
+      "example": "אגדה",
+      "exampleTranslit": "aggada",
+      "exampleMeaning": "tale, legend",
+      "message": "From this root come aggada, story, and aguda, union. The prayer asks that all may form \"a single bundle.\" Which stories, or which people, do you want to bind together?"
+    },
+    {
+      "root": "אדמ",
+      "letters": [
+        1,
+        4,
+        13
+      ],
+      "meaning": "to be red",
+      "example": "אדמה",
+      "exampleTranslit": "adama",
+      "exampleMeaning": "earth",
+      "message": "From this root come adama, the earth, and Adam, the human drawn from the earth; adom, red, and dam, blood, are close to it. The human is made of earth and breath. How do you care for your share of earth?"
+    },
+    {
+      "root": "אזנ",
+      "letters": [
+        1,
+        7,
+        14
+      ],
+      "meaning": "to listen",
+      "example": "אוזן",
+      "exampleTranslit": "ozen",
+      "exampleMeaning": "ear",
+      "message": "From this root come ozen, the ear, and moznayim, scales: the ear keeps our balance. Moses begins his song with: \"Give ear, O heavens.\" To what should you lend your ear?"
+    },
+    {
+      "root": "אחז",
+      "letters": [
+        1,
+        8,
+        7
+      ],
+      "meaning": "to grasp, to hold",
+      "example": "אחוזה",
+      "exampleTranslit": "ahuza",
+      "exampleMeaning": "estate",
+      "message": "From this root comes ahuza, an estate. Ecclesiastes says: \"It is good to take hold of this, without letting go of that.\" What do you want to hold firmly, and what can you let go of?"
+    },
+    {
+      "root": "אחר",
+      "letters": [
+        1,
+        8,
+        20
+      ],
+      "meaning": "to be after, to delay",
+      "example": "אחרית",
+      "exampleTranslit": "aharit",
+      "exampleMeaning": "end, future",
+      "message": "From this root comes aharit, the end and the future. Ecclesiastes says: \"Better is the end of a thing than its beginning.\" What ending do you want to give to what you are living?"
+    },
+    {
+      "root": "ארג",
+      "letters": [
+        1,
+        20,
+        3
+      ],
+      "meaning": "to weave",
+      "example": "אריג",
+      "exampleTranslit": "arig",
+      "exampleMeaning": "fabric",
+      "message": "From this root comes arig, fabric. Job says: \"My days are swifter than a weaver's shuttle.\" Which thread are you weaving into the fabric of your days?"
+    },
+    {
+      "root": "ארח",
+      "letters": [
+        1,
+        20,
+        8
+      ],
+      "meaning": "to welcome, to journey",
+      "example": "אורח",
+      "exampleTranslit": "oreah",
+      "exampleMeaning": "guest",
+      "message": "From this root comes oreah, a guest; Abraham ran to welcome travelers. The Talmud says that hospitality is greater than receiving the divine Presence. Whom could you welcome?"
+    },
+    {
+      "root": "אשר",
+      "letters": [
+        1,
+        21,
+        20
+      ],
+      "meaning": "to be happy",
+      "example": "אושר",
+      "exampleTranslit": "osher",
+      "exampleMeaning": "happiness",
+      "message": "From this root come osher, happiness, and ashrei, the first word of the psalms: \"Happy is the one…\" Leah named her son Asher: \"Happy am I!\" What makes you happy?"
+    },
+    {
+      "root": "בהל",
+      "letters": [
+        2,
+        5,
+        12
+      ],
+      "meaning": "to be frightened",
+      "example": "בהלה",
+      "exampleTranslit": "behala",
+      "exampleMeaning": "panic",
+      "message": "From this root comes behala, panic. Ecclesiastes advises: \"Do not be rash with your mouth.\" Haste clouds our sight. What could you do more slowly?"
+    },
+    {
+      "root": "בחנ",
+      "letters": [
+        2,
+        8,
+        14
+      ],
+      "meaning": "to test, to examine",
+      "example": "מבחן",
+      "exampleTranslit": "mivhan",
+      "exampleMeaning": "test, examination",
+      "message": "From this root comes mivhan, a test. The psalm prays: \"Search me, O God, and know my heart; test me.\" What is the trial you are going through teaching you?"
+    },
+    {
+      "root": "בצע",
+      "letters": [
+        2,
+        18,
+        16
+      ],
+      "meaning": "to carry out",
+      "example": "ביצוע",
+      "exampleTranslit": "bitsua",
+      "exampleMeaning": "accomplishment",
+      "message": "From this root comes bitsua, accomplishment. Zechariah says of Zerubbabel: \"His hands laid the foundation of this house, and his hands shall complete it.\" What have you begun that is waiting to be completed?"
+    },
+    {
+      "root": "בקע",
+      "letters": [
+        2,
+        19,
+        16
+      ],
+      "meaning": "to split, to open",
+      "example": "בקעה",
+      "exampleTranslit": "bik'a",
+      "exampleMeaning": "valley",
+      "message": "From this root comes bika, a valley; at the Red Sea, \"the waters were split.\" Isaiah says: \"Then your light shall break forth like the dawn.\" Which passage could open before you?"
+    },
+    {
+      "root": "ברק",
+      "letters": [
+        2,
+        20,
+        19
+      ],
+      "meaning": "to flash",
+      "example": "ברק",
+      "exampleTranslit": "barak",
+      "exampleMeaning": "lightning",
+      "message": "From this root comes barak, lightning. In Ezekiel's vision, \"lightning came out of the fire.\" An intuition lights things up in an instant. Which intuition has crossed your mind lately?"
+    },
+    {
+      "root": "בשל",
+      "letters": [
+        2,
+        21,
+        12
+      ],
+      "meaning": "to cook, to ripen",
+      "example": "בישול",
+      "exampleTranslit": "bishul",
+      "exampleMeaning": "cooking",
+      "message": "From this root comes bishul, cooking, which is also ripening: in the cupbearer's dream, \"the clusters ripened into grapes.\" What ripens needs time and warmth. What is ripening in you?"
+    },
+    {
+      "root": "גבל",
+      "letters": [
+        3,
+        2,
+        12
+      ],
+      "meaning": "to limit",
+      "example": "גבול",
+      "exampleTranslit": "gvul",
+      "exampleMeaning": "border",
+      "message": "From this root comes gvul, a border. The psalm says of the sea: \"You set a boundary that the waters may not cross.\" Which fair limit could you set?"
+    },
+    {
+      "root": "גדר",
+      "letters": [
+        3,
+        4,
+        20
+      ],
+      "meaning": "to fence in",
+      "example": "גדר",
+      "exampleTranslit": "gader",
+      "exampleMeaning": "fence",
+      "message": "From this root comes gader, a fence. Isaiah promises: \"You shall be called the repairer of the breach.\" A fence protects what is growing. What do you want to protect?"
+    },
+    {
+      "root": "גזר",
+      "letters": [
+        3,
+        7,
+        20
+      ],
+      "meaning": "to cut, to decree",
+      "example": "גזרה",
+      "exampleTranslit": "gzera",
+      "exampleMeaning": "decree",
+      "message": "From this root comes gzera, a decree. The prayer of the Days of Awe says that return, prayer and charity soften the severity of the decree. What could soften what seems fixed to you?"
+    },
+    {
+      "root": "גיל",
+      "letters": [
+        3,
+        10,
+        12
+      ],
+      "meaning": "to rejoice",
+      "example": "גילה",
+      "exampleTranslit": "gila",
+      "exampleMeaning": "joy",
+      "message": "From this root comes gila, joy. The psalm says: \"This is the day the Eternal One has made; let us rejoice.\" What joy can you welcome today?"
+    },
+    {
+      "root": "גננ",
+      "letters": [
+        3,
+        14,
+        14
+      ],
+      "meaning": "to protect",
+      "example": "גן",
+      "exampleTranslit": "gan",
+      "exampleMeaning": "garden",
+      "message": "From this root come gan, a garden, like the Garden of Eden, and magen, a shield. A garden is a protected place where life can grow. Which garden do you want to protect?"
+    },
+    {
+      "root": "גער",
+      "letters": [
+        3,
+        16,
+        20
+      ],
+      "meaning": "to rebuke",
+      "example": "גערה",
+      "exampleTranslit": "ge'ara",
+      "exampleMeaning": "reproach",
+      "message": "From this root comes geara, a rebuke. Proverbs says: \"A rebuke goes deeper into a person of understanding than a hundred blows into a fool.\" Which reproach could you hear as a gift?"
+    },
+    {
+      "root": "גשר",
+      "letters": [
+        3,
+        21,
+        20
+      ],
+      "meaning": "to connect",
+      "example": "גשר",
+      "exampleTranslit": "gesher",
+      "exampleMeaning": "bridge",
+      "message": "From this root comes gesher, a bridge. Rabbi Nachman said: \"The whole world is a very narrow bridge, and the main thing is not to be afraid.\" Which bridge are you crossing?"
+    },
+    {
+      "root": "דאג",
+      "letters": [
+        4,
+        1,
+        3
+      ],
+      "meaning": "to worry",
+      "example": "דאגה",
+      "exampleTranslit": "de'aga",
+      "exampleMeaning": "worry",
+      "message": "From this root comes deaga, worry. Proverbs says: \"Worry weighs down the human heart, but a good word makes it glad.\" Which good word could you say to yourself, or to someone?"
+    },
+    {
+      "root": "דבק",
+      "letters": [
+        4,
+        2,
+        19
+      ],
+      "meaning": "to cling",
+      "example": "דבקות",
+      "exampleTranslit": "dvekut",
+      "exampleMeaning": "attachment, fervor",
+      "message": "From this root comes dvekut, attachment to God. Ruth \"clung\" to Naomi and refused to leave her. To what, or to whom, are you attached with all your heart?"
+    },
+    {
+      "root": "דגל",
+      "letters": [
+        4,
+        3,
+        12
+      ],
+      "meaning": "to raise the banner",
+      "example": "דגל",
+      "exampleTranslit": "degel",
+      "exampleMeaning": "flag",
+      "message": "From this root comes degel, a banner: in the desert, each tribe camped under its own flag. The Song of Songs says: \"His banner over me is love.\" Under which banner do you want to move forward?"
+    },
+    {
+      "root": "דור",
+      "letters": [
+        4,
+        6,
+        20
+      ],
+      "meaning": "to dwell",
+      "example": "דור",
+      "exampleTranslit": "dor",
+      "exampleMeaning": "generation",
+      "message": "From this root comes dor, a generation. Ecclesiastes says: \"One generation goes, another comes, and the earth remains.\" What do you receive from those before you, and what will you pass on?"
+    },
+    {
+      "root": "דמע",
+      "letters": [
+        4,
+        13,
+        16
+      ],
+      "meaning": "to weep",
+      "example": "דמעה",
+      "exampleTranslit": "dim'a",
+      "exampleMeaning": "tear",
+      "message": "From this root comes dima, a tear. Isaiah promises: \"The Lord God will wipe away the tears from all faces.\" Which tear deserves to be consoled?"
+    },
+    {
+      "root": "דפק",
+      "letters": [
+        4,
+        17,
+        19
+      ],
+      "meaning": "to knock",
+      "example": "דופק",
+      "exampleTranslit": "dofek",
+      "exampleMeaning": "pulse",
+      "message": "From this root comes dofek, the pulse. The Song of Songs says: \"The voice of my beloved is knocking: open to me!\" What is knocking at the door of your heart?"
+    },
+    {
+      "root": "הדר",
+      "letters": [
+        5,
+        4,
+        20
+      ],
+      "meaning": "to honor, to adorn",
+      "example": "הדר",
+      "exampleTranslit": "hadar",
+      "exampleMeaning": "splendor",
+      "message": "From this root comes hadar, splendor; the etrog of Sukkot is called \"the fruit of the splendid tree.\" The psalm says: \"You are clothed with majesty and splendor.\" Which beauty could you honor?"
+    },
+    {
+      "root": "הוה",
+      "letters": [
+        5,
+        6,
+        5
+      ],
+      "meaning": "to be, to exist",
+      "example": "הווה",
+      "exampleTranslit": "hove",
+      "exampleMeaning": "present",
+      "message": "From this root comes hove, the present. The tradition links the divine Name to this verb: He was, He is, He will be. What does the present moment offer you?"
+    },
+    {
+      "root": "הרה",
+      "letters": [
+        5,
+        20,
+        5
+      ],
+      "meaning": "to conceive",
+      "example": "הריון",
+      "exampleTranslit": "erayon",
+      "exampleMeaning": "pregnancy",
+      "message": "From this root comes herayon, pregnancy; after her prayer, \"Hannah conceived and bore a son.\" In Hebrew as in English, one also conceives an idea. What are you carrying within that is waiting to be born?"
+    },
+    {
+      "root": "זבח",
+      "letters": [
+        7,
+        2,
+        8
+      ],
+      "meaning": "to offer a sacrifice",
+      "example": "מזבח",
+      "exampleTranslit": "mizbeah",
+      "exampleMeaning": "altar",
+      "message": "From this root comes mizbeah, the altar. The psalm says: \"The sacrifice that pleases God is a broken spirit.\" What are you ready to offer of yourself?"
+    },
+    {
+      "root": "זוג",
+      "letters": [
+        7,
+        6,
+        3
+      ],
+      "meaning": "to pair",
+      "example": "זוג",
+      "exampleTranslit": "zug",
+      "exampleMeaning": "couple",
+      "message": "From this root comes zug, a couple. The Talmud says that matching couples is as difficult as splitting the Red Sea. Which union, which alliance, matters to you?"
+    },
+    {
+      "root": "זמנ",
+      "letters": [
+        7,
+        13,
+        14
+      ],
+      "meaning": "to set a time",
+      "example": "זמן",
+      "exampleTranslit": "zman",
+      "exampleMeaning": "time",
+      "message": "From this root comes zman, time. Ecclesiastes says: \"There is a time for everything, and a season for every matter under heaven.\" What is it time for, for you?"
+    },
+    {
+      "root": "זמר",
+      "letters": [
+        7,
+        13,
+        20
+      ],
+      "meaning": "to sing",
+      "example": "זמר",
+      "exampleTranslit": "zemer",
+      "exampleMeaning": "song, melody",
+      "message": "From this root come zemer, song, and zmirot, the songs of Shabbat; the same verb means to prune the vine. We sing while cutting away what keeps us from bearing fruit. What must you prune in order to sing better?"
+    },
+    {
+      "root": "זעק",
+      "letters": [
+        7,
+        16,
+        19
+      ],
+      "meaning": "to cry out",
+      "example": "זעקה",
+      "exampleTranslit": "ze'aka",
+      "exampleMeaning": "cry",
+      "message": "From this root comes zeaka, a cry. In Egypt, \"the children of Israel cried out, and their cry rose up to God.\" A sincere cry is already a prayer. What cry is your heart carrying?"
+    },
+    {
+      "root": "זקנ",
+      "letters": [
+        7,
+        19,
+        14
+      ],
+      "meaning": "to grow old",
+      "example": "זקן",
+      "exampleTranslit": "zaken",
+      "exampleMeaning": "elder, old man",
+      "message": "From this root comes zaken, an elder; the Talmud reads it as \"one who has acquired wisdom.\" The Torah says: \"Rise before the gray-haired.\" Which elder's wisdom goes with you?"
+    },
+    {
+      "root": "זרח",
+      "letters": [
+        7,
+        20,
+        8
+      ],
+      "meaning": "to rise (the sun)",
+      "example": "מזרח",
+      "exampleTranslit": "mizrah",
+      "exampleMeaning": "east",
+      "message": "From this root comes mizrah, the east, where the sun rises. Malachi promises: \"For you the sun of righteousness shall rise.\" What light is rising in your life?"
+    },
+    {
+      "root": "חבק",
+      "letters": [
+        8,
+        2,
+        19
+      ],
+      "meaning": "to embrace",
+      "example": "חיבוק",
+      "exampleTranslit": "hibuk",
+      "exampleMeaning": "embrace",
+      "message": "From this root comes hibuk, an embrace; Esau and Jacob, reconciled, embraced. Ecclesiastes says: \"There is a time to embrace.\" Whom would you like to hold in your arms?"
+    },
+    {
+      "root": "חגג",
+      "letters": [
+        8,
+        3,
+        3
+      ],
+      "meaning": "to celebrate",
+      "example": "חג",
+      "exampleTranslit": "hag",
+      "exampleMeaning": "festival",
+      "message": "From this root comes hag, a festival. The Torah says of the festival: \"You shall be nothing but joyful.\" What deserves to be celebrated in your life?"
+    },
+    {
+      "root": "חדר",
+      "letters": [
+        8,
+        4,
+        20
+      ],
+      "meaning": "to penetrate",
+      "example": "חדר",
+      "exampleTranslit": "heder",
+      "exampleMeaning": "room",
+      "message": "From this root comes heder, a room. The Song of Songs says: \"The king has brought me into his chambers.\" To go deeper is to find what is intimate. Which inner room do you want to visit?"
+    },
+    {
+      "root": "חלצ",
+      "letters": [
+        8,
+        12,
+        18
+      ],
+      "meaning": "to deliver",
+      "example": "חלוץ",
+      "exampleTranslit": "haluts",
+      "exampleMeaning": "pioneer",
+      "message": "From this root comes halutz, the pioneer, the one who goes ahead. The psalm says: \"You have delivered my soul from death.\" For what are you ready to open the way?"
+    },
+    {
+      "root": "חמד",
+      "letters": [
+        8,
+        13,
+        4
+      ],
+      "meaning": "to desire",
+      "example": "חמדה",
+      "exampleTranslit": "hemda",
+      "exampleMeaning": "charm, treasure",
+      "message": "From this root comes hemda, charm and treasure; Shabbat is called \"the most desirable of days.\" The Torah also says: \"You shall not covet.\" Which desire is right, and which one leads you away?"
+    },
+    {
+      "root": "חמל",
+      "letters": [
+        8,
+        13,
+        12
+      ],
+      "meaning": "to have pity",
+      "example": "חמלה",
+      "exampleTranslit": "hemla",
+      "exampleMeaning": "compassion",
+      "message": "From this root comes hemla, compassion. Pharaoh's daughter saw the baby Moses crying, and \"she had pity on him.\" Before which distress does your heart open?"
+    },
+    {
+      "root": "חנה",
+      "letters": [
+        8,
+        14,
+        5
+      ],
+      "meaning": "to camp",
+      "example": "מחנה",
+      "exampleTranslit": "mahane",
+      "exampleMeaning": "camp",
+      "message": "From this root comes mahane, a camp. At Sinai, \"Israel camped before the mountain\": Rashi says, \"like one person, with one heart.\" With whom do you share one heart?"
+    },
+    {
+      "root": "חסה",
+      "letters": [
+        8,
+        15,
+        5
+      ],
+      "meaning": "to take refuge",
+      "example": "מחסה",
+      "exampleTranslit": "mahse",
+      "exampleMeaning": "shelter",
+      "message": "From this root comes mahse, shelter. Boaz says to Ruth: \"You have come to take refuge under His wings.\" Where do you find refuge?"
+    },
+    {
+      "root": "חסר",
+      "letters": [
+        8,
+        15,
+        20
+      ],
+      "meaning": "to lack",
+      "example": "חיסרון",
+      "exampleTranslit": "hisaron",
+      "exampleMeaning": "lack",
+      "message": "From this root comes hisaron, lack. The psalm says: \"The Eternal One is my shepherd, I lack nothing.\" What do you truly lack, and what do you already have?"
+    },
+    {
+      "root": "חפצ",
+      "letters": [
+        8,
+        17,
+        18
+      ],
+      "meaning": "to desire, to want",
+      "example": "חפץ",
+      "exampleTranslit": "hefets",
+      "exampleMeaning": "desire, object",
+      "message": "Hefets means both desire and object. The psalm asks: \"Who is the one who desires life?\" What do you desire, beyond things?"
+    },
+    {
+      "root": "חצה",
+      "letters": [
+        8,
+        18,
+        5
+      ],
+      "meaning": "to divide in two",
+      "example": "חצי",
+      "exampleTranslit": "hatsi",
+      "exampleMeaning": "half",
+      "message": "From this root comes hatsi, half: each person gave a half-shekel, as if no one were complete without the others. With whom do you form a whole?"
+    },
+    {
+      "root": "חקק",
+      "letters": [
+        8,
+        19,
+        19
+      ],
+      "meaning": "to engrave, to legislate",
+      "example": "חוק",
+      "exampleTranslit": "hok",
+      "exampleMeaning": "law",
+      "message": "From this root comes hok, a law, one that is engraved. The hukim are the laws whose reason remains hidden. Which rule do you follow without fully understanding it, and why?"
+    },
+    {
+      "root": "חקר",
+      "letters": [
+        8,
+        19,
+        20
+      ],
+      "meaning": "to explore",
+      "example": "מחקר",
+      "exampleTranslit": "mehkar",
+      "exampleMeaning": "research",
+      "message": "From this root comes mehkar, research. The psalm says: \"Eternal One, You have searched me and known me.\" What do you feel like exploring in depth?"
+    },
+    {
+      "root": "חרש",
+      "letters": [
+        8,
+        20,
+        21
+      ],
+      "meaning": "to plow",
+      "example": "חריש",
+      "exampleTranslit": "harish",
+      "exampleMeaning": "plowing",
+      "message": "These letters give harish, plowing, but also harash, a craftsman, and heresh, silence. The plowman prepares the ground in silence. Which ground are you preparing for a coming seed?"
+    },
+    {
+      "root": "חשק",
+      "letters": [
+        8,
+        21,
+        19
+      ],
+      "meaning": "to long for",
+      "example": "חשק",
+      "exampleTranslit": "heshek",
+      "exampleMeaning": "longing",
+      "message": "From this root comes heshek, ardent desire. The Torah says that the Eternal One \"set His heart\" on His people not because they were many, but out of love. What ardent desire dwells in you?"
+    },
+    {
+      "root": "חתמ",
+      "letters": [
+        8,
+        22,
+        13
+      ],
+      "meaning": "to seal",
+      "example": "חותם",
+      "exampleTranslit": "hotam",
+      "exampleMeaning": "seal",
+      "message": "From this root comes hotam, a seal. The Song of Songs says: \"Set me as a seal upon your heart.\" The Talmud says that God's seal is truth. What seals your commitments?"
+    },
+    {
+      "root": "חתנ",
+      "letters": [
+        8,
+        22,
+        14
+      ],
+      "meaning": "to marry",
+      "example": "חתונה",
+      "exampleTranslit": "hatuna",
+      "exampleMeaning": "wedding",
+      "message": "From this root comes hatuna, a wedding. Jeremiah announces the return of \"the voice of the bridegroom and the voice of the bride.\" Which covenant do you want to celebrate or renew?"
+    },
+    {
+      "root": "טבע",
+      "letters": [
+        9,
+        2,
+        16
+      ],
+      "meaning": "to sink in, to imprint",
+      "example": "טבע",
+      "exampleTranslit": "teva",
+      "exampleMeaning": "nature",
+      "message": "From this root come teva, nature, and tabaat, a ring: nature is what is imprinted in us. The same verb also means \"to sink,\" like Pharaoh's chariots in the sea. What imprint does nature leave in you?"
+    },
+    {
+      "root": "טלל",
+      "letters": [
+        9,
+        12,
+        12
+      ],
+      "meaning": "to cover, to shelter",
+      "example": "טל",
+      "exampleTranslit": "tal",
+      "exampleMeaning": "dew",
+      "message": "From this root comes tal, dew. Isaac blesses Jacob: \"May God give you of the dew of heaven.\" Hosea has God say: \"I will be like the dew.\" Which quiet sweetness refreshes you each morning?"
+    },
+    {
+      "root": "טמנ",
+      "letters": [
+        9,
+        13,
+        14
+      ],
+      "meaning": "to hide",
+      "example": "מטמון",
+      "exampleTranslit": "matmon",
+      "exampleMeaning": "treasure",
+      "message": "From this root comes matmon, hidden treasure. Proverbs says of wisdom: \"If you seek it like a treasure, you will find it.\" The Talmud adds that blessing rests on what is hidden from the eye. Which treasure is waiting to be discovered?"
+    },
+    {
+      "root": "יגע",
+      "letters": [
+        10,
+        3,
+        16
+      ],
+      "meaning": "to toil",
+      "example": "יגיעה",
+      "exampleTranslit": "yegia",
+      "exampleMeaning": "effort",
+      "message": "From this root comes yegia, effort. The Talmud says: \"If someone tells you, I have labored and I have found, believe them.\" Which effort could bear fruit?"
+    },
+    {
+      "root": "יחד",
+      "letters": [
+        10,
+        8,
+        4
+      ],
+      "meaning": "to unite",
+      "example": "יחד",
+      "exampleTranslit": "yahad",
+      "exampleMeaning": "together",
+      "message": "From this root comes yahad, together. At Sinai, \"all the people answered together: All that the Eternal One has spoken, we will do.\" With whom do you want to move forward together?"
+    },
+    {
+      "root": "יחל",
+      "letters": [
+        10,
+        8,
+        12
+      ],
+      "meaning": "to hope",
+      "example": "תוחלת",
+      "exampleTranslit": "tohelet",
+      "exampleMeaning": "hope",
+      "message": "From this root comes tohelet, hope. Proverbs says: \"Hope deferred makes the heart sick, but a desire fulfilled is a tree of life.\" Which hope is waiting to be fulfilled?"
+    },
+    {
+      "root": "ינק",
+      "letters": [
+        10,
+        14,
+        19
+      ],
+      "meaning": "to suckle",
+      "example": "תינוק",
+      "exampleTranslit": "tinok",
+      "exampleMeaning": "baby",
+      "message": "From this root comes tinok, a baby, who feeds at the breast. The psalm says: \"Out of the mouths of babes and infants You have founded strength.\" Which simple, new strength could you receive?"
+    },
+    {
+      "root": "יסר",
+      "letters": [
+        10,
+        15,
+        20
+      ],
+      "meaning": "to instruct, to correct",
+      "example": "מוסר",
+      "exampleTranslit": "musar",
+      "exampleMeaning": "ethics",
+      "message": "From this root comes musar, ethics and instruction. Proverbs says: \"Hear, my child, your father's instruction, and do not forsake your mother's teaching.\" Which teaching you received still guides you?"
+    },
+    {
+      "root": "יפה",
+      "letters": [
+        10,
+        17,
+        5
+      ],
+      "meaning": "to be beautiful",
+      "example": "יופי",
+      "exampleTranslit": "yofi",
+      "exampleMeaning": "beauty",
+      "message": "From this root comes yofi, beauty. Ecclesiastes says: \"God has made everything beautiful in its time.\" Which beauty is waiting for its hour in your life?"
+    },
+    {
+      "root": "יקר",
+      "letters": [
+        10,
+        19,
+        20
+      ],
+      "meaning": "to be precious",
+      "example": "יקר",
+      "exampleTranslit": "yakar",
+      "exampleMeaning": "precious, dear",
+      "message": "From this root comes yakar, precious and dear. Proverbs says of wisdom: \"She is more precious than pearls.\" What is most precious to you?"
+    },
+    {
+      "root": "ירש",
+      "letters": [
+        10,
+        20,
+        21
+      ],
+      "meaning": "to inherit",
+      "example": "ירושה",
+      "exampleTranslit": "yerusha",
+      "exampleMeaning": "inheritance",
+      "message": "From this root comes yerusha, inheritance. The Torah is called \"the inheritance of the congregation of Jacob.\" Which inheritance have you received, and which do you want to leave?"
+    },
+    {
+      "root": "יתר",
+      "letters": [
+        10,
+        22,
+        20
+      ],
+      "meaning": "to remain, to exceed",
+      "example": "יתרון",
+      "exampleTranslit": "yitaron",
+      "exampleMeaning": "advantage",
+      "message": "From this root comes yitaron, advantage. Ecclesiastes says: \"Wisdom excels folly as light excels darkness.\" What is your true advantage?"
+    },
+    {
+      "root": "כלה",
+      "letters": [
+        11,
+        12,
+        5
+      ],
+      "meaning": "to complete",
+      "example": "תכלית",
+      "exampleTranslit": "takhlit",
+      "exampleMeaning": "aim, purpose",
+      "message": "From this root comes takhlit, purpose; its letters are also those of kala, the bride. On the seventh day, \"the heavens and the earth were completed.\" Toward which fulfillment are you moving?"
+    },
+    {
+      "root": "כנס",
+      "letters": [
+        11,
+        14,
+        15
+      ],
+      "meaning": "to gather",
+      "example": "כנסת",
+      "exampleTranslit": "knesset",
+      "exampleMeaning": "assembly",
+      "message": "From this root come knesset, an assembly, and beit knesset, the synagogue, \"the house of gathering.\" Gathering together gives strength. Where could you join others?"
+    },
+    {
+      "root": "כעס",
+      "letters": [
+        11,
+        16,
+        15
+      ],
+      "meaning": "to be angry",
+      "example": "כעס",
+      "exampleTranslit": "ka'as",
+      "exampleMeaning": "anger",
+      "message": "From this root comes kaas, anger. The Talmud says a person is known by their cup, their purse and their anger. What is your anger telling you, and what do you want to do with it?"
+    },
+    {
+      "root": "לבב",
+      "letters": [
+        12,
+        2,
+        2
+      ],
+      "meaning": "to captivate the heart",
+      "example": "לבב",
+      "exampleTranslit": "levav",
+      "exampleMeaning": "heart",
+      "message": "From this root comes levav, the heart. The Shema says: \"You shall love with all your heart\"; the Sages see in the two Beths of levav the heart's two impulses, to be united. What has captured your heart?"
+    },
+    {
+      "root": "לבנ",
+      "letters": [
+        12,
+        2,
+        14
+      ],
+      "meaning": "to be white",
+      "example": "לבנה",
+      "exampleTranslit": "levana",
+      "exampleMeaning": "moon",
+      "message": "From this root come lavan, white, and levana, the moon. Isaiah says: \"Though your sins be like scarlet, they shall be as white as snow.\" What would you like to see become clear again?"
+    },
+    {
+      "root": "לוה",
+      "letters": [
+        12,
+        6,
+        5
+      ],
+      "meaning": "to accompany",
+      "example": "לוויה",
+      "exampleTranslit": "levaya",
+      "exampleMeaning": "accompaniment",
+      "message": "From this root comes levaya, accompanying. Leah named her son Levi: \"This time my husband will be joined to me.\" Whom do you accompany, and who accompanies you?"
+    },
+    {
+      "root": "לחש",
+      "letters": [
+        12,
+        8,
+        21
+      ],
+      "meaning": "to whisper",
+      "example": "לחישה",
+      "exampleTranslit": "lehisha",
+      "exampleMeaning": "whisper",
+      "message": "From this root comes lehisha, a whisper. Isaiah says that in distress, the people \"poured out a whispered prayer.\" A prayer can be no more than a breath. What is your heart whispering?"
+    },
+    {
+      "root": "לקט",
+      "letters": [
+        12,
+        19,
+        9
+      ],
+      "meaning": "to glean",
+      "example": "לקט",
+      "exampleTranslit": "leket",
+      "exampleMeaning": "gleaning",
+      "message": "From this root comes leket, gleaning: the Torah commands that fallen ears of grain be left for the poor. Ruth gleaned in the field of Boaz, and that is where her future awaited her. What could you glean from what seems lost?"
+    },
+    {
+      "root": "מהר",
+      "letters": [
+        13,
+        5,
+        20
+      ],
+      "meaning": "to hurry",
+      "example": "מהירות",
+      "exampleTranslit": "mehirut",
+      "exampleMeaning": "speed",
+      "message": "From this root comes mehirut, speed. When three travelers arrived, \"Abraham hurried into the tent\" to welcome them. What is worth hurrying for?"
+    },
+    {
+      "root": "מזג",
+      "letters": [
+        13,
+        7,
+        3
+      ],
+      "meaning": "to mix, to pour",
+      "example": "מזג",
+      "exampleTranslit": "mezeg",
+      "exampleMeaning": "temperament",
+      "message": "From this root comes mezeg, temperament, the right blend. The Song of Songs speaks of \"a goblet that never lacks mixed wine.\" What balance are you seeking within yourself?"
+    },
+    {
+      "root": "מכר",
+      "letters": [
+        13,
+        11,
+        20
+      ],
+      "meaning": "to sell",
+      "example": "מכירה",
+      "exampleTranslit": "mekhira",
+      "exampleMeaning": "sale",
+      "message": "From this root comes mekhira, a sale. Joseph, sold by his brothers, tells them: \"It was not you who sent me here, but God, to save lives.\" Which wound could become a path?"
+    },
+    {
+      "root": "מנה",
+      "letters": [
+        13,
+        14,
+        5
+      ],
+      "meaning": "to count",
+      "example": "מניין",
+      "exampleTranslit": "minyan",
+      "exampleMeaning": "number, quorum",
+      "message": "From this root comes minyan, a count and the prayer quorum. The psalm asks: \"Teach us to number our days, that we may gain a heart of wisdom.\" How do you want to count your days?"
+    },
+    {
+      "root": "מסר",
+      "letters": [
+        13,
+        15,
+        20
+      ],
+      "meaning": "to hand down",
+      "example": "מסורת",
+      "exampleTranslit": "masoret",
+      "exampleMeaning": "tradition",
+      "message": "From this root comes masoret, tradition: \"Moses received the Torah and handed it on to Joshua.\" Mesirut nefesh, devotion, is giving oneself. What do you want to hand on?"
+    },
+    {
+      "root": "משח",
+      "letters": [
+        13,
+        21,
+        8
+      ],
+      "meaning": "to anoint",
+      "example": "משיח",
+      "exampleTranslit": "mashiah",
+      "exampleMeaning": "messiah, anointed one",
+      "message": "From this root comes mashiah, the anointed one: Samuel poured oil on David's head. The psalm says: \"You anoint my head with oil, my cup overflows.\" For which mission do you feel chosen?"
+    },
+    {
+      "root": "משכ",
+      "letters": [
+        13,
+        21,
+        11
+      ],
+      "meaning": "to draw, to extend",
+      "example": "המשך",
+      "exampleTranslit": "hemshekh",
+      "exampleMeaning": "continuation, continuity",
+      "message": "From this root comes hemshekh, continuity. God says through Jeremiah: \"I have loved you with an everlasting love; therefore I have drawn out My kindness to you.\" What deserves to be continued?"
+    },
+    {
+      "root": "נבט",
+      "letters": [
+        14,
+        2,
+        9
+      ],
+      "meaning": "to sprout",
+      "example": "נבט",
+      "exampleTranslit": "nevet",
+      "exampleMeaning": "shoot",
+      "message": "From this root come nevet, a sprout, and habet, \"look\": God tells Abraham, \"Look toward the sky and count the stars.\" A seed sprouts, a gaze opens. What do you see sprouting?"
+    },
+    {
+      "root": "נגד",
+      "letters": [
+        14,
+        3,
+        4
+      ],
+      "meaning": "to tell",
+      "example": "הגדה",
+      "exampleTranslit": "haggada",
+      "exampleMeaning": "story",
+      "message": "From this root comes haggada, the Passover story: \"You shall tell your child on that day.\" To tell is to pass on a deliverance. Which story do you want to tell?"
+    },
+    {
+      "root": "נגע",
+      "letters": [
+        14,
+        3,
+        16
+      ],
+      "meaning": "to touch",
+      "example": "מגע",
+      "exampleTranslit": "maga",
+      "exampleMeaning": "contact",
+      "message": "From this root comes maga, touch. An angel touched Isaiah's lips with a burning coal: \"This has touched your lips.\" What has touched you lately?"
+    },
+    {
+      "root": "נדר",
+      "letters": [
+        14,
+        4,
+        20
+      ],
+      "meaning": "to make a vow",
+      "example": "נדר",
+      "exampleTranslit": "neder",
+      "exampleMeaning": "vow",
+      "message": "From this root comes neder, a vow; Jacob made a vow at Bethel. Ecclesiastes says: \"Better not to vow than to vow and not fulfill it.\" Which promise do you want to keep?"
+    },
+    {
+      "root": "נהג",
+      "letters": [
+        14,
+        5,
+        3
+      ],
+      "meaning": "to lead",
+      "example": "מנהג",
+      "exampleTranslit": "minhag",
+      "exampleMeaning": "custom",
+      "message": "From this root come minhag, custom, and noheg, the one who drives. It is said: \"The custom of Israel is Torah.\" Which habit is driving you, and where is it taking you?"
+    },
+    {
+      "root": "נוע",
+      "letters": [
+        14,
+        6,
+        16
+      ],
+      "meaning": "to move",
+      "example": "תנועה",
+      "exampleTranslit": "tnu'a",
+      "exampleMeaning": "movement",
+      "message": "From this root comes tnua, movement. When Hannah prayed, \"only her lips moved, and her voice was not heard.\" A small movement can carry a great prayer. What is asking to move?"
+    },
+    {
+      "root": "נזר",
+      "letters": [
+        14,
+        7,
+        20
+      ],
+      "meaning": "to devote oneself",
+      "example": "נזיר",
+      "exampleTranslit": "nazir",
+      "exampleMeaning": "Nazirite",
+      "message": "From this root comes nazir, the Nazirite, consecrated to God; the same word gives nezer, a crown: \"The consecration of his God is upon his head.\" To what do you want to devote yourself?"
+    },
+    {
+      "root": "נחמ",
+      "letters": [
+        14,
+        8,
+        13
+      ],
+      "meaning": "to comfort",
+      "example": "נחמה",
+      "exampleTranslit": "nehama",
+      "exampleMeaning": "comfort",
+      "message": "From this root come nehama, consolation, and the name Menahem. Isaiah says: \"Comfort, comfort My people.\" Who needs to be comforted, you or someone close to you?"
+    },
+    {
+      "root": "נטה",
+      "letters": [
+        14,
+        9,
+        5
+      ],
+      "meaning": "to incline",
+      "example": "נטייה",
+      "exampleTranslit": "netiya",
+      "exampleMeaning": "inclination",
+      "message": "From this root comes netiya, inclination. Proverbs says: \"Turn neither to the right nor to the left.\" God delivered Israel \"with an outstretched arm.\" Which way are you leaning?"
+    },
+    {
+      "root": "נכר",
+      "letters": [
+        14,
+        11,
+        20
+      ],
+      "meaning": "to recognize",
+      "example": "הכרה",
+      "exampleTranslit": "hakara",
+      "exampleMeaning": "recognition, gratitude",
+      "message": "From this root comes hakara, recognition, as in hakarat hatov, gratitude. Joseph recognized his brothers, but they did not recognize him. What could you recognize with gratitude?"
+    },
+    {
+      "root": "נצח",
+      "letters": [
+        14,
+        18,
+        8
+      ],
+      "meaning": "to overcome, to endure",
+      "example": "נצח",
+      "exampleTranslit": "netsah",
+      "exampleMeaning": "eternity",
+      "message": "From this root comes netsah, eternity and victory, a sphere of the Tree of Life. Samuel says: \"The Eternity of Israel does not lie.\" What in your life has the taste of the eternal?"
+    },
+    {
+      "root": "נקה",
+      "letters": [
+        14,
+        19,
+        5
+      ],
+      "meaning": "to clean",
+      "example": "ניקיון",
+      "exampleTranslit": "nikayon",
+      "exampleMeaning": "cleanliness",
+      "message": "From this root comes nikayon, cleanliness. The psalm asks: \"Who shall ascend the mountain of the Eternal One? One with clean hands and a pure heart.\" What do you need to clean?"
+    },
+    {
+      "root": "נשק",
+      "letters": [
+        14,
+        21,
+        19
+      ],
+      "meaning": "to kiss",
+      "example": "נשיקה",
+      "exampleTranslit": "neshika",
+      "exampleMeaning": "kiss",
+      "message": "From this root comes neshika, a kiss. The Song of Songs begins: \"Let him kiss me with the kisses of his mouth.\" The tradition says Moses died by a kiss from God. What tenderness do you want to offer?"
+    },
+    {
+      "root": "נשמ",
+      "letters": [
+        14,
+        21,
+        13
+      ],
+      "meaning": "to breathe",
+      "example": "נשמה",
+      "exampleTranslit": "neshama",
+      "exampleMeaning": "soul",
+      "message": "From this root comes neshama, the soul: \"God breathed into his nostrils the breath of life.\" The last psalm says: \"Let everything that breathes praise the Eternal One.\" What is your breathing telling you right now?"
+    },
+    {
+      "root": "סבל",
+      "letters": [
+        15,
+        2,
+        12
+      ],
+      "meaning": "to carry, to bear",
+      "example": "סבלנות",
+      "exampleTranslit": "savlanut",
+      "exampleMeaning": "patience",
+      "message": "From this root comes savlanut, patience, the art of carrying. God says through Isaiah: \"Even to your old age, I will carry you.\" What are you carrying, and who carries you?"
+    },
+    {
+      "root": "סדר",
+      "letters": [
+        15,
+        4,
+        20
+      ],
+      "meaning": "to put in order",
+      "example": "סדר",
+      "exampleTranslit": "seder",
+      "exampleMeaning": "order",
+      "message": "From this root come seder, order, like the Passover meal, and siddur, the prayer book. Putting things in order helps us see. What in your life is asking to be put in order?"
+    },
+    {
+      "root": "סוד",
+      "letters": [
+        15,
+        6,
+        4
+      ],
+      "meaning": "to take counsel",
+      "example": "סוד",
+      "exampleTranslit": "sod",
+      "exampleMeaning": "secret",
+      "message": "From this root comes sod, the secret, the deepest meaning of a text. The psalm says: \"The secret of the Eternal One is with those who revere Him.\" What secret does your heart keep?"
+    },
+    {
+      "root": "סעד",
+      "letters": [
+        15,
+        16,
+        4
+      ],
+      "meaning": "to support, to restore",
+      "example": "סעודה",
+      "exampleTranslit": "se'uda",
+      "exampleMeaning": "meal",
+      "message": "From this root comes seuda, a meal. Abraham says to his guests: \"Take a morsel of bread, and refresh your hearts.\" What could refresh your heart?"
+    },
+    {
+      "root": "ספק",
+      "letters": [
+        15,
+        17,
+        19
+      ],
+      "meaning": "to suffice, to doubt",
+      "example": "ספק",
+      "exampleTranslit": "safek",
+      "exampleMeaning": "doubt",
+      "message": "Safek means doubt, but the same root gives sipuk, satisfaction. The Sages say there is no joy like that of a doubt resolved. Which doubt would you like to resolve?"
+    },
+    {
+      "root": "עגל",
+      "letters": [
+        16,
+        3,
+        12
+      ],
+      "meaning": "to be round",
+      "example": "עיגול",
+      "exampleTranslit": "igul",
+      "exampleMeaning": "circle",
+      "message": "From this root comes igul, a circle. Honi drew a circle on the ground and refused to leave it until the rain fell. Which circle do you want to draw around your prayer?"
+    },
+    {
+      "root": "עדנ",
+      "letters": [
+        16,
+        4,
+        14
+      ],
+      "meaning": "to delight",
+      "example": "עדן",
+      "exampleTranslit": "eden",
+      "exampleMeaning": "Eden, delight",
+      "message": "From this root comes Eden, the garden of delight. Sarah, told she would have a son, laughed: \"Shall I yet have this pleasure?\" Which unexpected delight could still be given to you?"
+    },
+    {
+      "root": "עטר",
+      "letters": [
+        16,
+        9,
+        20
+      ],
+      "meaning": "to crown",
+      "example": "עטרה",
+      "exampleTranslit": "atara",
+      "exampleMeaning": "crown",
+      "message": "From this root comes atara, a crown. Proverbs says: \"Grandchildren are the crown of the elders.\" What crowns your life?"
+    },
+    {
+      "root": "עננ",
+      "letters": [
+        16,
+        14,
+        14
+      ],
+      "meaning": "to cover with clouds",
+      "example": "ענן",
+      "exampleTranslit": "anan",
+      "exampleMeaning": "cloud",
+      "message": "From this root comes anan, a cloud: a pillar of cloud guided Israel by day. God set His bow in the cloud as a sign of covenant. What sign do you see in what seems overcast?"
+    },
+    {
+      "root": "ענג",
+      "letters": [
+        16,
+        14,
+        3
+      ],
+      "meaning": "to delight",
+      "example": "עונג",
+      "exampleTranslit": "oneg",
+      "exampleMeaning": "delight",
+      "message": "From this root comes oneg, delight. Isaiah says: \"If you call Shabbat a delight…\" The Sefer Yetzirah notes that these letters, in another order, give nega, affliction. What could be turned into delight?"
+    },
+    {
+      "root": "עצב",
+      "letters": [
+        16,
+        18,
+        2
+      ],
+      "meaning": "to be sad",
+      "example": "עצב",
+      "exampleTranslit": "etsev",
+      "exampleMeaning": "sadness",
+      "message": "From this root comes etsev, sadness. Proverbs says: \"A joyful heart brightens the face, but sorrow crushes the spirit.\" What does your sadness need in order to grow lighter?"
+    },
+    {
+      "root": "עקב",
+      "letters": [
+        16,
+        19,
+        2
+      ],
+      "meaning": "to follow in the tracks",
+      "example": "עקבות",
+      "exampleTranslit": "ikvot",
+      "exampleMeaning": "footprints",
+      "message": "From this root come ikvot, footprints, and the name of Jacob, born holding Esau's heel. The Song of Songs says: \"Follow the tracks of the flock.\" In whose footsteps are you walking?"
+    },
+    {
+      "root": "ערכ",
+      "letters": [
+        16,
+        20,
+        11
+      ],
+      "meaning": "to arrange, to value",
+      "example": "ערך",
+      "exampleTranslit": "erekh",
+      "exampleMeaning": "value",
+      "message": "From this root comes erekh, value; the same verb means to arrange, to set out. The psalm says: \"You prepare a table before me.\" What do you give value to?"
+    },
+    {
+      "root": "עתק",
+      "letters": [
+        16,
+        22,
+        19
+      ],
+      "meaning": "to move, to copy",
+      "example": "עתיק",
+      "exampleTranslit": "atik",
+      "exampleMeaning": "ancient",
+      "message": "From this root comes atik, ancient. Daniel sees \"the Ancient of Days\" seated on a throne. What is ancient carries wisdom. Which ancient wisdom could light your way?"
+    },
+    {
+      "root": "פאר",
+      "letters": [
+        17,
+        1,
+        20
+      ],
+      "meaning": "to glorify",
+      "example": "תפארת",
+      "exampleTranslit": "tiferet",
+      "exampleMeaning": "splendor",
+      "message": "From this root comes tiferet, splendor, the sphere at the heart of the Tree of Life. Isaiah promises \"a garland instead of ashes\": peer instead of efer, with the same letters. What could be turned into splendor?"
+    },
+    {
+      "root": "פחד",
+      "letters": [
+        17,
+        8,
+        4
+      ],
+      "meaning": "to be afraid",
+      "example": "פחד",
+      "exampleTranslit": "pahad",
+      "exampleMeaning": "fear",
+      "message": "From this root comes pahad, fear. The psalm says: \"The Eternal One is my light and my salvation; whom shall I fear?\" What frightens you, and what reassures you?"
+    },
+    {
+      "root": "פרד",
+      "letters": [
+        17,
+        20,
+        4
+      ],
+      "meaning": "to part",
+      "example": "פרידה",
+      "exampleTranslit": "prida",
+      "exampleMeaning": "farewell",
+      "message": "From this root comes prida, farewell. Abraham says to Lot: \"Separate yourself from me: if you go left, I will go right,\" to keep the peace. From what do you need to part in peace?"
+    },
+    {
+      "root": "פרס",
+      "letters": [
+        17,
+        20,
+        15
+      ],
+      "meaning": "to share, to reward",
+      "example": "פרס",
+      "exampleTranslit": "pras",
+      "exampleMeaning": "prize",
+      "message": "From this root comes pras, a prize; the same verb means to break bread. Isaiah says: \"Share your bread with the hungry.\" What could you share?"
+    },
+    {
+      "root": "פרצ",
+      "letters": [
+        17,
+        20,
+        18
+      ],
+      "meaning": "to break through, to overflow",
+      "example": "פרצה",
+      "exampleTranslit": "pirtsa",
+      "exampleMeaning": "breach",
+      "message": "From this root comes pirtsa, a breach. Perez, ancestor of David, got his name by breaking through at his birth. God promises Jacob: \"You shall spread out to the west and to the east.\" Which breach could open a way for you?"
+    },
+    {
+      "root": "פשר",
+      "letters": [
+        17,
+        21,
+        20
+      ],
+      "meaning": "to interpret",
+      "example": "פשר",
+      "exampleTranslit": "pesher",
+      "exampleMeaning": "interpretation",
+      "message": "From this root comes pesher, interpretation. Ecclesiastes says: \"Who knows the meaning of things? A person's wisdom lights up their face.\" What meaning do you give to what you are living?"
+    },
+    {
+      "root": "פתר",
+      "letters": [
+        17,
+        22,
+        20
+      ],
+      "meaning": "to solve",
+      "example": "פתרון",
+      "exampleTranslit": "pitaron",
+      "exampleMeaning": "solution",
+      "message": "From this root comes pitaron, a solution, and also the interpretation of dreams. Joseph says: \"Do not interpretations belong to God?\" Which solution could come from beyond yourself?"
+    },
+    {
+      "root": "צבע",
+      "letters": [
+        18,
+        2,
+        16
+      ],
+      "meaning": "to dye",
+      "example": "צבע",
+      "exampleTranslit": "tseva",
+      "exampleMeaning": "color",
+      "message": "From this root comes tseva, color. The Talmud says the blue of the tzitzit thread recalls the sea, which recalls the sky, which recalls the throne of glory. What color is tinting your day?"
+    },
+    {
+      "root": "צומ",
+      "letters": [
+        18,
+        6,
+        13
+      ],
+      "meaning": "to fast",
+      "example": "צום",
+      "exampleTranslit": "tsom",
+      "exampleMeaning": "fast",
+      "message": "From this root comes tsom, fasting. Isaiah says: \"The fast I desire is to loosen the bonds of injustice.\" What could you refrain from in order to love better?"
+    },
+    {
+      "root": "צלח",
+      "letters": [
+        18,
+        12,
+        8
+      ],
+      "meaning": "to succeed",
+      "example": "הצלחה",
+      "exampleTranslit": "hatslaha",
+      "exampleMeaning": "success",
+      "message": "From this root comes hatslaha, success. Of Joseph, Genesis says: \"Whatever he did, the Eternal One made it succeed.\" What success are you truly seeking?"
+    },
+    {
+      "root": "צעד",
+      "letters": [
+        18,
+        16,
+        4
+      ],
+      "meaning": "to walk",
+      "example": "צעד",
+      "exampleTranslit": "tsa'ad",
+      "exampleMeaning": "step",
+      "message": "From this root comes tsaad, a step. Proverbs says: \"The human heart plans its way, but the Eternal One directs its steps.\" Which step are you ready to take?"
+    },
+    {
+      "root": "צער",
+      "letters": [
+        18,
+        16,
+        20
+      ],
+      "meaning": "to suffer",
+      "example": "צער",
+      "exampleTranslit": "tsa'ar",
+      "exampleMeaning": "sorrow",
+      "message": "From this root comes tsaar, sorrow. The Ethics of the Fathers says: \"According to the effort is the reward.\" Sorrow can hollow out a place for joy. What is your pain teaching you?"
+    },
+    {
+      "root": "צרפ",
+      "letters": [
+        18,
+        20,
+        17
+      ],
+      "meaning": "to refine, to combine",
+      "example": "צירוף",
+      "exampleTranslit": "tseruf",
+      "exampleMeaning": "combination",
+      "message": "From this root comes tseruf, combination: the Sefer Yetzirah teaches that the world was born of combinations of letters, like your draw. The psalm says the word of God is \"silver refined in a furnace.\" What is being refined in you?"
+    },
+    {
+      "root": "קבצ",
+      "letters": [
+        19,
+        2,
+        18
+      ],
+      "meaning": "to gather",
+      "example": "קיבוץ",
+      "exampleTranslit": "kibbuts",
+      "exampleMeaning": "ingathering",
+      "message": "From this root comes kibbutz, gathering, as in kibbutz galuyot, the ingathering of the exiles. Isaiah says: \"He gathers the lambs in His arms.\" What do you need to gather within yourself?"
+    },
+    {
+      "root": "קדמ",
+      "letters": [
+        19,
+        4,
+        13
+      ],
+      "meaning": "to precede",
+      "example": "קדמה",
+      "exampleTranslit": "kidma",
+      "exampleMeaning": "progress",
+      "message": "From this root come kidma, progress, and kedem, both the east and the days of old: to move forward is also to find the origin again. The prayer says: \"Renew our days as of old.\" Toward which origin do you want to move forward?"
+    },
+    {
+      "root": "קהל",
+      "letters": [
+        19,
+        5,
+        12
+      ],
+      "meaning": "to gather",
+      "example": "קהילה",
+      "exampleTranslit": "kehila",
+      "exampleMeaning": "community",
+      "message": "From this root come kehila, community, and Kohelet, Ecclesiastes, \"the one who gathers.\" Kohelet says: \"Two are better than one.\" To which community do you belong?"
+    },
+    {
+      "root": "קול",
+      "letters": [
+        19,
+        6,
+        12
+      ],
+      "meaning": "to make heard",
+      "example": "קול",
+      "exampleTranslit": "kol",
+      "exampleMeaning": "voice",
+      "message": "From this root comes kol, a voice. Elijah found God neither in the wind, nor in the earthquake, nor in the fire, but in \"a still, small voice.\" Which gentle voice speaks within you?"
+    },
+    {
+      "root": "קצר",
+      "letters": [
+        19,
+        18,
+        20
+      ],
+      "meaning": "to harvest",
+      "example": "קציר",
+      "exampleTranslit": "katsir",
+      "exampleMeaning": "harvest",
+      "message": "From this root comes katsir, the harvest. Hosea says: \"Sow in righteousness, reap in kindness.\" What is ready to be harvested in your life?"
+    },
+    {
+      "root": "קרנ",
+      "letters": [
+        19,
+        20,
+        14
+      ],
+      "meaning": "to shine",
+      "example": "קרן",
+      "exampleTranslit": "keren",
+      "exampleMeaning": "ray",
+      "message": "From this root comes keren, a ray and a horn. Coming down from Sinai, \"the skin of Moses' face was radiant.\" What makes your face shine?"
+    },
+    {
+      "root": "רבה",
+      "letters": [
+        20,
+        2,
+        5
+      ],
+      "meaning": "to multiply",
+      "example": "תרבות",
+      "exampleTranslit": "tarbut",
+      "exampleMeaning": "culture",
+      "message": "From this root come tarbut, culture, and rav, a master. A sage of the Talmud said: \"I learned much from my teachers, more from my companions, and most of all from my students.\" What grows in you by being shared?"
+    },
+    {
+      "root": "רגל",
+      "letters": [
+        20,
+        3,
+        12
+      ],
+      "meaning": "to walk",
+      "example": "רגל",
+      "exampleTranslit": "regel",
+      "exampleMeaning": "foot",
+      "message": "From this root comes regel, the foot; the three pilgrimage festivals are called the regalim. The psalm says: \"Your word is a lamp to my feet.\" Where are your feet carrying you?"
+    },
+    {
+      "root": "רדפ",
+      "letters": [
+        20,
+        4,
+        17
+      ],
+      "meaning": "to pursue",
+      "example": "רדיפה",
+      "exampleTranslit": "redifa",
+      "exampleMeaning": "pursuit",
+      "message": "From this root comes redifa, pursuit. Hillel said: \"Love peace and pursue peace.\" What are you pursuing, and what deserves your pursuit?"
+    },
+    {
+      "root": "רחק",
+      "letters": [
+        20,
+        8,
+        19
+      ],
+      "meaning": "to go far away",
+      "example": "מרחק",
+      "exampleTranslit": "merhak",
+      "exampleMeaning": "distance",
+      "message": "From this root comes merhak, distance. Isaiah says: \"Peace, peace to the far and to the near.\" From whom do you feel far, and how could you draw closer?"
+    },
+    {
+      "root": "רכב",
+      "letters": [
+        20,
+        11,
+        2
+      ],
+      "meaning": "to ride",
+      "example": "מרכבה",
+      "exampleTranslit": "merkava",
+      "exampleMeaning": "chariot",
+      "message": "From this root comes merkava, the divine chariot of Ezekiel's vision; Elijah went up to heaven in a chariot of fire. What could carry you higher?"
+    },
+    {
+      "root": "רמז",
+      "letters": [
+        20,
+        13,
+        7
+      ],
+      "meaning": "to hint",
+      "example": "רמז",
+      "exampleTranslit": "remez",
+      "exampleMeaning": "allusion",
+      "message": "From this root comes remez, the hint, the second level of meaning in a text, after the plain sense. Life also speaks through quiet signs. Which sign have you noticed lately?"
+    },
+    {
+      "root": "רננ",
+      "letters": [
+        20,
+        14,
+        14
+      ],
+      "meaning": "to sing for joy",
+      "example": "רינה",
+      "exampleTranslit": "rina",
+      "exampleMeaning": "song of joy",
+      "message": "From this root comes rina, a song of joy. The psalm says: \"Weeping may linger for the night, but joy comes in the morning.\" Which morning of joy are you waiting for?"
+    },
+    {
+      "root": "רשמ",
+      "letters": [
+        20,
+        21,
+        13
+      ],
+      "meaning": "to inscribe",
+      "example": "רושם",
+      "exampleTranslit": "roshem",
+      "exampleMeaning": "impression",
+      "message": "From this root comes roshem, an impression; Kabbalah speaks of the reshimu, the trace of light that remains when the light has withdrawn. What trace has a person or a moment left in you?"
+    },
+    {
+      "root": "שבח",
+      "letters": [
+        21,
+        2,
+        8
+      ],
+      "meaning": "to praise",
+      "example": "שבח",
+      "exampleTranslit": "shevah",
+      "exampleMeaning": "praise",
+      "message": "From this root comes shevah, praise. The psalm says: \"Praise the Eternal One, O Jerusalem!\" To praise is to recognize what is great. What could you praise today?"
+    },
+    {
+      "root": "שחק",
+      "letters": [
+        21,
+        8,
+        19
+      ],
+      "meaning": "to play, to laugh",
+      "example": "משחק",
+      "exampleTranslit": "mis'hak",
+      "exampleMeaning": "game",
+      "message": "From this root comes mis'hak, play. In Proverbs, Wisdom says: \"I was playing before Him at all times, playing in His inhabited world.\" What part of play is missing from your life?"
+    },
+    {
+      "root": "שחר",
+      "letters": [
+        21,
+        8,
+        20
+      ],
+      "meaning": "to seek, to watch for",
+      "example": "שחר",
+      "exampleTranslit": "shahar",
+      "exampleMeaning": "dawn",
+      "message": "From this root come shahar, dawn, and the verb to seek. Wisdom says: \"Those who seek me find me.\" What are you seeking from dawn on?"
+    },
+    {
+      "root": "שיח",
+      "letters": [
+        21,
+        10,
+        8
+      ],
+      "meaning": "to converse",
+      "example": "שיחה",
+      "exampleTranslit": "siha",
+      "exampleMeaning": "conversation",
+      "message": "From this root come siha, conversation, and siah, a shrub. Isaac \"went out to meditate in the field\": the Talmud sees in it the evening prayer. With whom, or with what, do you want to converse?"
+    },
+    {
+      "root": "שכל",
+      "letters": [
+        21,
+        11,
+        12
+      ],
+      "meaning": "to understand",
+      "example": "שכל",
+      "exampleTranslit": "sekhel",
+      "exampleMeaning": "intelligence",
+      "message": "From this root comes sekhel, intelligence. When Jacob blessed his grandsons, he crossed his hands \"knowingly.\" Which decision calls for your intelligence?"
+    },
+    {
+      "root": "שלג",
+      "letters": [
+        21,
+        12,
+        3
+      ],
+      "meaning": "to snow",
+      "example": "שלג",
+      "exampleTranslit": "sheleg",
+      "exampleMeaning": "snow",
+      "message": "From this root comes sheleg, snow. God asks Job: \"Have you entered the storehouses of the snow?\" The world has hidden treasures for those who know how to look. Which quiet treasure do you see?"
+    },
+    {
+      "root": "שמנ",
+      "letters": [
+        21,
+        13,
+        14
+      ],
+      "meaning": "to grow fat",
+      "example": "שמן",
+      "exampleTranslit": "shemen",
+      "exampleMeaning": "oil",
+      "message": "From this root comes shemen, oil; at Hanukkah, a little oil burned for eight days. The psalm says: \"Like the precious oil upon the head…\" Which small reserve could last longer than expected?"
+    },
+    {
+      "root": "שנה",
+      "letters": [
+        21,
+        14,
+        5
+      ],
+      "meaning": "to change, to repeat",
+      "example": "שנה",
+      "exampleTranslit": "shana",
+      "exampleMeaning": "year",
+      "message": "From this root come shana, the year, shinuy, change, and Mishna, repetition. A year comes back, and yet everything changes. What is changing in you from year to year?"
+    },
+    {
+      "root": "שקה",
+      "letters": [
+        21,
+        19,
+        5
+      ],
+      "meaning": "to give to drink",
+      "example": "משקה",
+      "exampleTranslit": "mashke",
+      "exampleMeaning": "drink",
+      "message": "From this root comes mashke, a drink. Rebecca gave water to Abraham's servant, and to his camels too. Whom could you give to drink?"
+    },
+    {
+      "root": "שקל",
+      "letters": [
+        21,
+        19,
+        12
+      ],
+      "meaning": "to weigh",
+      "example": "משקל",
+      "exampleTranslit": "mishkal",
+      "exampleMeaning": "weight",
+      "message": "From this root come mishkal, weight, and shekel, the coin. The Ethics of the Fathers says: \"Judge every person on the scale of merit.\" How do you weigh others, and yourself?"
+    },
+    {
+      "root": "שרת",
+      "letters": [
+        21,
+        20,
+        22
+      ],
+      "meaning": "to serve",
+      "example": "שירות",
+      "exampleTranslit": "sherut",
+      "exampleMeaning": "service",
+      "message": "From this root comes sherut, service. Joshua was \"the servant of Moses\" before succeeding him. Serving prepares one to lead. Whom do you serve?"
+    },
+    {
+      "root": "תמה",
+      "letters": [
+        22,
+        13,
+        5
+      ],
+      "meaning": "to wonder",
+      "example": "תמיהה",
+      "exampleTranslit": "temiha",
+      "exampleMeaning": "astonishment",
+      "message": "From this root comes temiha, astonishment. Rabbi Abraham Heschel placed wonder at the heart of the life of faith. What still amazes you?"
+    },
+    {
+      "root": "תמכ",
+      "letters": [
+        22,
+        13,
+        11
+      ],
+      "meaning": "to support",
+      "example": "תמיכה",
+      "exampleTranslit": "tmikha",
+      "exampleMeaning": "support",
+      "message": "From this root comes tmikha, support. Proverbs says of wisdom: \"She is a tree of life to those who take hold of her, and happy are those who support her.\" Whom do you support, and who supports you?"
+    }
+  ]
+}

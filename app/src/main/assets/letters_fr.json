@@ -1,0 +1,642 @@
+{
+  "letters": [
+    {
+      "id": 1,
+      "char": "א",
+      "name": "Aleph",
+      "value": 1,
+      "group": "mother",
+      "pictogram": "Le bœuf",
+      "keywords": [
+        "commencement",
+        "souffle",
+        "unité"
+      ],
+      "symbolism": "Aleph est la première lettre de l'alphabet, et pourtant elle ne se prononce pas : c'est un souffle silencieux. Son nom évoque le bœuf, symbole de force tranquille et de maître. Sa forme est faite de deux Yod reliés par un Vav, comme un lien entre le haut et le bas. Selon un midrash, Aleph se plaignit de ne pas ouvrir la Torah, qui commence par Beth. Elle reçut alors l'honneur d'ouvrir les Dix Paroles : « Anokhi », « Je suis ».",
+      "message": "Aleph vous invite à revenir à l'essentiel, avant les mots et avant les projets. Tout commence par un souffle. Ce qui doit naître en vous n'a pas besoin de bruit pour exister. Prenez le temps de sentir ce qui est un en vous, ce qui ne se divise pas. Votre force, aujourd'hui, est une force calme.",
+      "question": "Qu'est-ce qui, en moi, cherche à commencer ?",
+      "themes": {
+        "love": "Aleph est un souffle silencieux, et elle vous rappelle que l'amour ne passe pas toujours par les mots. Dans vos relations, la vraie présence naît souvent d'une écoute tranquille, sans chercher à convaincre ni à répondre trop vite. Si un lien vous semble fragile, revenez à ce qui l'a fait commencer : un regard, une confiance, un premier élan. Aleph est faite de deux Yod reliés par un trait : deux êtres peuvent rester eux-mêmes tout en étant unis. Offrez aujourd'hui votre présence plutôt que vos explications. Le calme que vous apportez peut apaiser plus que de longs discours.",
+        "work": "Aleph ouvre l'alphabet : c'est la lettre des commencements. Une idée, un projet ou un changement cherche peut-être à naître en vous, même s'il est encore discret. Ne le forcez pas, et ne cherchez pas à tout prévoir dès maintenant. Comme le bœuf de son image d'origine, avancez avec une force patiente plutôt qu'avec précipitation. Un premier pas modeste vaut mieux qu'un grand plan qui ne démarre jamais. Demandez-vous ce qui est vraiment essentiel dans ce que vous entreprenez, et commencez par là.",
+        "wellbeing": "Aleph est un souffle, et votre souffle est votre premier allié. Quand la journée vous disperse, quelques respirations lentes peuvent suffire à vous rassembler. Prenez un moment pour sentir l'air entrer et sortir, sans rien chercher à changer. La force d'Aleph est une force tranquille : elle ne s'épuise pas dans l'agitation. Accordez-vous des pauses, même courtes, pour revenir à vous. Votre énergie se reconstruit dans le calme plus que dans l'effort.",
+        "spiritual": "Aleph a pour valeur 1, et elle rappelle l'unité qui se cache derrière toute chose. Elle ne se prononce pas : elle est le silence d'où naissent toutes les paroles. C'est par elle que commencent les Dix Paroles, avec « Anokhi », « Je suis ». Sur votre chemin, cherchez ce qui, en vous, reste entier au-delà des pensées qui passent. Le silence n'est pas un vide, c'est une présence. Aujourd'hui, laissez un moment de silence devenir une prière, ou simplement une écoute."
+      },
+      "meditation": {
+        "intention": "Tout commence dans le silence.",
+        "guide": "Aleph est un souffle avant toute parole. Pendant cette méditation, laissez simplement l'air entrer et sortir, sans rien forcer. À chaque inspiration, accueillez le silence d'Aleph."
+      },
+      "image": "card_01_aleph",
+      "symbol": "symbol_01_aleph",
+      "symbolWidth": 0.54
+    },
+    {
+      "id": 2,
+      "char": "ב",
+      "name": "Beth",
+      "value": 2,
+      "group": "double",
+      "pictogram": "La maison",
+      "keywords": [
+        "accueil",
+        "bénédiction",
+        "demeure"
+      ],
+      "symbolism": "Beth signifie « maison », et sa forme ressemble à une demeure fermée sur trois côtés et ouverte vers l'avant. C'est par Beth que commence la Torah : « Bereshit », « Au commencement ». Un midrash explique que cette forme invite à ne pas se perdre en spéculations sur ce qui est avant ou au-dessus, mais à regarder devant soi, vers le monde à construire. Beth est aussi la première lettre de « berakha », la bénédiction. Avec elle commence la dualité : après l'Un d'Aleph vient le deux, l'espace où l'on peut accueillir l'autre.",
+      "message": "Beth vous parle de votre maison intérieure. Avant d'aller vers les autres, demandez-vous si vous habitez vraiment votre propre vie. Une maison n'est pas faite pour être fermée : elle protège, mais elle s'ouvre aussi pour accueillir. Peut-être est-ce le moment de rendre votre espace plus vivant, plus chaleureux, plus vrai. Ce que vous accueillez aujourd'hui avec bienveillance deviendra une bénédiction.",
+      "question": "Qu'ai-je envie d'accueillir dans ma vie ?",
+      "themes": {
+        "love": "Beth est la maison, et elle vous parle du foyer que vous construisez avec les autres. Une relation a besoin d'un lieu sûr, où chacun peut se poser sans crainte d'être jugé. Demandez-vous si votre cœur est une maison ouverte ou une forteresse. Beth est ouverte vers l'avant : elle invite à regarder ensemble dans la même direction, plutôt qu'à ressasser le passé. Un geste simple d'hospitalité, un repas partagé, un moment d'attention peuvent renforcer un lien. Faites de votre présence un abri pour ceux que vous aimez.",
+        "work": "Beth commence la Torah : elle est la lettre de la construction. Dans vos projets, c'est le moment de poser des fondations solides plutôt que de chercher des résultats rapides. Une maison se bâtit pierre après pierre, et chaque étape compte. Regardez votre organisation, votre espace de travail, vos habitudes : sont-ils un vrai soutien pour vous ? Beth invite aussi à travailler avec d'autres, car le deux est le nombre du partenariat. Un projet solide est un projet où chacun trouve sa place.",
+        "wellbeing": "Beth vous invite à prendre soin de votre demeure, la plus proche de toutes : votre corps et votre lieu de vie. Un espace rangé, lumineux et calme aide souvent l'esprit à s'apaiser. Offrez-vous un coin rien qu'à vous, où vous pouvez vous reposer vraiment. Beth protège sur trois côtés : sachez vous préserver de ce qui vous fatigue inutilement. Mais elle reste ouverte d'un côté : gardez aussi la porte ouverte à ce qui vous fait du bien. Votre équilibre se construit chez vous, jour après jour.",
+        "spiritual": "Beth est la première lettre de la Torah et de la bénédiction. Elle rappelle que le monde a été créé pour être une demeure, un lieu où le divin peut habiter. Selon la tradition, chaque personne peut devenir à son tour une maison pour la présence divine. Sur votre chemin, demandez-vous quelle place vous faites au sacré dans votre vie de tous les jours. Une prière, un instant de gratitude, une bénédiction sur un repas peuvent transformer un geste ordinaire. Faites de votre vie une maison bénie."
+      },
+      "meditation": {
+        "intention": "Je fais de mon cœur une maison ouverte.",
+        "guide": "Beth est la maison qui protège et qui accueille. Imaginez un lieu intérieur calme et lumineux, où vous êtes en sécurité. À chaque inspiration, entrez dans cette maison ; à chaque expiration, ouvrez-en doucement la porte."
+      },
+      "image": "card_02_beth",
+      "symbol": "symbol_02_beth",
+      "symbolWidth": 0.76
+    },
+    {
+      "id": 3,
+      "char": "ג",
+      "name": "Guimel",
+      "value": 3,
+      "group": "double",
+      "pictogram": "Le chameau",
+      "keywords": [
+        "générosité",
+        "voyage",
+        "don"
+      ],
+      "symbolism": "Guimel évoque le chameau, l'animal qui traverse le désert en portant ce qui est précieux. Son nom est proche de « gomel », celui qui fait du bien, qui donne. Le Talmud raconte que Guimel se tourne vers la lettre suivante, Daleth, dont le nom évoque le pauvre, pour lui venir en aide : la petite jambe de Guimel avance vers elle. Guimel est ainsi la lettre de la bonté active, celle qui ne reste pas immobile mais se met en marche. Avec le nombre trois, elle apporte l'équilibre et le mouvement.",
+      "message": "Guimel vous met en marche. Quelqu'un, près de vous, a peut-être besoin de ce que vous pouvez offrir : un temps, une parole, un coup de main. Donner n'appauvrit pas ; comme le chameau, vous portez des réserves que vous ne soupçonnez pas. C'est aussi un temps de voyage, extérieur ou intérieur : n'ayez pas peur de traverser votre désert. Ce que vous donnez avec le cœur reviendra vers vous sous une autre forme.",
+      "question": "Vers qui mes pas devraient-ils se tourner aujourd'hui ?",
+      "themes": {
+        "love": "Guimel est la lettre qui se tourne vers l'autre pour lui donner. Dans vos relations, elle vous invite à faire le premier pas, sans attendre que l'autre vienne à vous. Un geste de générosité, même petit, peut réchauffer un lien refroidi. Mais donner vraiment, c'est aussi respecter le rythme de l'autre, comme le chameau qui avance à son pas. Demandez-vous ce dont la personne que vous aimez a réellement besoin, et pas seulement ce que vous avez envie d'offrir. L'amour grandit dans les gestes concrets.",
+        "work": "Guimel est le chameau qui traverse le désert : c'est la lettre de l'endurance. Votre projet traverse peut-être une période sèche, où les résultats tardent. Gardez vos réserves, avancez régulièrement, et ne vous découragez pas. Guimel rappelle aussi que la réussite se partage : aider un collègue, transmettre ce que vous savez, soutenir quelqu'un qui débute peut ouvrir des portes inattendues. Le chemin est long, mais chaque pas vous rapproche de l'oasis.",
+        "wellbeing": "Guimel est la lettre du mouvement : elle vous invite à vous mettre en marche. Une promenade, même courte, peut faire circuler l'énergie et alléger l'esprit. Comme le chameau, apprenez à gérer vos réserves : ne vous épuisez pas d'un coup, avancez à votre rythme. Le don fait aussi du bien à celui qui donne : un service rendu, un sourire offert nourrissent la joie intérieure. Prenez soin de vous pour pouvoir continuer à prendre soin des autres. L'équilibre vient du mouvement juste.",
+        "spiritual": "Guimel court vers Daleth pour l'aider : la tradition y voit le chemin de la bonté, qui est déjà une prière. Sur votre route spirituelle, Guimel rappelle que la foi se vit avec les pieds autant qu'avec le cœur. Chaque acte de bonté est une manière de rendre le monde plus habitable pour le divin. Le chameau traverse le désert, comme le peuple hébreu l'a traversé pour se trouver lui-même. Votre désert intérieur n'est pas un échec : c'est un passage. Avancez, et laissez la générosité éclairer votre marche."
+      },
+      "meditation": {
+        "intention": "Ce que je donne me met en chemin.",
+        "guide": "Guimel est la lettre qui se met en marche vers l'autre. Pendant cette méditation, pensez à une personne qui a besoin de bienveillance. À chaque expiration, envoyez-lui intérieurement une pensée de paix."
+      },
+      "image": "card_03_guimel",
+      "symbol": "symbol_03_guimel",
+      "symbolWidth": 0.84
+    },
+    {
+      "id": 4,
+      "char": "ד",
+      "name": "Daleth",
+      "value": 4,
+      "group": "double",
+      "pictogram": "La porte",
+      "keywords": [
+        "passage",
+        "humilité",
+        "ouverture"
+      ],
+      "symbolism": "Daleth est la porte : son nom est proche de « delet », qui veut dire porte, et sa forme rappelle un montant et un linteau. Son nom évoque aussi « dal », le pauvre, l'humble, celui qui reçoit. Dans le Talmud, Guimel court vers Daleth pour lui donner : Daleth est celui qui accueille le don. La porte est le lieu du passage, entre le dedans et le dehors, entre l'ancien et le nouveau. Avec le nombre quatre, Daleth évoque aussi les quatre directions et la stabilité.",
+      "message": "Daleth vous place devant une porte. Une étape se termine, une autre peut commencer, mais c'est à vous de franchir le seuil. Pour passer une porte, il faut parfois baisser un peu la tête : l'humilité ouvre plus de chemins que l'orgueil. Acceptez aussi de recevoir, sans vous sentir diminué : demander de l'aide est une force. Ce qui se trouve derrière la porte n'est pas encore visible, mais le passage est ouvert.",
+      "question": "Quelle porte suis-je prêt à franchir ?",
+      "themes": {
+        "love": "Daleth est la porte, et elle vous demande si votre cœur est ouvert ou fermé. Dans vos relations, il y a peut-être une porte que vous n'osez pas pousser : une conversation, une réconciliation, un aveu. Daleth est aussi l'humble qui reçoit : laissez-vous aimer sans tout contrôler. Parfois, accepter l'aide ou la tendresse de l'autre demande plus de courage que de donner. Une porte entrouverte suffit pour que la lumière passe. Faites aujourd'hui un petit geste d'ouverture.",
+        "work": "Daleth annonce un passage dans votre vie professionnelle ou dans vos projets. Une opportunité se présente peut-être, mais elle demande de quitter une situation connue. Prenez le temps d'observer ce qui se trouve derrière la porte avant de la franchir, sans pour autant rester bloqué sur le seuil. Daleth vous invite aussi à l'humilité : écouter un conseil, reconnaître ce que vous ne savez pas encore. Les portes s'ouvrent souvent à ceux qui savent demander. Le quatre de Daleth vous apporte une base stable pour avancer.",
+        "wellbeing": "Daleth est la porte entre le dehors et le dedans. Prenez soin de ce que vous laissez entrer en vous : les nouvelles, les bruits, les pensées inquiètes. Vous avez le droit de fermer doucement la porte quand vous avez besoin de calme. Mais n'oubliez pas de l'ouvrir aussi à l'air frais, à la nature, aux personnes qui vous font du bien. Un moment de transition, comme passer d'une activité à une autre, mérite une respiration consciente. Votre équilibre se joue sur le seuil.",
+        "spiritual": "Daleth est la porte, et la tradition parle souvent des portes de la prière et des portes du cœur. Elle est aussi l'humble, celui qui sait qu'il ne possède rien par lui-même et qui reçoit tout comme un don. Sur votre chemin, Daleth vous invite à l'humilité, qui n'est pas se rabaisser mais se rendre disponible. Celui qui se fait petit devient capable de recevoir beaucoup. Une porte s'ouvre peut-être en vous : accueillez ce qui vient, sans chercher à tout comprendre. Le passage lui-même est déjà un chemin."
+      },
+      "meditation": {
+        "intention": "Je me rends disponible à ce qui vient.",
+        "guide": "Daleth est une porte ouverte. Imaginez-vous debout sur un seuil, dans une lumière douce. À chaque inspiration, accueillez ce qui vient ; à chaque expiration, laissez derrière vous ce qui doit partir."
+      },
+      "image": "card_04_daleth",
+      "symbol": "symbol_04_daleth",
+      "symbolWidth": 0.54
+    },
+    {
+      "id": 5,
+      "char": "ה",
+      "name": "Hé",
+      "value": 5,
+      "group": "simple",
+      "pictogram": "L'homme aux bras levés",
+      "keywords": [
+        "souffle",
+        "révélation",
+        "renouveau"
+      ],
+      "symbolism": "Dans l'écriture la plus ancienne, Hé représente un homme qui lève les bras, comme pour appeler ou se réjouir ; on y voit aussi une fenêtre. Hé est un souffle léger, presque une respiration. C'est la lettre qu'Abram et Saraï reçurent dans leur nom pour devenir Abraham et Sarah, signe d'une vie nouvelle. Elle apparaît deux fois dans le Nom divin de quatre lettres. Selon le Talmud, ce monde a été créé avec Hé : sa forme est ouverte en bas, et une petite ouverture en haut permet toujours de revenir.",
+      "message": "Hé vous apporte un souffle nouveau. Quelque chose en vous peut changer de nom, changer de visage, comme Abram devenu Abraham. Ne vous croyez jamais enfermé dans ce que vous avez été : il y a toujours une ouverture, même petite, pour revenir et recommencer. Levez les yeux, levez les bras : la joie est permise. Ce qui semblait fermé peut laisser passer la lumière, comme une fenêtre.",
+      "question": "Quel souffle nouveau veut entrer dans ma vie ?",
+      "themes": {
+        "love": "Hé est le souffle qui a renouvelé le nom d'Abraham et de Sarah, un couple qui a reçu ensemble une vie nouvelle. Dans vos relations, cette lettre vous invite au renouveau : redécouvrir la personne que vous croyez connaître par cœur. Un lien peut se transformer sans se briser. Si une blessure existe, souvenez-vous que Hé laisse toujours une ouverture pour revenir. Un mot sincère, un regard neuf, un projet commun peuvent ranimer la flamme. Laissez entrer un peu d'air frais dans votre relation.",
+        "work": "Hé est une fenêtre ouverte : elle vous invite à regarder vos projets sous un autre angle. Peut-être êtes-vous resté trop longtemps dans une manière de faire qui ne vous convient plus. Un changement de méthode, d'organisation ou même d'orientation peut redonner du souffle à votre activité. Comme Abram devenu Abraham, vous pouvez donner un nouveau nom à ce que vous faites. N'ayez pas peur de reconnaître une erreur : il y a toujours une ouverture pour corriger le cap. La créativité naît de cet espace libre.",
+        "wellbeing": "Hé se prononce comme un simple souffle : c'est la lettre de la respiration. Quand vous vous sentez à l'étroit, ouvrez une fenêtre, au sens propre comme au sens figuré. Sortez, respirez, regardez le ciel. L'homme aux bras levés de son image ancienne vous invite à étirer votre corps, à vous déployer. Laissez aussi la joie avoir sa place, même dans les journées ordinaires. Un souffle renouvelé suffit parfois à changer toute une journée.",
+        "spiritual": "Hé apparaît deux fois dans le Nom divin, et la tradition dit que le monde a été créé avec elle. Sa forme a une large ouverture en bas et une petite ouverture en haut : on peut tomber, mais il reste toujours un passage pour remonter. C'est la lettre du retour, de la « teshouva », le chemin qui ramène vers soi et vers Dieu. Sur votre route spirituelle, aucune chute n'est définitive. Levez les bras comme l'homme de son image ancienne, dans un geste de prière ou de louange. Le souffle divin vous traverse à chaque respiration."
+      },
+      "meditation": {
+        "intention": "Il y a toujours une ouverture pour revenir.",
+        "guide": "Hé est un souffle léger, comme une respiration. Pendant cette méditation, laissez l'expiration devenir un long « haaa » silencieux. Sentez à chaque souffle qu'une fenêtre s'ouvre en vous."
+      },
+      "image": "card_05_he",
+      "symbol": "symbol_05_he",
+      "symbolWidth": 0.7
+    },
+    {
+      "id": 6,
+      "char": "ו",
+      "name": "Vav",
+      "value": 6,
+      "group": "simple",
+      "pictogram": "Le crochet",
+      "keywords": [
+        "lien",
+        "continuité",
+        "relation"
+      ],
+      "symbolism": "Vav est le crochet, le clou qui relie et qui tient. Dans la Torah, les « vav » sont les crochets qui attachaient les rideaux aux colonnes du Tabernacle. En hébreu, Vav veut aussi dire « et » : c'est la lettre qui relie les mots, les idées et les êtres. Sa forme est une ligne droite qui descend, comme un rayon qui relie le ciel et la terre. Son nombre, six, rappelle les six jours de la création et le sixième jour, celui où l'être humain fut créé.",
+      "message": "Vav vous rappelle que rien n'existe seul. Votre vie est faite de liens : avec les autres, avec votre histoire, avec ce qui vous dépasse. Peut-être est-ce le moment de relier ce qui était séparé, de recoudre ce qui s'était déchiré. Comme un crochet, vous pouvez être celui qui tient ensemble. Un simple « et » peut changer une phrase ; un simple geste peut changer une relation.",
+      "question": "Qu'ai-je besoin de relier dans ma vie ?",
+      "themes": {
+        "love": "Vav est le « et » qui relie deux mots, et elle vous parle du lien entre deux personnes. Dans vos relations, elle vous invite à tisser des ponts plutôt qu'à creuser des distances. Un lien solide se construit dans la continuité : de petits gestes répétés, des promesses tenues, une présence fidèle. Si un lien s'est distendu, Vav vous invite à faire le geste qui raccroche. Vous pouvez aussi être celui qui relie les autres entre eux, dans votre famille ou votre entourage. L'amour est un fil qu'on tisse chaque jour.",
+        "work": "Vav est le crochet qui tient les rideaux du Tabernacle : c'est la lettre de ce qui relie et de ce qui soutient. Dans vos projets, elle vous invite à faire le lien entre les différentes parties, entre les personnes, entre les idées. Vous avez peut-être un rôle de médiateur à jouer, de passeur entre deux mondes. Vav rappelle aussi la continuité : un travail régulier vaut mieux que de grands efforts sans suite. Les connexions que vous créez aujourd'hui porteront leurs fruits demain. Reliez, et votre projet tiendra debout.",
+        "wellbeing": "Vav est une ligne droite qui relie le haut et le bas. Elle vous invite à retrouver votre axe : vous tenir droit, sentir vos pieds sur le sol et votre tête vers le ciel. Une bonne posture, quelques étirements, une marche attentive peuvent vous aider à vous sentir aligné. Vav parle aussi de continuité : de bonnes habitudes, même modestes, construisent un équilibre durable. Reliez votre corps et votre esprit en prêtant attention à ce que vous ressentez. Vous êtes un lien vivant entre la terre et le ciel.",
+        "spiritual": "Vav est la ligne qui descend du ciel vers la terre, comme un rayon de lumière. Elle rappelle que le divin n'est pas lointain : il y a un lien, un fil, entre le haut et le bas. Le sixième jour, l'être humain a été créé pour être ce lien vivant entre la matière et l'esprit. Sur votre chemin, Vav vous invite à relier votre vie quotidienne à ce qui lui donne sens. La prière, la gratitude, un acte juste sont autant de crochets qui attachent la terre au ciel. Soyez vous-même le « et » entre deux mondes."
+      },
+      "meditation": {
+        "intention": "Je suis un lien entre la terre et le ciel.",
+        "guide": "Vav est une ligne droite qui relie le haut et le bas. Asseyez-vous le dos droit, les pieds posés au sol. À chaque inspiration, sentez une lumière descendre du ciel ; à chaque expiration, laissez-la s'enraciner dans la terre."
+      },
+      "image": "card_06_vav",
+      "symbol": "symbol_06_vav",
+      "symbolWidth": 0.54
+    },
+    {
+      "id": 7,
+      "char": "ז",
+      "name": "Zayin",
+      "value": 7,
+      "group": "simple",
+      "pictogram": "L'épée",
+      "keywords": [
+        "discernement",
+        "repos",
+        "accomplissement"
+      ],
+      "symbolism": "Zayin signifie « arme » : son image ancienne est celle d'une épée ou d'un outil tranchant. Sa forme ressemble à un Vav qui porte une couronne, comme un lien qui aurait reçu sa dignité. Son nombre, sept, est celui du Shabbat, le septième jour, où la création s'achève et se repose. Zayin évoque ainsi deux choses qui semblent opposées : l'épée qui tranche et le repos qui apaise. Mais trancher, c'est aussi choisir, et le vrai repos vient souvent après une décision claire.",
+      "message": "Zayin vous invite à trancher. Une hésitation vous fatigue peut-être depuis trop longtemps : il est temps de choisir, avec douceur mais avec clarté. Couper ce qui n'a plus lieu d'être n'est pas de la violence, c'est un acte de vérité. Et une fois la décision prise, accordez-vous le repos, comme le septième jour. Ce qui est accompli n'a plus besoin de vous retenir.",
+      "question": "Quelle décision m'apporterait la paix ?",
+      "themes": {
+        "love": "Zayin est l'épée du discernement, et elle vous invite à la clarté dans vos relations. Peut-être y a-t-il un non-dit, une ambiguïté, une situation qui traîne et qui vous pèse. Dire les choses avec franchise et avec tendresse peut libérer l'un et l'autre. Zayin vous apprend aussi à poser des limites justes : aimer ne veut pas dire tout accepter. Mais son nombre est celui du Shabbat : après la clarté vient la paix. Offrez-vous, avec ceux que vous aimez, un vrai temps de repos partagé, sans écrans ni soucis.",
+        "work": "Zayin est un outil tranchant : dans vos projets, elle vous invite à faire des choix. Vous ne pouvez pas tout mener de front ; certaines tâches, certains engagements méritent d'être abandonnés pour que l'essentiel avance. Décidez de vos priorités, puis tenez-vous-y. Le sept de Zayin rappelle aussi qu'un travail accompli mérite une pause. Ne laissez pas l'activité dévorer votre temps de repos : c'est souvent dans le calme que viennent les meilleures idées. Savoir s'arrêter fait partie du travail bien fait.",
+        "wellbeing": "Zayin porte le nombre sept, celui du jour de repos. Elle vous rappelle que le corps et l'esprit ont besoin de temps d'arrêt réguliers, pas seulement quand ils sont épuisés. Prévoyez dans votre semaine un moment rien qu'à vous, sacré comme un Shabbat. Zayin est aussi l'épée qui tranche : osez couper ce qui vous épuise inutilement, une habitude, une sollicitation, une inquiétude ressassée. Le repos n'est pas une perte de temps, c'est ce qui vous permet de durer. Votre énergie renaît dans le calme.",
+        "spiritual": "Zayin porte la couronne et le nombre sept, celui du Shabbat. La tradition voit dans le septième jour un temps sanctifié, où l'on cesse de faire pour simplement être. Sur votre chemin spirituel, Zayin vous invite à faire de la place à ce temps sacré, quelle que soit sa forme : une prière, un silence, une journée plus lente. Elle est aussi l'épée qui sépare le vrai du faux, l'essentiel de l'accessoire. Discerner est un acte spirituel. Laissez tomber ce qui vous éloigne de vous-même, et goûtez le repos de l'âme."
+      },
+      "meditation": {
+        "intention": "Je choisis, puis je me repose.",
+        "guide": "Zayin est l'épée qui tranche et le repos du septième jour. Pendant cette méditation, laissez chaque expiration couper un souci, une tension. Puis, dans les dernières minutes, ne faites plus rien : reposez-vous simplement."
+      },
+      "image": "card_07_zayin",
+      "symbol": "symbol_07_zayin",
+      "symbolWidth": 0.76
+    },
+    {
+      "id": 8,
+      "char": "ח",
+      "name": "Heth",
+      "value": 8,
+      "group": "simple",
+      "pictogram": "L'enclos",
+      "keywords": [
+        "vie",
+        "protection",
+        "dépassement"
+      ],
+      "symbolism": "Heth représente un enclos, une clôture qui protège ce qui est à l'intérieur. Sa forme ressemble à deux piliers reliés par un toit, comme une porte d'entrée ou un abri. Heth ouvre le mot « hayim », la vie, et le mot « hen », la grâce. Son nombre, huit, vient après le sept de la création : il évoque ce qui dépasse la nature, un nouveau commencement au-delà du cycle. Dans la tradition, la circoncision a lieu le huitième jour, et la fête de Hanoukka dure huit jours de lumière.",
+      "message": "Heth vous parle de la vie qui a besoin d'être protégée pour grandir. Comme un jardin entouré d'une clôture, ce qui est précieux en vous mérite un espace sûr. Ne vous sentez pas coupable de préserver votre énergie et votre intimité. Mais Heth porte aussi le nombre huit : au-delà de la protection, il y a un dépassement possible. Vous êtes capable d'aller plus loin que ce que vous imaginez, et la grâce vous accompagne.",
+      "question": "Qu'est-ce qui, en moi, a besoin d'être protégé pour grandir ?",
+      "themes": {
+        "love": "Heth est l'enclos qui protège, et elle vous parle de l'intimité dans vos relations. Un amour a besoin d'un espace à lui, préservé du regard et des jugements extérieurs. Prenez soin de ce lien comme d'un jardin : arrosez-le, protégez-le des intempéries. Heth ouvre aussi le mot « hen », la grâce : laissez la douceur et la gratitude circuler entre vous. Mais un enclos trop fermé étouffe : gardez une porte ouverte pour que chacun puisse respirer. L'amour vivant est à la fois un abri et un espace de liberté.",
+        "work": "Heth porte le nombre huit, celui du dépassement. Dans vos projets, elle vous invite à aller au-delà de ce que vous faisiez jusque-là, à oser un pas de plus. Mais pour grandir, une idée a d'abord besoin d'être protégée : ne la livrez pas trop tôt aux critiques, laissez-la mûrir. Délimitez votre temps et votre espace de travail pour vous concentrer sur l'essentiel. Une bonne organisation est comme une clôture : elle permet à ce qui est à l'intérieur de pousser librement. Le moment venu, ouvrez la porte et montrez ce que vous avez construit.",
+        "wellbeing": "Heth ouvre le mot « hayim », la vie. Elle vous invite à prendre soin de votre vitalité en la protégeant. Apprenez à dire non à ce qui vous vide, et à créer autour de vous un espace de calme et de sécurité. Votre corps a ses limites, et les respecter est une forme de sagesse. Mais Heth est aussi le huit, le nombre qui dépasse le cycle ordinaire : un petit défi, une activité nouvelle peuvent vous redonner de l'élan. Protégez votre énergie, puis laissez-la s'épanouir.",
+        "spiritual": "Heth est la lettre de la vie et de la grâce, deux dons que l'on ne fabrique pas mais que l'on reçoit. Son nombre, huit, évoque dans la tradition ce qui est au-delà de la nature : après les sept jours de la création vient un huitième qui ouvre sur l'infini. Les huit jours de Hanoukka rappellent une petite lumière qui a duré bien plus que prévu. Sur votre chemin, Heth vous invite à croire que la grâce peut agir au-delà de vos forces. Protégez la flamme intérieure, même petite. Elle peut éclairer bien plus longtemps que vous ne le pensez."
+      },
+      "meditation": {
+        "intention": "La vie en moi est protégée et grandit.",
+        "guide": "Heth est un enclos protecteur. Imaginez autour de vous un cercle de lumière douce, qui vous garde en sécurité. À chaque inspiration, sentez la vie grandir à l'intérieur de ce cercle."
+      },
+      "image": "card_08_heth",
+      "symbol": "symbol_08_heth",
+      "symbolWidth": 0.6
+    },
+    {
+      "id": 9,
+      "char": "ט",
+      "name": "Teth",
+      "value": 9,
+      "group": "simple",
+      "pictogram": "Le panier",
+      "keywords": [
+        "bonté cachée",
+        "gestation",
+        "patience"
+      ],
+      "symbolism": "Teth est souvent associée à un panier, ou à un serpent enroulé sur lui-même. Sa forme est tournée vers l'intérieur, comme un récipient qui garde un trésor caché. Teth apparaît pour la première fois dans la Torah dans le mot « tov », bon : « Dieu vit que la lumière était bonne. » Son nombre, neuf, évoque les neuf mois de la grossesse, le temps où la vie se forme dans le secret. Teth est ainsi la lettre de la bonté cachée, qui travaille en silence avant de se révéler.",
+      "message": "Teth vous parle d'un bien qui grandit en secret. Ce que vous vivez en ce moment n'a peut-être pas encore de sens visible, mais quelque chose de bon se prépare. Comme un enfant dans le ventre de sa mère, certaines choses ont besoin de temps et d'obscurité pour se former. Soyez patient avec vous-même et avec la vie. Le bien caché finit toujours par se révéler.",
+      "question": "Quel bien se prépare en moi sans que je le voie encore ?",
+      "themes": {
+        "love": "Teth est la bonté cachée, et elle vous invite à regarder ce qui est bon chez l'autre, même quand ce n'est pas visible au premier regard. Dans une relation, il y a des trésors qui ne se montrent qu'avec le temps et la confiance. Si un lien traverse une période difficile, Teth vous rappelle que le bien peut être en gestation, même dans l'épreuve. Ne jugez pas trop vite. Laissez à l'amour le temps de mûrir, comme les neuf mois d'une naissance. La patience est une forme profonde de tendresse.",
+        "work": "Teth porte le nombre neuf, celui de la gestation. Dans vos projets, elle vous dit que le temps de la maturation n'est pas du temps perdu. Vous travaillez peut-être sur quelque chose dont les fruits ne sont pas encore visibles. Continuez, même si les résultats tardent : le bien se construit souvent en silence. Teth vous invite aussi à reconnaître ce qui est déjà bon dans ce que vous faites, au lieu de ne voir que ce qui manque. Votre travail porte peut-être plus de fruits que vous ne le croyez.",
+        "wellbeing": "Teth est un récipient tourné vers l'intérieur : elle vous invite à prendre soin de votre monde intérieur. Votre corps travaille sans cesse en silence pour vous maintenir en vie ; remerciez-le. Accordez-vous des moments de retrait, de lenteur, où rien n'est exigé de vous. Comme dans les neuf mois d'une grossesse, la régénération demande du temps. Ne vous jugez pas si vous avez besoin de ralentir. Le bien-être se construit doucement, de l'intérieur.",
+        "spiritual": "Teth est la lettre de « tov », le bien que Dieu voit dans la lumière dès le premier jour. La tradition y voit une bonté parfois cachée, enroulée sur elle-même comme un trésor dans un panier. Sur votre chemin spirituel, Teth vous invite à croire que le bien est présent, même quand vous ne le voyez pas. Les périodes d'obscurité peuvent être des temps de gestation pour l'âme. Ce qui germe dans le secret de votre cœur naîtra en son temps. Regardez le monde comme Dieu le regarde : et voyez que c'est bon."
+      },
+      "meditation": {
+        "intention": "Le bien grandit en moi, en silence.",
+        "guide": "Teth est un panier qui garde un trésor caché. Posez vos mains sur votre ventre et sentez la respiration le soulever doucement. Imaginez qu'un bien précieux grandit là, en silence, à chaque souffle."
+      },
+      "image": "card_09_teth",
+      "symbol": "symbol_09_teth",
+      "symbolWidth": 0.6
+    },
+    {
+      "id": 10,
+      "char": "י",
+      "name": "Yod",
+      "value": 10,
+      "group": "simple",
+      "pictogram": "La main",
+      "keywords": [
+        "étincelle",
+        "humilité",
+        "origine"
+      ],
+      "symbolism": "Yod vient de « yad », la main. C'est la plus petite des lettres, à peine un point suspendu, et pourtant toutes les autres lettres commencent par un trait qui lui ressemble. Yod est la première lettre du Nom divin de quatre lettres. Son nombre, dix, évoque les Dix Paroles et les dix sefirot, les dix lumières de l'Arbre de Vie. La tradition voit en Yod l'étincelle d'origine, le point d'où tout jaillit.",
+      "message": "Yod vous rappelle que les plus grandes choses commencent petites. Un geste, une parole, une décision minuscule peuvent changer le cours d'une vie. Ne méprisez pas ce qui vous semble insignifiant : c'est peut-être une étincelle. Vous avez entre les mains, comme le dit le nom de Yod, le pouvoir d'agir. Commencez par un petit point, et laissez-le grandir.",
+      "question": "Quel petit geste pourrait tout changer ?",
+      "themes": {
+        "love": "Yod est la plus petite lettre, et elle vous rappelle que l'amour vit dans les petites choses. Un mot doux, une attention, une main posée sur une épaule valent souvent plus que de grandes déclarations. Dans vos relations, prêtez attention aux détails : c'est là que l'autre se sent vu et aimé. Yod est aussi la main, celle qu'on tend ou qu'on prend. Tendez la main aujourd'hui à quelqu'un, au sens propre ou au sens figuré. Une petite étincelle peut rallumer un grand feu.",
+        "work": "Yod est le point d'où naissent toutes les lettres. Dans vos projets, elle vous invite à commencer par une petite étape concrète, sans attendre d'avoir tout planifié. Une grande réalisation est faite de mille petits gestes bien faits. Yod est aussi la main : le savoir-faire, le travail manuel, l'action concrète. Ne sous-estimez pas la valeur de ce que vous faites avec vos mains. La qualité se cache dans les détails, et c'est souvent elle qui fait la différence.",
+        "wellbeing": "Yod est un petit point, et elle vous invite aux petits changements plutôt qu'aux grandes résolutions. Un verre d'eau de plus, cinq minutes de marche, une respiration consciente : ces gestes minuscules, répétés, transforment une vie. Yod est aussi la main : prenez soin de vos mains, massez-les, sentez ce qu'elles touchent. Le bien-être n'est pas une montagne à gravir, mais une suite de petits pas. Commencez aujourd'hui par le plus petit. Il compte plus que vous ne le pensez.",
+        "spiritual": "Yod est la première lettre du Nom divin et le point d'où naissent toutes les autres lettres. La tradition y voit l'étincelle divine présente en chaque être, minuscule mais indestructible. Son nombre, dix, rappelle les Dix Paroles et les dix lumières de l'Arbre de Vie. Sur votre chemin, Yod vous invite à l'humilité : se faire petit pour laisser passer la lumière. Il n'est pas nécessaire d'être grand pour être habité par le divin. Votre étincelle intérieure est là, même quand vous ne la sentez pas."
+      },
+      "meditation": {
+        "intention": "Une étincelle de lumière vit en moi.",
+        "guide": "Yod est un point de lumière, la plus petite des lettres. Imaginez une minuscule étincelle au centre de votre poitrine. À chaque inspiration, elle brille un peu plus fort ; à chaque expiration, sa lumière se répand doucement."
+      },
+      "image": "card_10_yod",
+      "symbol": "symbol_10_yod",
+      "symbolWidth": 0.6
+    },
+    {
+      "id": 11,
+      "char": "כ",
+      "name": "Kaph",
+      "value": 20,
+      "group": "double",
+      "pictogram": "La paume",
+      "keywords": [
+        "accueil",
+        "accomplissement",
+        "couronne"
+      ],
+      "symbolism": "Kaph signifie « paume », la main ouverte et creusée qui peut recevoir ou donner. Sa forme courbée évoque cette main en coupe. Kaph ouvre le mot « keter », la couronne, qui est la plus haute lumière de l'Arbre de Vie, ainsi que « kavod », la gloire, et « kavana », l'intention du cœur. Quand elle termine un mot, Kaph prend une forme finale, ך, qui descend sous la ligne. Son nombre, vingt, évoque la maturité et la capacité à porter des responsabilités.",
+      "message": "Kaph vous invite à ouvrir les mains. Une main fermée ne peut rien recevoir ; une main ouverte peut accueillir et donner. Peut-être est-ce le moment de lâcher ce que vous serrez trop fort pour faire de la place à autre chose. Kaph est aussi la lettre de l'intention : ce que vous faites prend sa valeur dans le cœur avec lequel vous le faites. Agissez avec intention, et vos gestes deviendront une couronne.",
+      "question": "Qu'est-ce que je dois lâcher pour pouvoir recevoir ?",
+      "themes": {
+        "love": "Kaph est la paume ouverte, et elle vous parle de l'équilibre entre donner et recevoir dans vos relations. Certaines personnes donnent sans cesse et n'osent pas recevoir ; d'autres attendent sans offrir. Où vous situez-vous aujourd'hui ? Kaph vous invite à ouvrir les mains, à lâcher le besoin de contrôler l'autre ou la relation. L'amour ne se retient pas en serrant le poing. Offrez votre présence avec une intention sincère, et laissez l'autre vous offrir la sienne. Une main tendue appelle une autre main.",
+        "work": "Kaph porte le nombre vingt, celui de la maturité et des responsabilités. Dans vos projets, elle vous invite à agir avec intention : savoir pourquoi vous faites ce que vous faites. Un travail fait avec soin et avec conviction porte une autre énergie qu'une tâche accomplie machinalement. Kaph ouvre aussi le mot « couronne » : vos efforts peuvent être reconnus, mais la vraie couronne est la satisfaction d'un travail bien fait. Ouvrez les mains aux idées nouvelles et aux collaborations. Ce que vous tenez trop serré ne peut pas grandir.",
+        "wellbeing": "Kaph est la paume, et elle vous invite à prendre conscience de vos mains. Elles portent souvent nos tensions : poings serrés, épaules crispées. Ouvrez lentement les mains, paumes vers le ciel, et sentez la détente se répandre dans les bras. Kaph vous apprend aussi à recevoir : un soin, un massage, une aide, un compliment. Accepter de recevoir fait partie de prendre soin de soi. Laissez vos mains s'ouvrir, et votre corps suivra.",
+        "spiritual": "Kaph ouvre le mot « keter », la couronne, la lumière la plus haute de l'Arbre de Vie, et le mot « kavana », l'intention qui donne une âme à la prière. Dans la tradition, on prie parfois les paumes ouvertes, comme pour recevoir. Sur votre chemin, Kaph vous invite à la disponibilité intérieure : se présenter les mains vides, sans rien exiger. C'est dans ce vide que la grâce peut se poser. Faites de chacun de vos gestes une offrande, avec une intention claire. Votre vie elle-même peut devenir une couronne."
+      },
+      "meditation": {
+        "intention": "J'ouvre les mains, je reçois.",
+        "guide": "Kaph est la paume ouverte. Posez vos mains sur vos genoux, paumes tournées vers le ciel. À chaque expiration, laissez vos mains se détendre un peu plus ; à chaque inspiration, accueillez ce qui vient."
+      },
+      "image": "card_11_kaph",
+      "symbol": "symbol_11_kaph",
+      "symbolWidth": 0.54
+    },
+    {
+      "id": 12,
+      "char": "ל",
+      "name": "Lamed",
+      "value": 30,
+      "group": "simple",
+      "pictogram": "L'aiguillon",
+      "keywords": [
+        "apprendre",
+        "élévation",
+        "cœur"
+      ],
+      "symbolism": "Lamed représente l'aiguillon, le bâton du berger qui guide le troupeau. C'est la plus haute des lettres : elle s'élève au-dessus de la ligne, comme une aspiration vers le ciel. Son nom vient de la même racine que « lilmod », apprendre, et « lelamed », enseigner. Lamed se trouve au cœur de l'alphabet. La Torah se termine par un Lamed et commence par un Beth : ensemble, ils forment « lev », le cœur.",
+      "message": "Lamed vous invite à apprendre. Chaque situation, même difficile, a quelque chose à vous enseigner si vous l'abordez avec curiosité. Levez-vous un peu au-dessus de vos habitudes, comme Lamed s'élève au-dessus des autres lettres. Mais n'oubliez pas que le vrai savoir passe par le cœur : apprendre, c'est aussi se laisser toucher. Vous êtes à la fois élève et enseignant, et ce que vous transmettez vous fait grandir.",
+      "question": "Qu'est-ce que la vie cherche à m'apprendre en ce moment ?",
+      "themes": {
+        "love": "Lamed est la lettre du cœur : avec Beth, elle forme le mot « lev ». Dans vos relations, elle vous invite à apprendre l'autre, à le découvrir sans cesse au lieu de croire le connaître. Chaque personne que vous aimez est un monde qui a encore beaucoup à vous enseigner. Lamed est aussi le bâton du berger, qui guide avec douceur sans forcer. Accompagnez ceux que vous aimez sans chercher à les contrôler. Un amour qui apprend reste vivant.",
+        "work": "Lamed est la lettre de l'apprentissage et de la transmission. Dans vos projets, elle vous invite à vous former, à découvrir de nouvelles compétences, à rester curieux. Vous avez peut-être aussi quelque chose à transmettre : votre expérience a de la valeur pour d'autres. Lamed s'élève au-dessus de la ligne : visez un peu plus haut que d'habitude, sans perdre pied. Comme l'aiguillon du berger, laissez-vous guider vers l'avant par un objectif clair. L'élève d'aujourd'hui est le maître de demain.",
+        "wellbeing": "Lamed s'élève au-dessus de toutes les lettres : elle vous invite à vous redresser, à prendre de la hauteur. Quand les soucis vous écrasent, essayez de regarder la situation d'un peu plus haut, comme depuis une colline. Lamed est aussi la lettre du cœur : écoutez ce qu'il vous dit, sur vos besoins, vos limites, vos envies. Apprendre quelque chose de nouveau, une activité, un savoir, un geste, nourrit l'esprit et entretient la jeunesse intérieure. Votre curiosité est un trésor pour votre bien-être.",
+        "spiritual": "Lamed est la plus haute des lettres, tendue vers le ciel comme une aspiration de l'âme. La tradition y voit le désir d'apprendre et de s'élever vers ce qui nous dépasse. La Torah se termine par Lamed et recommence par Beth, formant ainsi le mot « cœur » : l'étude véritable mène au cœur. Sur votre chemin spirituel, Lamed vous invite à étudier, méditer, lire un texte qui vous nourrit. Mais elle vous rappelle aussi que la connaissance sans amour reste vide. Laissez ce que vous apprenez descendre de la tête jusqu'au cœur."
+      },
+      "meditation": {
+        "intention": "J'apprends avec le cœur.",
+        "guide": "Lamed est la lettre qui s'élève au-dessus des autres. Asseyez-vous bien droit, comme si un fil vous tirait doucement vers le ciel. À chaque inspiration, sentez-vous grandir ; à chaque expiration, laissez votre souffle descendre jusqu'au cœur."
+      },
+      "image": "card_12_lamed",
+      "symbol": "symbol_12_lamed",
+      "symbolWidth": 0.66
+    },
+    {
+      "id": 13,
+      "char": "מ",
+      "name": "Mem",
+      "value": 40,
+      "group": "mother",
+      "pictogram": "L'eau",
+      "keywords": [
+        "eau",
+        "transformation",
+        "profondeur"
+      ],
+      "symbolism": "Mem vient de « mayim », l'eau, et son image ancienne représente des vagues. Dans le Sefer Yetsirah, c'est l'une des trois lettres mères, celle de l'élément eau. Mem a deux formes : une forme ouverte, מ, et une forme finale fermée, ם, que la tradition relie à ce qui est révélé et à ce qui reste caché. Son nombre, quarante, est celui des grandes transformations : les quarante jours du déluge, les quarante ans au désert, les quarante jours de Moïse sur le Sinaï.",
+      "message": "Mem vous plonge dans une période de transformation. Comme l'eau, vous êtes appelé à vous adapter, à contourner les obstacles plutôt qu'à les heurter. Ce que vous vivez prend peut-être du temps, comme les quarante jours ou les quarante ans de la tradition : c'est le temps nécessaire pour changer en profondeur. Laissez couler ce qui doit couler. Au bout de la traversée, une terre nouvelle vous attend.",
+      "question": "Quelle transformation est en train de se faire en moi ?",
+      "themes": {
+        "love": "Mem est l'eau, et elle vous parle de la fluidité dans vos relations. L'eau ne force jamais : elle épouse les formes, elle trouve son chemin, et pourtant elle finit par creuser la pierre. Dans un lien, la douceur et la patience obtiennent souvent plus que la force. Mem a aussi une forme ouverte et une forme fermée : chacun a besoin de moments de partage et de moments de retrait. Respectez ce rythme chez l'autre comme chez vous. Un amour profond est comme une source : il se renouvelle sans cesse.",
+        "work": "Mem porte le nombre quarante, celui des longues traversées. Dans vos projets, elle vous dit que le changement en cours demande du temps, et que c'est normal. Ne cherchez pas à brûler les étapes. Comme l'eau, soyez souple : si un chemin est bloqué, un autre s'ouvrira. Mem vous invite aussi à aller en profondeur plutôt qu'en surface : mieux vaut maîtriser vraiment un sujet que de s'éparpiller. Les grandes réalisations naissent de la persévérance tranquille.",
+        "wellbeing": "Mem est l'eau, et elle vous rappelle combien l'eau est précieuse pour le corps. Buvez régulièrement, prenez un bain, marchez au bord d'une rivière ou de la mer. L'eau apaise, nettoie, régénère. Mem vous invite aussi à laisser couler vos émotions au lieu de les retenir : les larmes, comme le rire, sont une eau qui libère. Soyez fluide avec vous-même, sans rigidité. Votre équilibre est comme une source : il a besoin de circuler pour rester vivant.",
+        "spiritual": "Mem est l'une des trois lettres mères, celle de l'eau, et l'eau est partout dans la Bible : les eaux de la création, le passage de la mer, l'eau jaillie du rocher. Son nombre, quarante, marque les temps de passage où l'âme se transforme, comme les quarante ans au désert. La forme ouverte et la forme fermée de Mem évoquent ce que Dieu révèle et ce qu'il garde caché. Sur votre chemin, acceptez qu'une part du mystère reste fermée. Plongez dans la profondeur, sans avoir peur. Celui qui traverse les eaux en ressort renouvelé."
+      },
+      "meditation": {
+        "intention": "Je laisse couler, je me transforme.",
+        "guide": "Mem est l'eau qui coule et qui transforme. Imaginez une eau claire qui vous traverse doucement, de la tête aux pieds. À chaque expiration, elle emporte avec elle une tension ; à chaque inspiration, elle vous apporte de la fraîcheur."
+      },
+      "image": "card_13_mem",
+      "symbol": "symbol_13_mem",
+      "symbolWidth": 0.74
+    },
+    {
+      "id": 14,
+      "char": "נ",
+      "name": "Noun",
+      "value": 50,
+      "group": "simple",
+      "pictogram": "Le poisson",
+      "keywords": [
+        "fidélité",
+        "humilité",
+        "renouveau"
+      ],
+      "symbolism": "Noun signifie « poisson » en araméen. Le poisson vit caché sous l'eau, toujours en mouvement, toujours vivant. Noun a deux formes : une forme courbée, נ, et une forme finale droite, ן. Le Talmud y voit le fidèle qui se courbe avec humilité et qui, plus tard, se tiendra droit. Son nombre, cinquante, rappelle la tradition des « cinquante portes de l'intelligence » et la fête de Shavouot, cinquante jours après la sortie d'Égypte.",
+      "message": "Noun vous parle de fidélité. Il y a des moments où il faut se courber, accepter, persévérer sans bruit, comme le poisson qui nage sous la surface. Ce n'est pas une défaite : c'est la fidélité de celui qui continue malgré tout. Le temps viendra où vous pourrez vous redresser, comme le Noun final se tient droit. Votre persévérance d'aujourd'hui prépare votre renouveau de demain.",
+      "question": "À quoi suis-je fidèle, même dans la difficulté ?",
+      "themes": {
+        "love": "Noun est la lettre de la fidélité, et elle vous parle de la constance dans l'amour. Un lien durable traverse des périodes où l'on doit se courber : accepter l'autre tel qu'il est, pardonner, attendre. Cette humilité n'est pas une faiblesse, c'est une force qui protège la relation. Noun vous rappelle aussi que la fidélité n'est pas seulement envers l'autre, mais envers vos propres valeurs. Restez vous-même tout en restant présent. Ce qui est vécu avec fidélité finit par se redresser et fleurir.",
+        "work": "Noun est le poisson qui avance sans cesse sous la surface. Dans vos projets, elle vous invite à la persévérance, même quand votre travail reste invisible. Peut-être devez-vous en ce moment accepter une position modeste, apprendre, servir, avant d'être reconnu. Cette période de courbure prépare le moment où vous vous tiendrez droit. Noun porte aussi le nombre cinquante, celui des portes de l'intelligence : continuez à chercher, à comprendre. La fidélité au travail bien fait finit toujours par porter ses fruits.",
+        "wellbeing": "Noun est le poisson qui nage avec aisance dans l'eau. Elle vous invite à trouver votre élément, le milieu où vous vous sentez vivant et à l'aise. Noun se courbe puis se redresse : écoutez votre corps quand il demande à se reposer, à se plier, puis à s'étirer de nouveau. Les étirements doux, la natation, une marche tranquille peuvent vous aider à retrouver cette souplesse. Soyez fidèle à de bonnes habitudes, même modestes. C'est la régularité qui fait le bien-être.",
+        "spiritual": "Noun courbé et Noun droit : le Talmud y voit le fidèle humble aujourd'hui, qui sera relevé demain. Sur votre chemin spirituel, Noun vous invite à la fidélité discrète, celle qui continue à prier, à croire, à espérer, même sans signe visible. Son nombre, cinquante, rappelle les cinquante jours qui mènent de la libération au don de la Torah : un chemin de préparation intérieure. Comme le poisson qui vit caché sous les eaux, votre vie intérieure n'a pas besoin d'être vue pour être réelle. Courbez-vous avec confiance. Le moment de vous redresser viendra."
+      },
+      "meditation": {
+        "intention": "Je reste fidèle, et je serai relevé.",
+        "guide": "Noun se courbe, puis se redresse. Au début de la méditation, inclinez doucement la tête, comme un geste d'humilité. À la moitié du temps, redressez-vous lentement et sentez votre dos devenir droit et fort."
+      },
+      "image": "card_14_noun",
+      "symbol": "symbol_14_noun",
+      "symbolWidth": 0.6
+    },
+    {
+      "id": 15,
+      "char": "ס",
+      "name": "Samekh",
+      "value": 60,
+      "group": "simple",
+      "pictogram": "Le soutien",
+      "keywords": [
+        "soutien",
+        "confiance",
+        "cercle"
+      ],
+      "symbolism": "Samekh vient d'une racine qui signifie « soutenir », « s'appuyer ». Sa forme est un cercle presque fermé, sans commencement ni fin, comme un anneau protecteur. Un psaume chante : « Le Seigneur soutient tous ceux qui tombent », et ce verset commence justement par la lettre Samekh. La tradition voit dans son cercle le soutien qui entoure et qui ne lâche pas. Son nombre, soixante, évoque la plénitude d'un cycle complet.",
+      "message": "Samekh vous dit que vous n'êtes pas seul. Même si vous vous sentez fragile ou sur le point de tomber, un soutien vous entoure, visible ou invisible. Osez vous appuyer sur ceux qui vous aiment, et acceptez leur aide. Samekh vous invite aussi à devenir à votre tour un appui pour les autres. La confiance est un cercle : ce que vous recevez, vous pouvez le transmettre.",
+      "question": "Sur qui ou sur quoi puis-je m'appuyer ?",
+      "themes": {
+        "love": "Samekh est la lettre du soutien, et elle vous parle de l'appui que l'on trouve et que l'on offre dans l'amour. Dans vos relations, êtes-vous capable de vous appuyer sur l'autre, ou voulez-vous toujours tout porter seul ? Laisser l'autre vous soutenir, c'est lui faire confiance et lui faire une place. Samekh est aussi un cercle : celui des proches, de la famille, des amis qui vous entourent. Prenez soin de ce cercle. Un simple « je suis là pour toi » peut être le plus beau des cadeaux.",
+        "work": "Samekh est le soutien, et elle vous rappelle qu'aucun projet ne réussit seul. Entourez-vous de personnes fiables, demandez conseil, acceptez l'aide qu'on vous propose. Vous pouvez aussi être un appui pour un collègue ou une personne qui débute. Samekh est un cercle presque fermé : elle vous invite à mener à bien ce que vous avez commencé, à boucler un cycle avant d'en ouvrir un autre. Un travail solide repose sur des appuis solides. Construisez votre réseau de confiance.",
+        "wellbeing": "Samekh est le soutien, et elle vous invite à prendre conscience de ce qui vous porte : le sol sous vos pieds, la chaise qui vous accueille, l'air qui vous entoure. Laissez-vous porter, au lieu de toujours vous tenir. Un bon soutien pour le dos, un lit confortable, des appuis réguliers dans la journée font une grande différence. Samekh vous rappelle aussi que le soutien moral compte autant que le physique : parlez à quelqu'un de confiance quand ça ne va pas. Vous avez le droit d'être porté.",
+        "spiritual": "Samekh commence le verset du psaume : « Le Seigneur soutient tous ceux qui tombent. » Sa forme ronde évoque l'enveloppe de la présence divine qui entoure chaque être. Sur votre chemin spirituel, Samekh vous invite à la confiance : même dans la chute, une main invisible vous soutient. Vous n'avez pas à tout porter seul. Abandonnez-vous à ce soutien, comme on s'appuie sur un ami fidèle. Et laissez cette confiance vous rendre capable, à votre tour, de relever ceux qui tombent."
+      },
+      "meditation": {
+        "intention": "Je suis soutenu, je ne suis pas seul.",
+        "guide": "Samekh est un cercle qui soutient. Sentez le poids de votre corps reposer entièrement sur le sol ou sur votre siège. À chaque expiration, laissez-vous porter un peu plus, comme si un cercle de lumière vous tenait en sécurité."
+      },
+      "image": "card_15_samekh",
+      "symbol": "symbol_15_samekh",
+      "symbolWidth": 0.58
+    },
+    {
+      "id": 16,
+      "char": "ע",
+      "name": "Ayin",
+      "value": 70,
+      "group": "simple",
+      "pictogram": "L'œil",
+      "keywords": [
+        "regard",
+        "source",
+        "clairvoyance"
+      ],
+      "symbolism": "Ayin signifie « œil », et son image ancienne est un œil ouvert. En hébreu, le même mot désigne aussi la source, l'eau qui jaillit de la terre. Comme Aleph, Ayin ne se prononce presque pas dans l'hébreu d'aujourd'hui : c'est une lettre du silence, qui voit plus qu'elle ne parle. Son nombre, soixante-dix, rappelle la tradition des « soixante-dix visages de la Torah » : un même texte peut être regardé de bien des manières.",
+      "message": "Ayin vous invite à regarder autrement. Ce que vous voyez dépend souvent de la façon dont vous regardez. Essayez aujourd'hui de poser un regard plus bienveillant sur une situation, sur une personne, sur vous-même. Comme il y a soixante-dix visages à la Torah, il y a plusieurs manières de comprendre ce que vous vivez. Votre regard peut devenir une source qui rafraîchit au lieu d'un jugement qui dessèche.",
+      "question": "Comment pourrais-je regarder autrement ce que je vis ?",
+      "themes": {
+        "love": "Ayin est l'œil, et elle vous parle du regard que vous portez sur ceux que vous aimez. Un regard peut blesser ou guérir, enfermer ou libérer. Dans vos relations, essayez de voir l'autre avec des yeux neufs, comme si vous le rencontriez pour la première fois. Ayin vous invite aussi à vous laisser regarder : accepter d'être vu tel que vous êtes, sans masque. Le regard bienveillant est une source pour l'autre. Il y a de l'amour dans la manière de regarder.",
+        "work": "Ayin est l'œil qui observe avec attention. Dans vos projets, prenez le temps de bien regarder avant d'agir : la situation, les détails, ce que les autres ne voient pas. Un regard attentif évite bien des erreurs. Ayin rappelle aussi les soixante-dix visages : il y a plusieurs façons d'aborder un problème. Demandez l'avis de personnes qui voient les choses autrement que vous. Une solution nouvelle peut jaillir comme une source, simplement en changeant de point de vue.",
+        "wellbeing": "Ayin est l'œil, et elle vous invite à prendre soin de votre regard. Reposez vos yeux, levez-les des écrans, regardez au loin, vers le ciel ou l'horizon. Laissez votre regard se poser sur la beauté : un arbre, une lumière, un visage aimé. Ayin est aussi la source : prenez le temps de vous ressourcer, au propre comme au figuré. Le regard que vous portez sur vous-même compte beaucoup : soyez doux avec votre propre image. Un regard apaisé apaise tout le corps.",
+        "spiritual": "Ayin est à la fois l'œil et la source. La tradition parle des soixante-dix visages de la Torah : la vérité se révèle à travers bien des regards. Sur votre chemin spirituel, Ayin vous invite à voir au-delà des apparences, avec l'œil du cœur. Elle est une lettre presque silencieuse : la vraie vision naît souvent dans le silence de la contemplation. Regardez le monde comme une source qui jaillit sans cesse de la main de Dieu. Et laissez votre propre regard devenir une source de bonté pour les autres."
+      },
+      "meditation": {
+        "intention": "Je regarde avec les yeux du cœur.",
+        "guide": "Ayin est l'œil et la source. Commencez les yeux ouverts, en posant doucement votre regard sur la lettre. Puis fermez les yeux et gardez son image en vous. À chaque inspiration, imaginez une source claire qui jaillit au fond de votre cœur."
+      },
+      "image": "card_16_ayin",
+      "symbol": "symbol_16_ayin",
+      "symbolWidth": 0.58
+    },
+    {
+      "id": 17,
+      "char": "פ",
+      "name": "Pé",
+      "value": 80,
+      "group": "double",
+      "pictogram": "La bouche",
+      "keywords": [
+        "parole",
+        "expression",
+        "libération"
+      ],
+      "symbolism": "Pé signifie « bouche », et sa forme évoque une bouche ouverte. C'est la lettre de la parole, du souffle qui devient mot. Pé a deux formes : une forme ordinaire, פ, et une forme finale, ף, qui descend sous la ligne. Dans l'espace blanc à l'intérieur du Pé, on peut voir se dessiner un Beth : la tradition dit qu'une maison se cache dans la bouche, et que la parole doit avoir un intérieur. Son nombre, quatre-vingts, évoque une parole mûrie par l'expérience.",
+      "message": "Pé vous invite à parler. Il y a peut-être en vous des mots qui attendent depuis longtemps d'être dits : une vérité, un merci, une demande, un pardon. Mais Pé rappelle aussi que la parole a du poids : ce que vous dites peut construire ou détruire. Avant de parler, cherchez la maison cachée dans votre bouche, ce cœur d'où viennent les mots justes. Une parole vraie et douce peut libérer bien des choses.",
+      "question": "Quelle parole ai-je besoin de dire ?",
+      "themes": {
+        "love": "Pé est la bouche, et elle vous parle de la parole dans vos relations. Beaucoup de malentendus viennent des mots qu'on n'a pas dits, ou de ceux qu'on a dits trop vite. Pé vous invite à exprimer ce que vous ressentez, avec sincérité et avec délicatesse. Un « je t'aime », un « merci », un « pardon » peuvent tout changer. Mais n'oubliez pas que la bouche sert aussi à écouter en silence. Que vos paroles viennent de la maison intérieure du cœur.",
+        "work": "Pé est la lettre de l'expression. Dans vos projets, c'est le moment de communiquer : présenter vos idées, demander ce dont vous avez besoin, clarifier ce qui est confus. Une idée qui reste dans votre tête ne peut pas avancer. Mais choisissez vos mots avec soin : une parole claire et respectueuse ouvre plus de portes qu'un discours brillant. Pé vous invite aussi à tenir parole : ce que vous promettez doit être réalisé. La confiance se construit avec des mots tenus.",
+        "wellbeing": "Pé est la bouche, et elle vous rappelle l'importance de ce que vous exprimez et de ce que vous gardez pour vous. Les émotions retenues finissent souvent par peser sur le corps. Parler à quelqu'un de confiance, écrire dans un carnet, chanter même, peut libérer bien des tensions. Pé vous invite aussi à prendre soin de votre bouche : manger lentement, savourer, respirer. Et à être attentif aux mots que vous vous dites à vous-même. Une parole intérieure bienveillante est un vrai remède.",
+        "spiritual": "Pé est la bouche, et la tradition accorde une immense valeur à la parole : c'est par la parole que Dieu a créé le monde. Le Beth caché dans le Pé rappelle que la parole doit avoir une maison, un intérieur habité. Sur votre chemin spirituel, Pé vous invite à la prière dite à voix haute ou murmurée, à la bénédiction, à la louange. Elle vous invite aussi à prendre garde à vos paroles, car elles ont le pouvoir de bénir ou de blesser. Que votre bouche devienne un lieu de lumière. La parole juste est déjà une prière."
+      },
+      "meditation": {
+        "intention": "Mes paroles viennent du cœur.",
+        "guide": "Pé est la bouche et la parole. Pendant cette méditation, gardez les lèvres légèrement entrouvertes et laissez le souffle passer doucement. Dans les dernières minutes, si vous le souhaitez, murmurez un mot simple qui vous fait du bien, comme « paix » ou « merci »."
+      },
+      "image": "card_17_pe",
+      "symbol": "symbol_17_pe",
+      "symbolWidth": 0.66
+    },
+    {
+      "id": 18,
+      "char": "צ",
+      "name": "Tsadé",
+      "value": 90,
+      "group": "simple",
+      "pictogram": "L'hameçon",
+      "keywords": [
+        "justice",
+        "droiture",
+        "humilité"
+      ],
+      "symbolism": "Tsadé est souvent associée à l'hameçon, ou à une plante qui se courbe. Son nom est proche de « tsaddik », le juste. Comme Noun, Tsadé a deux formes : une forme courbée, צ, et une forme finale droite, ץ. Le Talmud y voit le juste qui se courbe avec humilité dans ce monde, et qui se tiendra droit dans le monde à venir. Un proverbe dit aussi que « le juste est le fondement du monde ». Son nombre, quatre-vingt-dix, évoque une vie mûrie dans la droiture.",
+      "message": "Tsadé vous parle de justice et de droiture. Elle vous invite à agir selon ce que vous savez être juste, même quand c'est difficile, même quand personne ne regarde. Mais le vrai juste n'est pas orgueilleux : il se courbe avec humilité, conscient de ses limites. Soyez juste avec les autres, et juste aussi avec vous-même. Une vie droite est une vie qui tient debout.",
+      "question": "Qu'est-ce qui serait juste dans la situation que je vis ?",
+      "themes": {
+        "love": "Tsadé est la lettre du juste, et elle vous parle de l'équité dans vos relations. Un lien sain repose sur un équilibre : chacun donne et reçoit, chacun est respecté. Si vous vous sentez injustement traité, ou si vous avez été injuste envers quelqu'un, Tsadé vous invite à rétablir l'équilibre. Mais elle vous rappelle aussi l'humilité : chacun a ses torts, et la justice sans douceur devient dureté. Soyez droit, mais avec le cœur. L'amour vrai est aussi une forme de justice.",
+        "work": "Tsadé est la droiture, et elle vous invite à l'intégrité dans votre travail. Agissez de manière honnête, même si un raccourci semble plus facile. À long terme, la confiance que vous inspirez vaut plus que n'importe quel gain rapide. Tsadé est aussi l'hameçon : soyez patient, attendez le bon moment, comme le pêcheur qui sait attendre. Les opportunités viennent souvent à ceux qui savent rester droits et patients. Votre réputation est votre plus belle réussite.",
+        "wellbeing": "Tsadé se courbe puis se tient droite. Elle vous invite à prêter attention à votre posture : comment vous tenez-vous assis, debout, en marchant ? Un dos droit sans rigidité aide à mieux respirer et à se sentir plus présent. Tsadé vous parle aussi d'une vie en accord avec vos valeurs : quand on agit contre ce qu'on croit juste, le corps le ressent souvent. Retrouver cet accord intérieur est une source profonde d'apaisement. Soyez juste avec vous-même, sans exigence excessive.",
+        "spiritual": "Tsadé est la lettre du « tsaddik », le juste, dont la tradition dit qu'il est le fondement du monde. Le Tsadé courbé et le Tsadé droit évoquent le juste qui s'abaisse avec humilité dans cette vie et qui sera relevé. Sur votre chemin spirituel, Tsadé vous invite à vivre la justice au quotidien : des gestes droits, une parole vraie, une attention aux plus faibles. La sainteté n'est pas loin du monde, elle se vit dans les actes. Courbez-vous devant ce qui vous dépasse. Et tenez-vous droit devant ce qui est injuste."
+      },
+      "meditation": {
+        "intention": "Je me tiens droit, avec humilité.",
+        "guide": "Tsadé se courbe, puis se tient droite. Asseyez-vous et inclinez légèrement la tête, dans un geste d'humilité. Puis redressez doucement le dos, vertèbre après vertèbre, et restez droit sans raideur, en respirant calmement."
+      },
+      "image": "card_18_tsade",
+      "symbol": "symbol_18_tsade",
+      "symbolWidth": 0.7
+    },
+    {
+      "id": 19,
+      "char": "ק",
+      "name": "Qoph",
+      "value": 100,
+      "group": "simple",
+      "pictogram": "L'arrière de la tête",
+      "keywords": [
+        "sainteté",
+        "ce qui est derrière",
+        "promesse"
+      ],
+      "symbolism": "Qoph est souvent associée à l'arrière de la tête, ce que l'on ne voit pas de soi-même. Sa forme a une particularité : sa jambe descend sous la ligne, alors que son toit reste au-dessus, comme un lien entre le bas et le haut. Qoph ouvre le mot « qadosh », saint, et « qedousha », la sainteté. Son nombre, cent, rappelle l'âge d'Abraham à la naissance d'Isaac : une promesse accomplie au moment où l'on n'y croyait plus.",
+      "message": "Qoph vous parle de ce qui est derrière vous, de ce que vous ne voyez pas encore. Il y a peut-être dans votre vie une promesse qui semble trop tardive pour se réaliser, comme pour Abraham et Sarah. Qoph vous dit que rien n'est jamais trop tard. Elle vous invite aussi à découvrir le sacré dans le plus ordinaire : sa jambe descend sous la ligne, car la sainteté touche même les lieux les plus bas. Ce qui semble terminé peut encore porter du fruit.",
+      "question": "Quelle promesse attend encore de s'accomplir dans ma vie ?",
+      "themes": {
+        "love": "Qoph porte le nombre cent, celui de la naissance tardive d'Isaac, l'enfant de la promesse. Dans vos relations, elle vous dit qu'il n'est jamais trop tard pour aimer, pour se réconcilier, pour recommencer. Un lien que vous croyiez perdu peut encore renaître. Qoph vous invite aussi à regarder ce qui est derrière vous : les blessures anciennes qui influencent encore vos relations d'aujourd'hui. Les reconnaître, c'est commencer à s'en libérer. L'amour a sa propre horloge, et elle ne s'arrête jamais.",
+        "work": "Qoph vous parle des promesses qui mettent du temps à s'accomplir. Dans vos projets, peut-être avez-vous l'impression que le moment est passé, que les opportunités sont derrière vous. Qoph vous dit le contraire : votre expérience est un trésor, et ce que vous avez semé peut encore porter du fruit. Regardez aussi ce que vous ne voyez pas de vous-même : demandez un retour sincère à quelqu'un de confiance. Ce qui est dans votre dos peut devenir votre force. Le meilleur est peut-être encore à venir.",
+        "wellbeing": "Qoph est l'arrière de la tête, et elle vous invite à prendre soin de ce que vous ne voyez pas : votre nuque, votre dos, vos épaules, où se logent souvent les tensions. Quelques mouvements doux de la tête, un massage de la nuque peuvent apporter un grand soulagement. Qoph vous parle aussi de ce que vous portez derrière vous : les fatigues accumulées, les soucis anciens. Accordez-vous le droit de les déposer. Et souvenez-vous que l'âge n'empêche pas le renouveau : à cent ans, Abraham devenait père.",
+        "spiritual": "Qoph ouvre le mot « qadosh », saint. Sa jambe descend sous la ligne, et la tradition y voit la sainteté qui descend jusqu'aux lieux les plus bas pour les relever. Sur votre chemin spirituel, Qoph vous invite à découvrir le sacré dans l'ordinaire : un repas, un travail, une rencontre. Rien n'est trop humble pour être touché par la sainteté. Elle vous rappelle aussi la fidélité de Dieu à ses promesses, comme pour Abraham et Sarah. Ce qui semble stérile peut encore donner la vie. Faites confiance au temps de Dieu."
+      },
+      "meditation": {
+        "intention": "Le sacré touche aussi ce qui est humble.",
+        "guide": "Qoph est l'arrière de la tête, ce que l'on ne voit pas de soi. Commencez par détendre doucement votre nuque et vos épaules. Puis, à chaque inspiration, imaginez une lumière qui descend du sommet de la tête jusqu'à vos pieds, touchant chaque partie de vous."
+      },
+      "image": "card_19_qoph",
+      "symbol": "symbol_19_qoph",
+      "symbolWidth": 0.8
+    },
+    {
+      "id": 20,
+      "char": "ר",
+      "name": "Resh",
+      "value": 200,
+      "group": "double",
+      "pictogram": "La tête",
+      "keywords": [
+        "tête",
+        "commencement",
+        "renouveau"
+      ],
+      "symbolism": "Resh vient de « rosh », la tête, et son image ancienne est celle d'un visage de profil. La tête est ce qui dirige, ce qui pense, ce qui va devant. Resh ouvre « Rosh Hashana », la tête de l'année, le nouvel an juif, et « reshit », le commencement, qui se trouve dans le premier mot de la Torah. Sa forme ressemble à celle de Daleth, mais arrondie, sans angle, comme une tête qui s'incline. Son nombre, deux cents, évoque une pensée qui s'est déployée et élargie.",
+      "message": "Resh vous invite à prendre la tête de votre vie. Il est temps de réfléchir à la direction que vous voulez donner à vos journées. Un nouveau commencement est possible, comme une nouvelle année qui s'ouvre. Mais la tête ne doit pas être orgueilleuse : sa forme arrondie rappelle qu'elle sait aussi s'incliner. Pensez clairement, décidez avec sagesse, et avancez.",
+      "question": "Quelle direction ai-je envie de donner à ma vie ?",
+      "themes": {
+        "love": "Resh est la tête, et elle vous invite à l'équilibre entre la tête et le cœur dans vos relations. Parfois, on réfléchit trop et on oublie de ressentir ; parfois, on se laisse emporter sans réfléchir. Resh vous invite à poser un regard clair sur votre relation : où en êtes-vous, que souhaitez-vous ? Un nouveau départ est possible, comme une nouvelle année. Mais la tête de Resh s'incline : sachez aussi reconnaître vos torts et écouter l'autre. La sagesse dans l'amour est un mélange de clarté et d'humilité.",
+        "work": "Resh est la tête, et elle vous parle de leadership et de vision. Dans vos projets, c'est peut-être le moment de prendre l'initiative, de proposer une direction, de guider. Une bonne tête sait où elle va, mais elle sait aussi écouter ceux qui l'entourent. Resh vous invite à réfléchir avant d'agir : clarifiez vos objectifs, définissez vos priorités. Elle ouvre aussi le mot « commencement » : un nouveau départ est possible. Prenez la tête de votre projet avec sagesse et simplicité.",
+        "wellbeing": "Resh est la tête, et elle vous invite à prendre soin de votre esprit. Quand la tête est pleine de pensées qui tournent, le corps aussi s'épuise. Offrez-vous des moments pour vider l'esprit : une marche, une méditation, un temps de silence. Un bon sommeil est le meilleur soin pour la tête. Resh vous rappelle aussi que chaque matin est un petit commencement : profitez-en pour démarrer la journée avec calme. Une tête reposée voit plus clair.",
+        "spiritual": "Resh ouvre le mot « reshit », le commencement, présent dans le tout premier mot de la Torah : « Bereshit ». Elle ouvre aussi « Rosh Hashana », la nouvelle année, temps de retour sur soi et de renouveau. Sur votre chemin spirituel, Resh vous invite à faire le point : où allez-vous, qu'est-ce qui guide votre vie ? Sa forme arrondie, comme une tête inclinée, rappelle que la vraie sagesse commence par l'humilité. Inclinez la tête devant le mystère. Et laissez chaque jour devenir un nouveau commencement."
+      },
+      "meditation": {
+        "intention": "Chaque jour est un nouveau commencement.",
+        "guide": "Resh est la tête qui dirige et qui s'incline. Inclinez doucement la tête vers l'avant, puis redressez-la lentement. Pendant la méditation, laissez les pensées passer comme des nuages, sans les retenir, et sentez votre esprit s'éclaircir."
+      },
+      "image": "card_20_resh",
+      "symbol": "symbol_20_resh",
+      "symbolWidth": 0.54
+    },
+    {
+      "id": 21,
+      "char": "ש",
+      "name": "Shin",
+      "value": 300,
+      "group": "mother",
+      "pictogram": "La dent",
+      "keywords": [
+        "feu",
+        "énergie",
+        "paix"
+      ],
+      "symbolism": "Shin vient de « shen », la dent, et sa forme à trois branches évoque aussi des flammes qui montent. Dans le Sefer Yetsirah, c'est l'une des trois lettres mères, celle de l'élément feu. Shin est inscrite sur la mezouza, à l'entrée des maisons juives, comme initiale du nom divin « Shaddaï ». Elle ouvre aussi « shalom », la paix, et « Shabbat ». Ses trois branches réunies à la base évoquent l'harmonie de forces différentes qui viennent d'une même source.",
+      "message": "Shin vous apporte un feu intérieur. Une énergie nouvelle, une passion, un élan peuvent s'allumer en vous. Mais le feu doit être maîtrisé : il peut réchauffer ou brûler. Shin ouvre aussi le mot « shalom », la paix : votre énergie trouvera sa juste place quand elle servira l'harmonie. Comme ses trois branches unies à la base, rassemblez les différentes parties de votre vie autour de ce qui compte vraiment.",
+      "question": "Quel feu brûle en moi, et comment le servir ?",
+      "themes": {
+        "love": "Shin est le feu, et elle vous parle de la flamme dans vos relations. Une passion a besoin d'être nourrie pour durer, mais elle doit aussi être protégée des emportements qui blessent. Si la flamme s'est affaiblie, Shin vous invite à la raviver par des gestes d'attention, des surprises, des moments nouveaux. Si des tensions brûlent, elle vous rappelle qu'elle ouvre aussi le mot « shalom », la paix. Le vrai feu de l'amour réchauffe sans consumer. Que votre flamme soit douce et durable.",
+        "work": "Shin est l'énergie du feu : elle vous apporte de la motivation et de l'élan pour vos projets. C'est un bon moment pour vous lancer, pour donner de l'intensité à ce que vous faites. Mais attention à ne pas vous brûler : un feu trop fort s'épuise vite. Dosez vos efforts pour durer. Shin a trois branches unies : elle vous invite à faire travailler ensemble des personnes ou des idées différentes. L'harmonie entre les forces crée une énergie bien plus grande que la somme des parties.",
+        "wellbeing": "Shin est le feu, et elle vous parle de votre énergie vitale. Êtes-vous plein d'élan, ou votre flamme vacille-t-elle ? Si vous êtes fatigué, nourrissez votre feu avec ce qui vous redonne de la chaleur : le soleil, une activité qui vous plaît, des personnes qui vous réjouissent. Si vous êtes agité, apaisez-le avec du calme et de la fraîcheur. Shin est aussi la dent : prenez soin de votre alimentation, mangez lentement et avec plaisir. L'équilibre du feu est la clé de votre vitalité.",
+        "spiritual": "Shin est l'une des trois lettres mères, celle du feu, et le feu est souvent dans la Bible le signe de la présence divine, comme dans le buisson ardent qui brûlait sans se consumer. Elle est inscrite sur la mezouza comme initiale du nom « Shaddaï », pour veiller sur les maisons. Elle ouvre aussi « Shabbat » et « shalom ». Sur votre chemin spirituel, Shin vous invite à laisser brûler en vous le désir de Dieu, sans qu'il vous consume. Que votre feu intérieur devienne lumière et paix. Comme le buisson, brûlez sans vous épuiser."
+      },
+      "meditation": {
+        "intention": "Un feu de paix brûle en moi.",
+        "guide": "Shin est le feu et ses trois flammes. Imaginez une petite flamme douce et chaude au centre de votre poitrine. À chaque inspiration, elle grandit un peu ; à chaque expiration, sa chaleur se répand dans tout votre corps, apaisante et lumineuse."
+      },
+      "image": "card_21_shin",
+      "symbol": "symbol_21_shin",
+      "symbolWidth": 0.54
+    },
+    {
+      "id": 22,
+      "char": "ת",
+      "name": "Tav",
+      "value": 400,
+      "group": "double",
+      "pictogram": "Le signe",
+      "keywords": [
+        "accomplissement",
+        "vérité",
+        "sceau"
+      ],
+      "symbolism": "Tav signifie « signe », « marque » ; dans l'écriture ancienne, elle avait la forme d'une croix. Dans le livre d'Ézéchiel, un Tav est tracé sur le front des justes pour les protéger. Dernière lettre de l'alphabet, elle évoque l'accomplissement et la plénitude. Le mot « emet », la vérité, s'écrit avec la première lettre, Aleph, celle du milieu, Mem, et la dernière, Tav : selon le Talmud, la vérité est le sceau de Dieu. Son nombre, quatre cents, est le plus grand de l'alphabet.",
+      "message": "Tav vous parle d'accomplissement. Un cycle se termine, une étape arrive à son terme : prenez le temps de reconnaître le chemin parcouru. Tav est aussi le signe, la marque que vous laissez dans le monde. Que votre marque soit celle de la vérité, du début à la fin. Et souvenez-vous que la dernière lettre de l'alphabet appelle la première : chaque fin ouvre un nouveau commencement.",
+      "question": "Quelle marque ai-je envie de laisser ?",
+      "themes": {
+        "love": "Tav est la dernière lettre, et elle vous parle de ce qui s'accomplit dans vos relations. Un lien arrive peut-être à maturité, ou une étape se termine. Prenez le temps de reconnaître tout ce que cette relation vous a apporté. Tav est aussi le signe : quelle marque laissez-vous dans le cœur de ceux que vous aimez ? Qu'elle soit faite de vérité et de bonté. Et si une relation se termine, souvenez-vous que l'alphabet recommence toujours. L'amour véritable laisse une marque qui ne s'efface pas.",
+        "work": "Tav est la lettre de l'achèvement : c'est le moment de terminer ce que vous avez commencé. Un projet inachevé vous pèse peut-être : allez jusqu'au bout, même par petites étapes. Tav est aussi le sceau, la signature : mettez votre marque de qualité dans ce que vous faites. Le travail bien fini est une satisfaction profonde. Prenez aussi le temps de célébrer ce que vous avez accompli avant de vous lancer dans autre chose. Chaque fin est la porte d'un nouveau départ.",
+        "wellbeing": "Tav est l'accomplissement, et elle vous invite à faire le bilan de ce qui vous fait du bien. Quelles habitudes vous ont aidé, lesquelles vous ont épuisé ? Tav est aussi la fin d'un cycle : la fin de la journée, le soir, est un moment précieux pour vous poser. Prenez l'habitude de terminer vos journées avec douceur, en remerciant pour ce qui a été bon. Un bon sommeil prépare un bon réveil. Chaque fin bien vécue ouvre un recommencement plein d'énergie.",
+        "spiritual": "Tav est la dernière lettre et le sceau de la vérité, « emet », qui réunit le début, le milieu et la fin de l'alphabet. Dans le livre d'Ézéchiel, le Tav marqué sur le front des justes est un signe de protection. Sur votre chemin spirituel, Tav vous invite à vivre dans la vérité, du commencement jusqu'à l'accomplissement. Elle vous rappelle aussi que tout parcours spirituel est un cercle : arrivé au Tav, on revient à l'Aleph, plus riche de tout le chemin. Votre vie porte une marque divine. Laissez-la devenir visible."
+      },
+      "meditation": {
+        "intention": "Chaque fin ouvre un nouveau commencement.",
+        "guide": "Tav est la dernière lettre et le sceau de la vérité. Pendant cette méditation, repensez doucement à votre journée ou à une étape de votre vie, et remerciez pour ce qui a été bon. Puis laissez la fin devenir un repos, avant le prochain commencement."
+      },
+      "image": "card_22_tav",
+      "symbol": "symbol_22_tav",
+      "symbolWidth": 0.8
+    }
+  ]
+}
