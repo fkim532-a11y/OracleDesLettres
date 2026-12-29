@@ -69,6 +69,12 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.BlendMode
+import androidx.compose.ui.graphics.Paint
+import androidx.compose.ui.graphics.graphicsLayer
+import kotlinx.coroutines.delay
+import kotlin.math.pow
+import kotlin.random.Random
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.drawscope.DrawScope
@@ -183,10 +189,21 @@ fun BreastplateScreen(
         if (draw.stage == DrawStage.SHIMMER) scroll.animateScrollTo(0)
     }
 
+    // Ouverture depuis le menu (08/12, « arrive trop rapidement ») : le ciel est là, puis le titre, les pierres
+    // et le champ apparaissent en fondu lent ; une seule fois par visite
+    val appear = remember { Animatable(if (viewModel.appeared) 1f else 0f) }
+    LaunchedEffect(Unit) {
+        if (!viewModel.appeared) {
+            viewModel.appeared = true
+            delay(300)
+            appear.animateTo(1f, tween(1500, easing = FastOutSlowInEasing))
+        }
+    }
+
     StarryBackground {
         val bp = data ?: return@StarryBackground
         // L'en-tête reste en haut (07/12), pour garder le haut-parleur à portée pendant la lecture
-        Column(Modifier.fillMaxSize().statusBarsPadding()) {
+        Column(Modifier.fillMaxSize().graphicsLayer { alpha = appear.value }.statusBarsPadding()) {
         // L'introduction s'ouvre par le « ? » de l'en-tête (20/11 : plus de texte repliable en haut)
         Header(
             onBack, onHelp = viewModel::toggleIntro,
@@ -486,6 +503,17 @@ private fun ColumnScope.Board(
         // La fiche d'une pierre ne s'ouvre qu'après le tirage (avant, un texte gênait : 17/11)
         val busy = draw.stage != DrawStage.DONE
 
+        // La lumière qui descend sur le pectoral (08/12) : son horloge part avec « Interroger le pectoral »
+        var lightStart by remember { mutableStateOf(-1f) }
+        LaunchedEffect(draw.stage) {
+            if (draw.stage == DrawStage.SHIMMER) lightStart = time
+            if (draw.stage == DrawStage.IDLE) lightStart = -1f
+        }
+        val fadePx = with(density) { BEAM_FADE.toPx() }
+        val fallPx = with(density) { 260.dp.toPx() }
+        val dotPx = with(density) { 1.2.dp.toPx() }
+        val specks = remember { List(45) { Triple(Random.nextFloat(), 0.4f + 0.6f * Random.nextFloat(), Random.nextFloat()) } }
+
         Canvas(
             Modifier
                 .fillMaxWidth()
@@ -507,16 +535,24 @@ private fun ColumnScope.Board(
             val litStones = litLetters.mapNotNull { stoneOf(it)?.id }.toSet()
             val current = draw.letters.getOrNull(draw.lit - 1)?.let { stoneOf(it)?.id }
 
+            // La lumière, derrière les pierres
+            val lightMs = if (lightStart >= 0f) (time - lightStart) * 1000f else -1f
+            // La lumière descend plus bas que les pierres (le dessin n'est pas coupé au bord du pectoral)
+            val beamBottom = size.height + fadePx * 0.6f
+            if (lightMs in 0f..BEAM_END_MS) drawDescendingLight(lightMs, beamBottom, fadePx, specks, fallPx, dotPx, time)
+
             stones.forEach { s ->
                 val c = stoneCenter(s, cell, pad, gap, vpad) + Offset(0f, top)
                 // Lumière de la pierre : scintillement, puis allumée (et pulsation à l'allumage)
-                val shimmer = if (draw.stage == DrawStage.SHIMMER) 0.5f + 0.5f * sin(time * 3.2f + s.id * 1.3f) else 0f
+                // 08/12 : pendant le tirage, chaque pierre s'allume de l'intérieur quand la lumière l'atteint
+                // (à la place du scintillement : val shimmer = 0.5 + 0.5 sin(time × 3,2 + id × 1,3), × 0,45)
+                val beamLight = if (draw.stage == DrawStage.SHIMMER) stoneLightFromBeam(lightMs, c.y, beamBottom, fadePx, time + s.id * 1.3f) else 0f
                 val light = when {
                     s.id in litStones && draw.stage != DrawStage.IDLE -> 0.6f + if (s.id == current && draw.stage == DrawStage.LIGHTING) 0.4f * pulse.value else 0f
-                    else -> 0.45f * shimmer
+                    else -> 0f
                 }
                 val dimmed = draw.stage in setOf(DrawStage.LIGHTING, DrawStage.RISE, DrawStage.DONE) && s.id !in litStones
-                drawStone(s, images[s.id], c, radius, if (SHOW_TRIBE) tribes[s.id] else null, light, dimmed, selected = s.id == selected)
+                drawStone(s, images[s.id], c, radius, if (SHOW_TRIBE) tribes[s.id] else null, light, dimmed, selected = s.id == selected, inner = beamLight)
 
                 // Les lettres gravées : celles qui sont tirées deviennent dorées et lumineuses
                 s.letters.forEach { l ->
@@ -560,6 +596,80 @@ private fun ColumnScope.Board(
     }
 }
 
+// La lumière qui descend sur le pectoral au début du tirage (08/12/2026, essai HTML « lumière large » validé par
+// François) : un voile doré sur toute la largeur, derrière les pierres, dont le bas se fond dans le ciel (le trait
+// et l'ovale du premier essai gênaient) ; il descend en 1,4 s puis s'efface de 1,7 à 2,7 s. Il remplace le
+// scintillement des 2,5 s (SHIMMER_MS) : le tirage ne dure pas plus longtemps.
+private val BEAM_FADE = 300.dp             // hauteur du fondu qui découvre la lumière en descendant
+private const val BEAM_FALL_MS = 1400f
+private const val BEAM_END_MS = 2700f
+private val BeamGold = Color(0xFFFFD98A)
+private val InnerGold = Color(0xFFFFE7B0)
+
+private fun ramp(t: Float, a: Float, b: Float) = ((t - a) / (b - a)).coerceIn(0f, 1f)
+private fun easeInOut(x: Float) = if (x < 0.5f) 2 * x * x else 1 - (-2 * x + 2).pow(2) / 2
+
+/**
+ * Le voile de lumière et ses paillettes, au temps [ms] depuis « Interroger le pectoral ».
+ * 08/12, 2e essai sur le téléphone : un dégradé calculé sur la hauteur déjà parcourue se tassait en un trait au début
+ * et gardait un bord net ; les côtés francs faisaient un panneau. Désormais la lumière a une forme fixe (elle naît en
+ * fondu sur 40 % de la hauteur, et s'éteint en cloche vers les bords), et c'est un long fondu qui la découvre en descendant.
+ */
+private fun DrawScope.drawDescendingLight(
+    ms: Float, bottom: Float, fade: Float,
+    specks: List<Triple<Float, Float, Float>>, fall: Float, dot: Float, seconds: Float
+) {
+    val alpha = ramp(ms, 0f, 250f) * (1f - ramp(ms, 1700f, BEAM_END_MS))
+    val front = easeInOut(ramp(ms, 0f, BEAM_FALL_MS)) * (bottom + fade)
+    if (alpha <= 0f || front <= 1f) return
+    // la couche entière se pose en « écran » : elle éclaircit le ciel comme une vraie lumière (trop pâle en normal)
+    drawContext.canvas.saveLayer(Rect(0f, 0f, size.width, bottom), Paint().apply { blendMode = BlendMode.Screen })
+    drawRect(
+        Brush.verticalGradient(
+            0f to BeamGold.copy(alpha = 0f),
+            0.35f to BeamGold.copy(alpha = 0.55f * alpha),
+            0.7f to BeamGold.copy(alpha = 0.7f * alpha),
+            1f to BeamGold.copy(alpha = 0f),        // s'éteint aussi vers le bas (sinon coupée net sous les pierres, 08/12)
+            startY = 0f, endY = bottom
+        ),
+        size = Size(size.width, bottom)
+    )
+    specks.forEach { (x, speed, offset) ->
+        val y = (seconds * speed * fall + offset * bottom) % bottom
+        drawCircle(GoldParticle.copy(alpha = 0.8f * alpha * (1f - 0.5f * y / bottom)), radius = dot, center = Offset(x * size.width, y))
+    }
+    // Les côtés : la lumière est la plus forte au milieu et s'éteint en cloche vers les bords
+    drawRect(
+        Brush.horizontalGradient(
+            0f to Color.Transparent, 0.18f to Color.Black.copy(alpha = 0.35f), 0.5f to Color.Black,
+            0.82f to Color.Black.copy(alpha = 0.35f), 1f to Color.Transparent
+        ),
+        size = Size(size.width, bottom),
+        blendMode = BlendMode.DstIn
+    )
+    // La descente : un long fondu découvre la lumière, sans bord
+    drawRect(
+        Brush.verticalGradient(listOf(Color.Black, Color.Transparent), startY = front - fade, endY = front),
+        size = Size(size.width, bottom),
+        blendMode = BlendMode.DstIn
+    )
+    drawContext.canvas.restore()
+}
+
+/**
+ * Éclat d'une pierre (centre à [y]) pendant la descente : elle s'allume quand la lumière l'atteint, garde une lueur
+ * douce qui palpite à peine, puis s'éteint avec la lumière (les lettres tirées prennent le relais).
+ */
+private fun stoneLightFromBeam(ms: Float, y: Float, bottom: Float, fade: Float, phase: Float): Float {
+    if (ms < 0f) return 0f
+    val reach = BEAM_FALL_MS * ((y + fade * 0.5f) / (bottom + fade))   // quand le milieu du fondu atteint la pierre
+    val on = ramp(ms, reach * 0.9f, reach * 0.9f + 350f)
+    val settle = 1f - 0.55f * ramp(ms, reach + 400f, reach + 1400f)
+    val out = 1f - ramp(ms, 2300f, BEAM_END_MS)
+    val breath = 0.1f * sin(phase * 4.5f) * ramp(ms, 1500f, 1800f) * (1f - ramp(ms, 2300f, 2600f))
+    return (0.85f * on * settle * out + breath).coerceIn(0f, 1f)
+}
+
 /**
  * Une pierre : la photo découpée en ovale couché (ou, sans photo, un médaillon de nuit à anneau de couleur),
  * le nom de la tribu, et sa lumière pendant le tirage. Les lettres sont dessinées à part.
@@ -572,19 +682,26 @@ private fun DrawScope.drawStone(
     tribe: TextLayoutResult?,
     light: Float,
     dimmed: Boolean,
-    selected: Boolean
+    selected: Boolean,
+    inner: Float = 0f      // lueur dorée dans la pierre, sans halo autour (la lumière qui descend, 08/12)
 ) {
     // La pierre allumée brille d'une lumière dorée autour d'elle
     // La pierre est un ovale couché : demi-largeur rx, demi-hauteur r (rx = r : un rond)
     val rx = r * STONE_WIDE
     val oval = Rect(c.x - rx, c.y - r, c.x + rx, c.y + r)
     if (light > 0f) {
-        drawOval(
+        // 08/12 : le dégradé rond était coupé par un ovale plus plat (bord net en haut et en bas) et trop pâle ;
+        // désormais entier, plus grand, en plusieurs paliers, posé en « écran » pour éclaircir le ciel
+        val halo = rx * 1.9f
+        drawCircle(
             Brush.radialGradient(
-                listOf(GoldParticle.copy(alpha = 0.75f * light), Color.Transparent),
-                center = c, radius = rx * 1.55f
+                0f to GoldParticle.copy(alpha = 0.95f * light),
+                0.45f to GoldParticle.copy(alpha = 0.6f * light),
+                0.75f to GoldParticle.copy(alpha = 0.2f * light),
+                1f to Color.Transparent,
+                center = c, radius = halo
             ),
-            topLeft = Offset(c.x - rx * 1.55f, c.y - r * 1.55f), size = Size(2 * rx * 1.55f, 2 * r * 1.55f)
+            radius = halo, center = c, blendMode = BlendMode.Screen
         )
     }
     if (selected) {
@@ -601,6 +718,14 @@ private fun DrawScope.drawStone(
             )
             // Elle s'éclaire de l'intérieur, ou s'assombrit si elle n'a pas parlé
             if (light > 0f) drawOval(Color.White.copy(alpha = 0.22f * light), topLeft = oval.topLeft, size = oval.size)
+            // Les halos autour des pierres se chevauchaient en quadrillage (essai du 08/12) : la lueur reste dedans
+            if (inner > 0f) drawOval(
+                Brush.radialGradient(
+                    listOf(InnerGold.copy(alpha = 0.75f * inner), InnerGold.copy(alpha = 0.3f * inner), Color.Transparent),
+                    center = Offset(c.x, c.y - r * 0.1f), radius = rx
+                ),
+                topLeft = oval.topLeft, size = oval.size, blendMode = BlendMode.Screen
+            )
             if (dimmed) drawOval(Color.Black.copy(alpha = 0.35f), topLeft = oval.topLeft, size = oval.size)
         }
     } else {

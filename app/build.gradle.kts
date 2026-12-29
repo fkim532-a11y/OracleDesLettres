@@ -24,8 +24,8 @@ android {
         applicationId = "com.kim.oraclelettres"
         minSdk = 26
         targetSdk = 37
-        versionCode = 5
-        versionName = "1.0.4"
+        versionCode = 7
+        versionName = "1.0.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -50,6 +50,12 @@ android {
         // appui long de Mon ciel ; l'appui long du démarrage reste), pour filmer une présentation ; même signature, s'installe par-dessus (24/11)
         debug {
             if (project.hasProperty("video")) isDebuggable = false
+            // « ./gradlew installDebug -Pessai » : une copie séparée « Oracle (essai) », à côté de la version
+            // du Play Store, sans toucher à ses données (29/12)
+            if (project.hasProperty("essai")) {
+                applicationIdSuffix = ".essai"
+                versionNameSuffix = "-essai"
+            }
             // l'appui long qui rejoue le démarrage reste actif dans la version « vidéo »
             resValue("bool", "video_build", project.hasProperty("video").toString())
         }
@@ -74,6 +80,7 @@ android {
         compose = true
         resValues = true   // video_build (version « vidéo », 24/11)
     }
+    if (project.hasProperty("essai")) sourceSets.getByName("debug").res.directories.add("src/essai/res")
     bundle {
         // Sans ça, Play ne livre que la langue du téléphone : les pastilles Français / English
         // des Réglages n'ont alors aucun texte de l'autre langue à charger (vécu sur Marie, 12/10)

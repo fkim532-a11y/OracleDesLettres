@@ -86,18 +86,6 @@ fun AppNavigation(open: String? = null) {
     LaunchedEffect(Unit) {
         if (start == null) start = if (SettingsRepository.welcomeSeen(context)) Routes.HOME else Routes.WELCOME
     }
-    LaunchedEffect(pendingOpen, start) {
-        if (start == null) return@LaunchedEffect
-        when (pendingOpen) {
-            Reminders.OPEN_DRAW -> navController.navigate(Routes.DRAW)
-            Reminders.OPEN_COHERENCE -> navController.navigate(Routes.meditate(coherence = true))
-            // « meditate:16 » (anniversaire hébreu) : la préparation avec cette lettre
-            else -> pendingOpen?.takeIf { it.startsWith(Reminders.OPEN_MEDITATE) }
-                ?.removePrefix(Reminders.OPEN_MEDITATE)?.toIntOrNull()
-                ?.let { navController.navigate(Routes.meditate(it)) }
-        }
-        pendingOpen = null
-    }
     // Vrai seulement pour la version de test installée depuis Android Studio
     val isDebug = (LocalContext.current.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
 
@@ -294,5 +282,18 @@ fun AppNavigation(open: String? = null) {
                 onMeditate = { id -> navController.navigate(Routes.meditate(id)) }
             )
         }
+    }
+
+    // Après le NavHost, jamais avant (29/12) : naviguer avant que ses écrans existent fermait l'appli
+    LaunchedEffect(pendingOpen) {
+        when (pendingOpen) {
+            Reminders.OPEN_DRAW -> navController.navigate(Routes.DRAW)
+            Reminders.OPEN_COHERENCE -> navController.navigate(Routes.meditate(coherence = true))
+            // « meditate:16 » (anniversaire hébreu) : la préparation avec cette lettre
+            else -> pendingOpen?.takeIf { it.startsWith(Reminders.OPEN_MEDITATE) }
+                ?.removePrefix(Reminders.OPEN_MEDITATE)?.toIntOrNull()
+                ?.let { navController.navigate(Routes.meditate(it)) }
+        }
+        pendingOpen = null
     }
 }

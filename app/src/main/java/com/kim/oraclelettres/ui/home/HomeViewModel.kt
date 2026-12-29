@@ -16,11 +16,13 @@ import com.kim.oraclelettres.data.model.TreeData
 import com.kim.oraclelettres.ui.components.BackgroundMusic
 import com.kim.oraclelettres.ui.components.StartupTimeline
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
@@ -43,10 +45,17 @@ class HomeViewModel(application: Application) : AndroidViewModel(application) {
     private val _menuShown = MutableStateFlow(false)
     val menuShown: StateFlow<Boolean> = _menuShown.asStateFlow()
 
+    /** Le jour affiché : relu à chaque retour sur l'accueil (l'appli peut rester ouverte la nuit). */
+    private val day = MutableStateFlow(LocalDate.now().toString())
+
+    fun refreshDay() {
+        day.value = LocalDate.now().toString()
+    }
+
     /** La première lettre tirée aujourd'hui (au centre de la fleur), ou null. */
+    @OptIn(ExperimentalCoroutinesApi::class)
     val dailyLetter: StateFlow<String?> =
-        OracleDatabase.get(application).drawDao()
-            .observeByDay(LocalDate.now().toString())
+        day.flatMapLatest { OracleDatabase.get(application).drawDao().observeByDay(it) }
             .map { draws ->
                 draws.firstOrNull { it.type == DrawType.DAILY }?.let { draw ->
                     LetterRepository.getLetter(application, draw.letters.first())?.char

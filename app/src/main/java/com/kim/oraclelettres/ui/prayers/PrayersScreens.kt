@@ -38,6 +38,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.kim.oraclelettres.R
@@ -58,6 +60,7 @@ import com.kim.oraclelettres.ui.theme.IvoryLight
 @Composable
 fun PrayersScreen(onBack: () -> Unit, onOpen: (Int) -> Unit, viewModel: PrayersViewModel = viewModel()) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { viewModel.refresh() }
     // Lettres en dp fixes : elles ne grossissent pas avec la taille de texte du téléphone
     val letterSize = with(LocalDensity.current) { 40.dp.toSp() }
     val dailySize = with(LocalDensity.current) { 56.dp.toSp() }

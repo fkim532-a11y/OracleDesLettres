@@ -25,7 +25,8 @@ class PrayersViewModel(application: Application) : AndroidViewModel(application)
     private val _state = MutableStateFlow(State())
     val state: StateFlow<State> = _state.asStateFlow()
 
-    init {
+    /** À chaque retour sur la page : le jour a pu changer depuis. */
+    fun refresh() {
         viewModelScope.launch {
             val letters = withContext(Dispatchers.IO) { LetterRepository.getLetters(getApplication()) }
             val dailyId = OracleDatabase.get(getApplication()).drawDao()

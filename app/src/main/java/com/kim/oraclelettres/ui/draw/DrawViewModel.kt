@@ -63,6 +63,9 @@ class DrawViewModel(application: Application) : AndroidViewModel(application) {
 
     private fun today() = LocalDate.now().toString()
 
+    /** Le jour des tirages chargés ; null tant que rien n'est lu. */
+    private var loadedDay: String? = null
+
     init {
         viewModelScope.launch {
             val letters = withContext(Dispatchers.IO) { LetterRepository.getLetters(getApplication()) }
@@ -73,8 +76,28 @@ class DrawViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     /** Les lettres du jour déjà tirées, une par thème. */
-    private suspend fun loadToday(): Map<DrawTheme, DrawEntity> =
-        dao.getByDay(today()).filter { it.type == DrawType.DAILY }.associateBy { it.theme }
+    private suspend fun loadToday(): Map<DrawTheme, DrawEntity> {
+        val day = today()
+        loadedDay = day
+        return dao.getByDay(day).filter { it.type == DrawType.DAILY }.associateBy { it.theme }
+    }
+
+    /**
+     * L'appli est restée ouverte et le jour a changé : les thèmes sont de nouveau libres.
+     * Une révélation de la veille laisse la place à la liste ; une lecture reste ouverte
+     * (une note est peut-être en cours).
+     */
+    fun refreshDay() {
+        if (loadedDay == null || loadedDay == today()) return
+        viewModelScope.launch {
+            val drawn = loadToday()
+            _state.update {
+                if (it.phase == GridPhase.REVEAL) {
+                    it.copy(drawnToday = drawn, phase = GridPhase.THEMES, chosenId = null, current = null)
+                } else it.copy(drawnToday = drawn)
+            }
+        }
+    }
 
     private fun DrawUiState.showing(draw: DrawEntity) = copy(
         theme = draw.theme,
@@ -146,8 +169,13 @@ class DrawViewModel(application: Application) : AndroidViewModel(application) {
     fun onSaveNote(text: String) {
         val draw = _state.value.current ?: return
         viewModelScope.launch {
-            dao.updateNote(draw.id, text.trim().ifEmpty { null })
-            refresh(draw.theme)
+            val note = text.trim().ifEmpty { null }
+            dao.updateNote(draw.id, note)
+            // Le tirage affiché peut dater de la veille : on le garde, avec sa note
+            val drawn = loadToday()
+            _state.update { s ->
+                s.copy(drawnToday = drawn, current = s.current?.let { if (it.id == draw.id) it.copy(note = note) else it })
+            }
         }
     }
 

@@ -8,7 +8,7 @@ import com.kim.oraclelettres.data.model.NameView
 import com.kim.oraclelettres.data.model.TranslitRules
 import org.json.JSONObject
 
-/** Lit names_fr.json (ou _en) et translit_rules.json (une fois par langue), et transcrit un prénom. */
+/** Lit names_fr.json (ou _en) et translit_rules.json (ou _en) (une fois par langue), et transcrit un prénom. */
 object NameRepository {
 
     private class Data(val names: List<NameEntry>, val rules: TranslitRules)
@@ -22,7 +22,7 @@ object NameRepository {
         fun read(file: String) = context.assets.open(file).bufferedReader().use { it.readText() }
         return Data(
             names = NameTranscriber.parseNames(Language.readAsset(context, "names")),
-            rules = NameTranscriber.parseRules(read("translit_rules.json"))
+            rules = NameTranscriber.parseRules(read(if (Language.isFrench) "translit_rules.json" else "translit_rules_en.json"))
         )
     }
 

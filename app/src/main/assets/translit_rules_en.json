@@ -1,0 +1,910 @@
+{
+  "note": "Règles simples de transcription de l'anglais vers les lettres hébraïques (29/12/2026), pour les prénoms absents de names_en.json. Même principe que translit_rules.json : pour chaque position, la première règle dont le motif et la condition correspondent est utilisée. Résultat approximatif : l'utilisateur peut toujours corriger.",
+  "conditions": {
+    "any": "partout",
+    "start": "début du mot",
+    "end": "fin du mot",
+    "beforeFront": "suivi de e, i, y",
+    "notBeforeVowel": "non suivi d'une voyelle",
+    "betweenVowels": "entre deux voyelles",
+    "magicE": "suivi d'une seule consonne puis d'un e final (Blake, Mike)",
+    "openSyllable": "suivi d'une consonne puis d'une voyelle (Ruby)"
+  },
+  "silentInitialH": false,
+  "vowels": "aeiouyéèëêïöü",
+  "rules": [
+    {
+      "pattern": "phoe",
+      "output": "פי",
+      "when": "start"
+    },
+    {
+      "pattern": "wr",
+      "output": "ר",
+      "when": "start"
+    },
+    {
+      "pattern": "kn",
+      "output": "נ",
+      "when": "start"
+    },
+    {
+      "pattern": "gh",
+      "output": "ג",
+      "when": "start"
+    },
+    {
+      "pattern": "mc",
+      "output": "מק",
+      "when": "start"
+    },
+    {
+      "pattern": "x",
+      "output": "ז",
+      "when": "start"
+    },
+    {
+      "pattern": "gil",
+      "output": "גיל",
+      "when": "start"
+    },
+    {
+      "pattern": "eu",
+      "output": "יו",
+      "when": "start"
+    },
+    {
+      "pattern": "ear",
+      "output": "אר",
+      "when": "start"
+    },
+    {
+      "pattern": "ai",
+      "output": "איי",
+      "when": "start"
+    },
+    {
+      "pattern": "ay",
+      "output": "איי",
+      "when": "start"
+    },
+    {
+      "pattern": "ei",
+      "output": "איי",
+      "when": "start"
+    },
+    {
+      "pattern": "ey",
+      "output": "איי",
+      "when": "start"
+    },
+    {
+      "pattern": "au",
+      "output": "או",
+      "when": "start"
+    },
+    {
+      "pattern": "ou",
+      "output": "או",
+      "when": "start"
+    },
+    {
+      "pattern": "oo",
+      "output": "או",
+      "when": "start"
+    },
+    {
+      "pattern": "ugh",
+      "output": "יו",
+      "when": "any"
+    },
+    {
+      "pattern": "tch",
+      "output": "צ'",
+      "when": "any"
+    },
+    {
+      "pattern": "sch",
+      "output": "ש",
+      "when": "any"
+    },
+    {
+      "pattern": "chr",
+      "output": "כר",
+      "when": "any"
+    },
+    {
+      "pattern": "chl",
+      "output": "כל",
+      "when": "any"
+    },
+    {
+      "pattern": "ch",
+      "output": "צ'",
+      "when": "any"
+    },
+    {
+      "pattern": "ck",
+      "output": "ק",
+      "when": "any"
+    },
+    {
+      "pattern": "sh",
+      "output": "ש",
+      "when": "any"
+    },
+    {
+      "pattern": "ph",
+      "output": "פ",
+      "when": "any"
+    },
+    {
+      "pattern": "th",
+      "output": "ת'",
+      "when": "any"
+    },
+    {
+      "pattern": "wh",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "qu",
+      "output": "קוו",
+      "when": "any"
+    },
+    {
+      "pattern": "eigh",
+      "output": "יי",
+      "when": "any"
+    },
+    {
+      "pattern": "igh",
+      "output": "יי",
+      "when": "any"
+    },
+    {
+      "pattern": "gh",
+      "output": "",
+      "when": "any"
+    },
+    {
+      "pattern": "leigh",
+      "output": "לי",
+      "when": "end"
+    },
+    {
+      "pattern": "cia",
+      "output": "שה",
+      "when": "end"
+    },
+    {
+      "pattern": "ward",
+      "output": "וורד",
+      "when": "end"
+    },
+    {
+      "pattern": "ie",
+      "output": "י",
+      "when": "end"
+    },
+    {
+      "pattern": "ye",
+      "output": "יי",
+      "when": "end"
+    },
+    {
+      "pattern": "ey",
+      "output": "י",
+      "when": "end"
+    },
+    {
+      "pattern": "ee",
+      "output": "י",
+      "when": "end"
+    },
+    {
+      "pattern": "ay",
+      "output": "יי",
+      "when": "end"
+    },
+    {
+      "pattern": "ae",
+      "output": "יי",
+      "when": "end"
+    },
+    {
+      "pattern": "oe",
+      "output": "ו",
+      "when": "end"
+    },
+    {
+      "pattern": "oë",
+      "output": "ואי",
+      "when": "end"
+    },
+    {
+      "pattern": "ue",
+      "output": "ו",
+      "when": "end"
+    },
+    {
+      "pattern": "ew",
+      "output": "ו",
+      "when": "end"
+    },
+    {
+      "pattern": "aw",
+      "output": "ו",
+      "when": "end"
+    },
+    {
+      "pattern": "ow",
+      "output": "ו",
+      "when": "end"
+    },
+    {
+      "pattern": "ia",
+      "output": "יה",
+      "when": "end"
+    },
+    {
+      "pattern": "iah",
+      "output": "יה",
+      "when": "end"
+    },
+    {
+      "pattern": "ua",
+      "output": "ואה",
+      "when": "end"
+    },
+    {
+      "pattern": "ah",
+      "output": "ה",
+      "when": "end"
+    },
+    {
+      "pattern": "ge",
+      "output": "ג'",
+      "when": "end"
+    },
+    {
+      "pattern": "ian",
+      "output": "יאן",
+      "when": "end"
+    },
+    {
+      "pattern": "iam",
+      "output": "יאם",
+      "when": "end"
+    },
+    {
+      "pattern": "iel",
+      "output": "יאל",
+      "when": "end"
+    },
+    {
+      "pattern": "dg",
+      "output": "דג'",
+      "when": "beforeFront"
+    },
+    {
+      "pattern": "g",
+      "output": "ג'",
+      "when": "beforeFront"
+    },
+    {
+      "pattern": "sc",
+      "output": "ס",
+      "when": "beforeFront"
+    },
+    {
+      "pattern": "c",
+      "output": "ס",
+      "when": "beforeFront"
+    },
+    {
+      "pattern": "ow",
+      "output": "או",
+      "when": "any"
+    },
+    {
+      "pattern": "aw",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "ew",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "au",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "ou",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "oo",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "oa",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "oy",
+      "output": "וי",
+      "when": "any"
+    },
+    {
+      "pattern": "oi",
+      "output": "וי",
+      "when": "any"
+    },
+    {
+      "pattern": "ay",
+      "output": "יי",
+      "when": "any"
+    },
+    {
+      "pattern": "ai",
+      "output": "יי",
+      "when": "any"
+    },
+    {
+      "pattern": "ei",
+      "output": "יי",
+      "when": "any"
+    },
+    {
+      "pattern": "ey",
+      "output": "יי",
+      "when": "any"
+    },
+    {
+      "pattern": "ee",
+      "output": "י",
+      "when": "any"
+    },
+    {
+      "pattern": "ea",
+      "output": "י",
+      "when": "any"
+    },
+    {
+      "pattern": "eo",
+      "output": "יאו",
+      "when": "any"
+    },
+    {
+      "pattern": "ie",
+      "output": "י",
+      "when": "any"
+    },
+    {
+      "pattern": "ss",
+      "output": "ס",
+      "when": "any"
+    },
+    {
+      "pattern": "a",
+      "output": "יי",
+      "when": "magicE"
+    },
+    {
+      "pattern": "i",
+      "output": "יי",
+      "when": "magicE"
+    },
+    {
+      "pattern": "y",
+      "output": "יי",
+      "when": "magicE"
+    },
+    {
+      "pattern": "o",
+      "output": "ו",
+      "when": "magicE"
+    },
+    {
+      "pattern": "u",
+      "output": "ו",
+      "when": "magicE"
+    },
+    {
+      "pattern": "e",
+      "output": "י",
+      "when": "magicE"
+    },
+    {
+      "pattern": "a",
+      "output": "א",
+      "when": "start"
+    },
+    {
+      "pattern": "e",
+      "output": "א",
+      "when": "start"
+    },
+    {
+      "pattern": "é",
+      "output": "א",
+      "when": "start"
+    },
+    {
+      "pattern": "i",
+      "output": "אי",
+      "when": "start"
+    },
+    {
+      "pattern": "o",
+      "output": "או",
+      "when": "start"
+    },
+    {
+      "pattern": "u",
+      "output": "א",
+      "when": "start"
+    },
+    {
+      "pattern": "y",
+      "output": "י",
+      "when": "start"
+    },
+    {
+      "pattern": "h",
+      "output": "ה",
+      "when": "start"
+    },
+    {
+      "pattern": "a",
+      "output": "ה",
+      "when": "end"
+    },
+    {
+      "pattern": "é",
+      "output": "ה",
+      "when": "end"
+    },
+    {
+      "pattern": "e",
+      "output": "",
+      "when": "end"
+    },
+    {
+      "pattern": "y",
+      "output": "י",
+      "when": "end"
+    },
+    {
+      "pattern": "u",
+      "output": "ו",
+      "when": "openSyllable"
+    },
+    {
+      "pattern": "h",
+      "output": "",
+      "when": "notBeforeVowel"
+    },
+    {
+      "pattern": "s",
+      "output": "ז",
+      "when": "betweenVowels"
+    },
+    {
+      "pattern": "v",
+      "output": "ו",
+      "when": "start"
+    },
+    {
+      "pattern": "h",
+      "output": "ה",
+      "when": "any"
+    },
+    {
+      "pattern": "b",
+      "output": "ב",
+      "when": "any"
+    },
+    {
+      "pattern": "c",
+      "output": "ק",
+      "when": "any"
+    },
+    {
+      "pattern": "d",
+      "output": "ד",
+      "when": "any"
+    },
+    {
+      "pattern": "f",
+      "output": "פ",
+      "when": "any"
+    },
+    {
+      "pattern": "g",
+      "output": "ג",
+      "when": "any"
+    },
+    {
+      "pattern": "j",
+      "output": "ג'",
+      "when": "any"
+    },
+    {
+      "pattern": "k",
+      "output": "ק",
+      "when": "any"
+    },
+    {
+      "pattern": "l",
+      "output": "ל",
+      "when": "any"
+    },
+    {
+      "pattern": "m",
+      "output": "מ",
+      "when": "any"
+    },
+    {
+      "pattern": "n",
+      "output": "נ",
+      "when": "any"
+    },
+    {
+      "pattern": "p",
+      "output": "פ",
+      "when": "any"
+    },
+    {
+      "pattern": "q",
+      "output": "ק",
+      "when": "any"
+    },
+    {
+      "pattern": "r",
+      "output": "ר",
+      "when": "any"
+    },
+    {
+      "pattern": "s",
+      "output": "ס",
+      "when": "any"
+    },
+    {
+      "pattern": "t",
+      "output": "ט",
+      "when": "any"
+    },
+    {
+      "pattern": "v",
+      "output": "ב",
+      "when": "any"
+    },
+    {
+      "pattern": "w",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "x",
+      "output": "קס",
+      "when": "any"
+    },
+    {
+      "pattern": "y",
+      "output": "י",
+      "when": "any"
+    },
+    {
+      "pattern": "z",
+      "output": "ז",
+      "when": "any"
+    },
+    {
+      "pattern": "i",
+      "output": "י",
+      "when": "any"
+    },
+    {
+      "pattern": "o",
+      "output": "ו",
+      "when": "any"
+    },
+    {
+      "pattern": "u",
+      "output": "",
+      "when": "any"
+    },
+    {
+      "pattern": "a",
+      "output": "",
+      "when": "any"
+    },
+    {
+      "pattern": "e",
+      "output": "",
+      "when": "any"
+    },
+    {
+      "pattern": "é",
+      "output": "",
+      "when": "any"
+    },
+    {
+      "pattern": "è",
+      "output": "",
+      "when": "any"
+    },
+    {
+      "pattern": "ë",
+      "output": "",
+      "when": "any"
+    }
+  ],
+  "tests": [
+    {
+      "input": "Charlie",
+      "expected": "צ'רלי"
+    },
+    {
+      "input": "Ashley",
+      "expected": "אשלי"
+    },
+    {
+      "input": "Jessica",
+      "expected": "ג'סיקה"
+    },
+    {
+      "input": "Justin",
+      "expected": "ג'סטין"
+    },
+    {
+      "input": "Brandon",
+      "expected": "ברנדון"
+    },
+    {
+      "input": "Hailey",
+      "expected": "היילי"
+    },
+    {
+      "input": "Wendy",
+      "expected": "ונדי"
+    },
+    {
+      "input": "Scott",
+      "expected": "סקוט"
+    },
+    {
+      "input": "Kyle",
+      "expected": "קייל"
+    },
+    {
+      "input": "Bruce",
+      "expected": "ברוס"
+    },
+    {
+      "input": "Albert",
+      "expected": "אלברט"
+    },
+    {
+      "input": "Philip",
+      "expected": "פיליף"
+    },
+    {
+      "input": "Craig",
+      "expected": "קרייג"
+    },
+    {
+      "input": "Dylan",
+      "expected": "דילן"
+    },
+    {
+      "input": "Austin",
+      "expected": "אוסטין"
+    },
+    {
+      "input": "Cameron",
+      "expected": "קמרון"
+    },
+    {
+      "input": "Connor",
+      "expected": "קונור"
+    },
+    {
+      "input": "Carter",
+      "expected": "קרטר"
+    },
+    {
+      "input": "Lincoln",
+      "expected": "לינקולן"
+    },
+    {
+      "input": "Oscar",
+      "expected": "אוסקר"
+    },
+    {
+      "input": "Max",
+      "expected": "מקס"
+    },
+    {
+      "input": "Felix",
+      "expected": "פליקס"
+    },
+    {
+      "input": "Kimberly",
+      "expected": "קימברלי"
+    },
+    {
+      "input": "Angela",
+      "expected": "אנג'לה"
+    },
+    {
+      "input": "Melissa",
+      "expected": "מליסה"
+    },
+    {
+      "input": "Stephanie",
+      "expected": "סטפני"
+    },
+    {
+      "input": "Amanda",
+      "expected": "אמנדה"
+    },
+    {
+      "input": "Sharon",
+      "expected": "שרון"
+    },
+    {
+      "input": "Julia",
+      "expected": "ג'וליה"
+    },
+    {
+      "input": "Carol",
+      "expected": "קרול"
+    },
+    {
+      "input": "Brenda",
+      "expected": "ברנדה"
+    },
+    {
+      "input": "Pamela",
+      "expected": "פמלה"
+    },
+    {
+      "input": "Sandra",
+      "expected": "סנדרה"
+    },
+    {
+      "input": "Donna",
+      "expected": "דונה"
+    },
+    {
+      "input": "Ruby",
+      "expected": "רובי"
+    },
+    {
+      "input": "Violet",
+      "expected": "ויולט"
+    },
+    {
+      "input": "Aurora",
+      "expected": "אורורה"
+    },
+    {
+      "input": "Stella",
+      "expected": "סטלה"
+    },
+    {
+      "input": "Audrey",
+      "expected": "אודרי"
+    },
+    {
+      "input": "Gary",
+      "expected": "גרי"
+    },
+    {
+      "input": "Gregory",
+      "expected": "גרגורי"
+    },
+    {
+      "input": "Greg",
+      "expected": "גרג"
+    },
+    {
+      "input": "Frank",
+      "expected": "פרנק"
+    },
+    {
+      "input": "Raymond",
+      "expected": "ריימונד"
+    },
+    {
+      "input": "Dennis",
+      "expected": "דניס"
+    },
+    {
+      "input": "Jerry",
+      "expected": "ג'רי"
+    },
+    {
+      "input": "Roger",
+      "expected": "רוג'ר"
+    },
+    {
+      "input": "Gerald",
+      "expected": "ג'רלד"
+    },
+    {
+      "input": "Carl",
+      "expected": "קרל"
+    },
+    {
+      "input": "Kenneth",
+      "expected": "קנת'"
+    },
+    {
+      "input": "Ronald",
+      "expected": "רונלד"
+    },
+    {
+      "input": "Donald",
+      "expected": "דונלד"
+    },
+    {
+      "input": "Jeffrey",
+      "expected": "ג'פרי"
+    },
+    {
+      "input": "Crystal",
+      "expected": "קריסטל"
+    },
+    {
+      "input": "Holly",
+      "expected": "הולי"
+    },
+    {
+      "input": "Bella",
+      "expected": "בלה"
+    },
+    {
+      "input": "Shirley",
+      "expected": "שירלי"
+    },
+    {
+      "input": "Virginia",
+      "expected": "וירג'יניה"
+    },
+    {
+      "input": "Jackson",
+      "expected": "ג'קסון"
+    },
+    {
+      "input": "Aiden",
+      "expected": "איידן"
+    },
+    {
+      "input": "Vanessa",
+      "expected": "ונסה"
+    },
+    {
+      "input": "Joyce",
+      "expected": "ג'ויס"
+    },
+    {
+      "input": "Kelly",
+      "expected": "קלי"
+    },
+    {
+      "input": "Rose",
+      "expected": "רוז"
+    }
+  ]
+}

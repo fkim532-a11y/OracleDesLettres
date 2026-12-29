@@ -44,6 +44,9 @@ data class BreastplateDraw(
 
 class BreastplateViewModel(application: Application) : AndroidViewModel(application) {
 
+    /** La page a déjà fait son fondu d'ouverture (pas de nouveau fondu au retour d'une méditation, 08/12). */
+    var appeared = false
+
     private val _data = MutableStateFlow<BreastplateData?>(null)
     val data: StateFlow<BreastplateData?> = _data.asStateFlow()
 

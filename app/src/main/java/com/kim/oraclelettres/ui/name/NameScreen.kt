@@ -156,7 +156,15 @@ fun NameScreen(
                 modifier = Modifier.align(Alignment.CenterHorizontally).padding(top = 12.dp)
             )
 
-            if (state.name.isNotEmpty()) {
+            if (state.name.isNotEmpty() && state.proposal.isEmpty()) {
+                // Un autre alphabet, ou des chiffres : rien à lire
+                Text(
+                    text = stringResource(R.string.name_unknown_letters),
+                    textAlign = TextAlign.Center,
+                    style = TextStyle(fontFamily = CormorantGaramond, fontStyle = FontStyle.Italic, fontSize = 17.sp, lineHeight = 23.sp, color = Ivory.copy(alpha = 0.85f)),
+                    modifier = Modifier.fillMaxWidth().padding(top = 18.dp)
+                )
+            } else if (state.name.isNotEmpty()) {
                 val partCount = state.name.split(' ', '-').count { it.isNotBlank() }
                 BiblicalCards(state.biblical, partCount)
 

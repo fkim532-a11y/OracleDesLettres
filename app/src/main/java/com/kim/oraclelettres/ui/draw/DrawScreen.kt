@@ -3,8 +3,6 @@ package com.kim.oraclelettres.ui.draw
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.os.VibrationEffect
-import android.media.AudioManager
-import android.media.MediaPlayer
 import com.kim.oraclelettres.ui.components.Vibration
 import androidx.compose.foundation.Canvas
 import androidx.compose.runtime.mutableStateOf
@@ -17,6 +15,7 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
+import kotlin.random.Random
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
@@ -69,6 +68,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -125,18 +125,12 @@ private fun touchPulse(context: Context) = Vibration.play(context, VibrationEffe
  * Le tintement de cristal au moment du choix (23/11, `outils/fabriquer_tintement.py`) :
  * muet en silencieux et en vibreur, comme le tonnerre du démarrage ; pas de réglage à part.
  */
-private fun touchChime(context: Context) {
-    val audio = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
-    if (audio.ringerMode != AudioManager.RINGER_MODE_NORMAL) return
-    MediaPlayer.create(context, R.raw.tintement)?.apply {
-        setOnCompletionListener { it.release() }
-        start()
-    }
-}
+private fun touchChime(context: Context) = playOnce(context, R.raw.tintement)
 
 @Composable
 fun DrawScreen(onBack: () -> Unit, onMeditate: (Int) -> Unit, viewModel: DrawViewModel = viewModel()) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { viewModel.refreshDay() }
     // Vrai seulement pour la version de test installée depuis Android Studio
     val isDebug = (LocalContext.current.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
 
@@ -148,10 +142,28 @@ fun DrawScreen(onBack: () -> Unit, onMeditate: (Int) -> Unit, viewModel: DrawVie
 
     // Lumière de la grille : 1 = allumée, 0 = éteinte
     val gridLight = remember { Animatable(1f) }
+    // L'éclair qui ouvre la grille (08/12) : lequel, et son temps (ms) ; null = pas d'éclair
+    val boltContext = LocalContext.current
+    var bolt by remember { mutableStateOf<BoltKind?>(null) }
+    val boltTime = remember { Animatable(0f) }
     LaunchedEffect(state.phase) {
         when (state.phase) {
-            GridPhase.THEMES -> gridLight.snapTo(0f)
-            GridPhase.VISIBLE -> gridLight.animateTo(1f, tween(1200))   // les lettres apparaissent après le choix du thème
+            GridPhase.THEMES -> { bolt = null; gridLight.snapTo(0f) }
+            GridPhase.VISIBLE -> {
+                // Après le choix du thème : un éclair tiré au hasard frappe, puis les lettres s'allument à sa lumière
+                gridLight.snapTo(0f)
+                val kind = if (Random.nextBoolean()) BoltKind.DESCENDS else BoltKind.STRIKES
+                bolt = kind
+                boltTime.snapTo(0f)
+                launch { delay(thunderDelayMs(kind).toLong()); playThunder(boltContext) }
+                launch { delay(kind.strikeMs.toLong()); strikePulse(boltContext) }
+                launch {
+                    boltTime.animateTo(kind.endMs.toFloat(), tween(kind.endMs, easing = LinearEasing))
+                    bolt = null
+                }
+                delay(lettersDelayMs(kind).toLong())
+                gridLight.animateTo(1f, tween(2200, easing = FastOutSlowInEasing))
+            }
             GridPhase.DIMMING -> {
                 gridLight.animateTo(0f, tween(2000, easing = LinearEasing))
                 viewModel.onDimmed()
@@ -252,6 +264,9 @@ fun DrawScreen(onBack: () -> Unit, onMeditate: (Int) -> Unit, viewModel: DrawVie
                     }
             )
 
+            // L'éclair, sous les lettres
+            bolt?.let { GridLightning(it, timeMs = { boltTime.value }, modifier = Modifier.fillMaxSize()) }
+
             // L'onde : un point de lumière vif sous le doigt, et un anneau fin qui s'élargit en s'effaçant
             touchAt?.let { at ->
                 val ringMax = with(density) { WAVE_RADIUS.toPx() }
@@ -333,7 +348,8 @@ fun DrawScreen(onBack: () -> Unit, onMeditate: (Int) -> Unit, viewModel: DrawVie
             ) {
                 AnimatedVisibility(
                     visible = state.phase in setOf(GridPhase.VISIBLE, GridPhase.DIMMING, GridPhase.WAITING),
-                    enter = fadeIn(), exit = fadeOut()
+                    // après l'éclair (on n'y entre que depuis la liste des thèmes)
+                    enter = fadeIn(tween(1000, delayMillis = 2800)), exit = fadeOut()
                 ) {
                     Text(
                         // Deux temps : le calme avant « Je suis prêt », puis le geste dans le noir
@@ -352,7 +368,7 @@ fun DrawScreen(onBack: () -> Unit, onMeditate: (Int) -> Unit, viewModel: DrawVie
                 }
                 AnimatedVisibility(
                     visible = state.phase == GridPhase.VISIBLE,
-                    enter = fadeIn(), exit = fadeOut()
+                    enter = fadeIn(tween(1000, delayMillis = 3100)), exit = fadeOut()
                 ) {
                     // « Je suis prêt » bat comme un cœur, lentement : boum-boum… repos (≈ 40 par minute)
                     val beat by rememberInfiniteTransition(label = "ready").animateFloat(

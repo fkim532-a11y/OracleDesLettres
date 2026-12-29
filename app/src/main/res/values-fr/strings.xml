@@ -193,6 +193,7 @@
     <string name="name_biblical">Votre prénom vient de l\'hébreu :</string>
     <string name="name_biblical_part">%1$s vient de l\'hébreu :</string>
     <string name="name_not_unique">La transcription d\'un prénom en hébreu n\'est pas unique ; ajustez-la si vous le souhaitez.</string>
+    <string name="name_unknown_letters">Je ne reconnais pas ces lettres. Écrivez votre prénom en lettres latines ou hébraïques.</string>
     <string name="name_edit">Corriger</string>
     <string name="name_edit_done">Terminer la correction</string>
     <string name="name_kb_add">Touchez une lettre pour l\'ajouter, ou une case du prénom pour la choisir.</string>

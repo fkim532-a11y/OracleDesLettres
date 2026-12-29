@@ -102,6 +102,7 @@ fun HomeScreen(
     val startAt by viewModel.startAt.collectAsStateWithLifecycle()
     val menuShown by viewModel.menuShown.collectAsStateWithLifecycle()
     val dailyLetter by viewModel.dailyLetter.collectAsStateWithLifecycle()
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { viewModel.refreshDay() }
 
     val loadedTree = tree
     val start = startAt

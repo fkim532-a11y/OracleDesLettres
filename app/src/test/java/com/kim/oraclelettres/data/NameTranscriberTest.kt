@@ -31,6 +31,51 @@ class NameTranscriberTest {
         assertEquals(16, tests.length())
     }
 
+    // ── L'anglais (29/12) ──
+    private val rulesEnJson = File("src/main/assets/translit_rules_en.json").readText()
+    private val rulesEn = NameTranscriber.parseRules(rulesEnJson)
+    private val namesEn = NameTranscriber.parseNames(File("src/main/assets/names_en.json").readText())
+
+    @Test
+    fun casDuFichierDeReglesAnglaises() {
+        val tests = JSONObject(rulesEnJson).getJSONArray("tests")
+        assertTrue(tests.length() > 50)
+        val echecs = (0 until tests.length()).mapNotNull { k ->
+            val o = tests.getJSONObject(k)
+            val input = o.getString("input")
+            val got = NameTranscriber.withFinalForm(NameTranscriber.applyRules(input, rulesEn))
+            if (got != o.getString("expected")) "$input → $got (attendu ${o.getString("expected")})" else null
+        }
+        assertTrue(echecs.joinToString("\n"), echecs.isEmpty())
+    }
+
+    /** Les exemples montrés à François, tels qu'ils s'affichent. */
+    @Test
+    fun exemplesAnglais() {
+        val attendus = mapOf(
+            "Charlie" to "צ'רלי", "Howard" to "האוורד", "Ashley" to "אשלי",
+            "Jessica" to "ג'סיקה", "Justin" to "ג'סטין", "Heather" to "הת'ר"
+        )
+        for ((prenom, attendu) in attendus)
+            assertEquals(prenom, attendu, NameTranscriber.display(NameTranscriber.transcribe(prenom, namesEn, rulesEn).units))
+    }
+
+    /** Un prénom déjà écrit en hébreu garde ses lettres ; son sens s'affiche s'il est connu. */
+    @Test
+    fun prenomTapeEnHebreu() {
+        val david = t("דוד").parts.single()
+        assertEquals("דוד", david.hebrew)
+        assertTrue(david.entry!!.biblical)
+        assertEquals("דוד", t("דָּוִד").hebrew)                    // avec les points-voyelles
+        assertEquals("יוחנן", t("יוחננ").hebrew)                  // forme finale remise
+        assertNull(t("גלית").parts.single().entry)
+        assertEquals("גלית", t("גלית").hebrew)
+        assertEquals("ג'ורג'", t("ג׳ורג׳").hebrew)                // geresh hébreu
+        assertEquals("דוד יוחנן", t("דוד יוחנן").hebrew)
+        assertTrue(t("Иван").units.isEmpty())
+        assertTrue(t("123").units.isEmpty())
+    }
+
     @Test
     fun dictionnaireSansAccents() {
         // Le dictionnaire n'a que « raphaël » : « RAPHAEL » doit le trouver.

@@ -1,0 +1,5 @@
+Fixes:
+• Tapping a reminder no longer closes the app
+• Your journal and your date of birth are no longer included in the phone's Google backup
+• The letter of the day renews even if the app stayed open overnight
+• My name: English names are read with English sounds, and you can type a name in Hebrew

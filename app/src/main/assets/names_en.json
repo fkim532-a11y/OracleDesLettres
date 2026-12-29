@@ -1616,6 +1616,204 @@
       ],
       "hebrew": "אליס",
       "type": "phonetic"
+    },
+    {
+      "variants": [
+        "howard"
+      ],
+      "hebrew": "האוורד",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "heather"
+      ],
+      "hebrew": "הת'ר",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "megan"
+      ],
+      "hebrew": "מייגן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "keith"
+      ],
+      "hebrew": "קית'",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "jason"
+      ],
+      "hebrew": "ג'ייסון",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "walter"
+      ],
+      "hebrew": "וולטר",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "ralph"
+      ],
+      "hebrew": "ראלף",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "russell"
+      ],
+      "hebrew": "ראסל",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "hunter"
+      ],
+      "hebrew": "האנטר",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "wyatt"
+      ],
+      "hebrew": "וויאט",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "theodore"
+      ],
+      "hebrew": "תיאודור",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "cynthia"
+      ],
+      "hebrew": "סינתיה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "diane"
+      ],
+      "hebrew": "דיאן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "diana"
+      ],
+      "hebrew": "דיאנה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "kathleen"
+      ],
+      "hebrew": "קתלין",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "samantha"
+      ],
+      "hebrew": "סמנתה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "dorothy"
+      ],
+      "hebrew": "דורותי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "zoe",
+        "zoey"
+      ],
+      "hebrew": "זואי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "hazel"
+      ],
+      "hebrew": "הייזל",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "ian"
+      ],
+      "hebrew": "איאן",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "timothy"
+      ],
+      "hebrew": "טימותי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "tracy"
+      ],
+      "hebrew": "טרייסי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "tiffany"
+      ],
+      "hebrew": "טיפאני",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "penelope"
+      ],
+      "hebrew": "פנלופי",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "leonard"
+      ],
+      "hebrew": "לאונרד",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "cheryl"
+      ],
+      "hebrew": "שריל",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "teresa",
+        "theresa"
+      ],
+      "hebrew": "תרזה",
+      "type": "phonetic"
+    },
+    {
+      "variants": [
+        "gavin"
+      ],
+      "hebrew": "גווין",
+      "type": "phonetic"
     }
   ]
 }

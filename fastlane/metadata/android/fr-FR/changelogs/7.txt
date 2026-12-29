@@ -1,0 +1,5 @@
+Corrections :
+• Toucher un rappel ne ferme plus l'application
+• Votre journal et votre date de naissance ne partent plus dans la sauvegarde Google du téléphone
+• La lettre du jour se renouvelle même si l'application est restée ouverte la nuit
+• Mon prénom : on peut l'écrire directement en hébreu

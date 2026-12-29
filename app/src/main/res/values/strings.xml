@@ -190,6 +190,7 @@
     <string name="name_biblical">Your first name comes from Hebrew:</string>
     <string name="name_biblical_part">%1$s comes from Hebrew:</string>
     <string name="name_not_unique">There is more than one way to write a first name in Hebrew; adjust it if you wish.</string>
+    <string name="name_unknown_letters">I do not recognize these letters. Write your first name in Latin or Hebrew letters.</string>
     <string name="name_edit">Correct</string>
     <string name="name_edit_done">Finish correcting</string>
     <string name="name_kb_add">Touch a letter to add it, or a box of the name to select it.</string>

@@ -16,7 +16,11 @@ data class NameEntry(
 data class TranslitRule(val pattern: String, val output: String, val condition: String)
 
 /** Les règles de transcription, avec leurs voyelles. */
-data class TranslitRules(val vowels: String, val rules: List<TranslitRule>)
+data class TranslitRules(
+    val vowels: String,
+    val rules: List<TranslitRule>,
+    val silentInitialH: Boolean = true      // « Hélène » se lit sans h ; en anglais, « Howard » le garde
+)
 
 /** Une partie d'un prénom (Jean-Pierre → Jean, puis Pierre). */
 data class NamePart(
@@ -126,8 +130,13 @@ object NameTranscriber {
         // Le prénom entier d'abord (au cas où le dictionnaire connaîtrait un prénom composé)…
         lookup(input, names)?.let { return NameTranscription(listOf(NamePart(input.trim(), it.hebrew, it))) }
         // … sinon chaque partie séparément.
-        val parts = input.split(' ', '-').map { it.trim() }.filter { it.isNotEmpty() }
+        val parts = input.split(' ', '-', '־').map { it.trim() }.filter { it.isNotEmpty() }
         return NameTranscription(parts.map { part ->
+            // Déjà écrit en hébreu : on garde les lettres, avec le sens si le prénom est connu
+            val typed = display(units(part.replace('׳', '\'')))
+            if (typed.isNotEmpty()) {
+                return@map NamePart(part, typed, names.firstOrNull { it.biblical && it.hebrew == typed })
+            }
             val entry = lookup(part, names)
             if (entry != null) NamePart(part, entry.hebrew, entry)
             else NamePart(part, withFinalForm(applyRules(part, rules)), null)
@@ -143,9 +152,10 @@ object NameTranscriber {
     /** Les règles, appliquées de gauche à droite (sans la forme finale). */
     fun applyRules(word: String, rules: TranslitRules): String {
         var w = word.lowercase().filter { it != '\'' && it != '’' && it != ' ' && it != '-' }
-        if (w.startsWith("h")) w = w.drop(1)          // h muet en début de mot
+        if (rules.silentInitialH && w.startsWith("h")) w = w.drop(1)   // h muet en début de mot
         val vowels = rules.vowels
         fun isVowel(i: Int) = i in w.indices && w[i] in vowels
+        fun isConsonant(i: Int) = i in w.indices && w[i].isLetter() && w[i] !in vowels
 
         val out = StringBuilder()
         var i = 0
@@ -165,6 +175,9 @@ object NameTranscriber {
                     "notBeforeVowel" -> !isVowel(i + n)
                     "afterVowel" -> isVowel(i - 1)
                     "betweenVowels" -> isVowel(i - 1) && isVowel(i + n)
+                    // Règles anglaises : Blake (une consonne puis le e final), Ruby (une consonne puis une voyelle)
+                    "magicE" -> isConsonant(i + n) && i + n + 2 == w.length && w.last() == 'e'
+                    "openSyllable" -> isConsonant(i + n) && isVowel(i + n + 1)
                     else -> false
                 }
             }
@@ -200,6 +213,7 @@ object NameTranscriber {
         val arr = root.getJSONArray("rules")
         return TranslitRules(
             vowels = root.getString("vowels"),
+            silentInitialH = root.optBoolean("silentInitialH", true),
             rules = List(arr.length()) { k ->
                 val o = arr.getJSONObject(k)
                 TranslitRule(o.getString("pattern"), o.getString("output"), o.getString("when"))

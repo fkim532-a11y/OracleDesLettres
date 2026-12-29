@@ -32,6 +32,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Alignment
@@ -91,7 +92,8 @@ fun WelcomeScreen(onFinish: () -> Unit, onBirth: () -> Unit) {
     val pager = rememberPagerState { PAGES }
     val scope = rememberCoroutineScope()
     // Date déjà donnée (une mise à jour) : pas de bouton pour la donner
-    val hasBirth by SettingsRepository.birth(context).map { it != null }.collectAsState(initial = null)
+    val birthGiven = remember(context) { SettingsRepository.birth(context).map { it != null } }   // une seule lecture
+    val hasBirth by birthGiven.collectAsState(initial = null)
 
     // Le retour recule d'une page ; depuis la première, il mène à l'accueil
     BackHandler {
